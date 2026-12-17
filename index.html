@@ -79,6 +79,15 @@ section.genre>h2.gh a{font-size:14px;font-weight:800;color:var(--red);text-decor
 .mini .lbl{font-family:"Archivo",sans-serif;font-weight:800;font-size:13px;color:var(--red)}
 .mini .t{font-family:"Archivo",sans-serif;font-weight:800;font-size:19px;line-height:1.2;margin:2px 0 4px}
 .mini p{margin:0;font-size:16px}
+.srow{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.srow .src{margin:0}
+.share{display:inline-flex;align-items:center;gap:6px}
+.shmodal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:grid;place-items:center;z-index:50;padding:16px}
+.shmodal[hidden]{display:none}
+.shcard{background:var(--bg,#fff);color:var(--ink);border-radius:16px;max-width:420px;width:100%;padding:16px;display:grid;gap:10px;max-height:92vh;overflow:auto}
+.shcard img{width:100%;border-radius:10px;display:block;max-height:52vh;object-fit:contain;background:#111}
+.shcard .row2{display:flex;gap:8px;flex-wrap:wrap}.shcard .row2>*{flex:1 1 140px;justify-content:center;text-decoration:none;display:inline-flex;align-items:center}
+.shcard .go2{background:var(--red);border-color:var(--red);color:#fff}
+.shcard p{margin:0;font-size:15px}
 .save{font-family:"Archivo",sans-serif;font-weight:700;font-size:14px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
 .save[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .save:focus-visible,nav.top a:focus-visible,.chip:focus-visible{outline:3px solid var(--red);outline-offset:2px}
@@ -189,6 +198,13 @@ footer a{color:inherit}
   </div>
 </div></main>
 <style>.static-briefs{max-width:1100px;margin:0 auto;padding:8px 20px 24px;font-size:15px}.static-briefs h2{font-size:18px;margin:0 0 6px}.static-briefs ul{columns:2;column-gap:24px;padding-left:18px;margin:0 0 8px}@media (max-width:640px){.static-briefs ul{columns:1}}</style>
+<div class="shmodal" id="shm" hidden role="dialog" aria-modal="true" aria-labelledby="shmT"><div class="shcard">
+<h3 id="shmT" style="margin:0;font-family:Archivo,sans-serif">Share to Instagram</h3>
+<img id="shmImg" alt="Story image for this headline">
+<p id="shmTip"></p>
+<div class="row2"><button class="save go2" id="shmShare">Share image</button><a class="save" id="shmDl" download="the-shelf-brief-story.png">Save image</a></div>
+<div class="row2"><button class="save" id="shmCopy">Copy caption</button><button class="save" id="shmClose">Close</button></div>
+</div></div>
 <!--BRIEFS--><section class="static-briefs" aria-label="Recent briefs"><h2>Recent briefs</h2><ul><li><a href="brief/2026-12-17/">Book news for Thursday, December 17, 2026</a></li><li><a href="brief/2026-12-16/">Book news for Wednesday, December 16, 2026</a></li></ul><p>By genre: <a href="romance/">Romance &amp; romantasy</a> · <a href="mystery/">Mystery &amp; thriller</a> · <a href="historical/">Historical fiction</a> · <a href="fantasy/">Fantasy &amp; sci-fi</a> · <a href="bookclub/">Book club &amp; literary</a></p></section><!--/BRIEFS-->
 <footer class="band"><div class="wrap">The Shelf Brief is an independent daily digest of public book-industry news. Summaries and analysis are original; facts and quotes belong to the linked sources. <a href="#ideas" id="ftIdea">Send an idea</a></div></footer>
 
@@ -208,14 +224,16 @@ const daysTo=s=>Math.round((new Date(s+'T12:00:00')-new Date(today()+'T12:00:00'
 const key=(t,a)=>(String(t)+'|'+String(a||'')).toLowerCase();
 const saveBtn=(t,a,u)=>{const k=key(t,a);const on=tbr.some(x=>x.k===k);return`<button class="save" data-save="${esc(k)}" data-t="${esc(t)}" data-a="${esc(a||'')}" data-u="${esc(u||'')}" aria-pressed="${on}">${on?'Saved':'Save to TBR'}</button>`};
 const srcLink=(u,s)=>/^https:\/\//.test(u||'')?`<div class="src">Source: <a href="${esc(u)}" target="_blank" rel="noopener">${esc(s||'Read more')}</a></div>`:'';
-const storyHTML=(x,i,date)=>`<article class="story"><div class="n">${i+1}</div><div><div class="cat">${esc(x.cat||'')}${date?`<span class="when">${esc(fmt(date,{month:'short',day:'numeric'}))}</span>`:''}</div><h2>${esc(x.headline)}</h2><p>${esc(x.summary)}</p>${x.why?`<div class="why"><b>Why it's moving</b>${esc(x.why)}</div>`:''}${srcLink(x.url,x.source)}</div></article>`;
+let SHARE=[];
+const igOk=v=>/^@?[A-Za-z0-9._]{1,30}$/.test(String(v||''));
+const storyHTML=(x,i,date)=>{const si=SHARE.push(x)-1;return`<article class="story"><div class="n">${i+1}</div><div><div class="cat">${esc(x.cat||'')}${date?`<span class="when">${esc(fmt(date,{month:'short',day:'numeric'}))}</span>`:''}</div><h2>${esc(x.headline)}</h2><p>${esc(x.summary)}</p>${x.why?`<div class="why"><b>Why it's moving</b>${esc(x.why)}</div>`:''}<div class="srow">${srcLink(x.url,x.source)}<button class="save share" data-share="${si}" aria-label="Share this story to Instagram">Share${igOk(x.ig)?' · tag @'+esc(String(x.ig).replace(/^@/,'')):''}</button></div></div></article>`};
 const relHTML=r=>`<div class="mini"><div><div class="lbl">Out this week${r.date?' · '+esc(fmt(r.date,{month:'short',day:'numeric'})):''}</div><div class="t">${esc(r.title)} <span style="font-weight:600">by ${esc(r.author)}</span></div><p>${esc(r.note||'')}</p>${srcLink(r.url,'Details')}</div>${saveBtn(r.title,r.author,r.url)}</div>`;
 const nextHTML=r=>`<div class="mini"><div><div class="lbl">Read next · if you loved ${esc(r.because)}</div><div class="t">${esc(r.title)} <span style="font-weight:600">by ${esc(r.author)}</span></div><p>${esc(r.why||'')}</p></div>${saveBtn(r.title,r.author,r.url)}</div>`;
 const buzzHTML=r=>`<div class="mini"><div><div class="lbl">Buzzing online${r.where?' · '+esc(r.where):''}</div><div class="t">${esc(r.title)}${r.author?` <span style="font-weight:600">by ${esc(r.author)}</span>`:''}</div><p>${esc(r.summary||'')}</p>${srcLink(r.url,r.source)}</div>${r.author?saveBtn(r.title,r.author,r.url):''}</div>`;
 const podHTML=p=>`<article class="pod"><div class="show">${esc(p.show)}${p.host?' · '+esc(p.host):''}${p.date?`<span class="when">${esc(fmt(p.date,{month:'short',day:'numeric'}))}</span>`:''}<span class="basis">${p.basis==='transcript'?'From the transcript':'From the episode notes'}</span></div><h3>${esc(p.episode)}</h3><p>${esc(p.summary)}</p>${(p.takeaways||[]).length?`<ul>${p.takeaways.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}${/^https:\/\//.test(p.url||'')?`<div class="src"><a href="${esc(p.url)}" target="_blank" rel="noopener">Listen to the full episode</a></div>`:''}</article>`;
 const dlHTML=x=>{const n=daysTo(x.deadline);return`<div class="dl"><div class="days">${n<=0?'Today':n}<small>${n<=0?'last day':n===1?'day left':'days left'}</small></div><div><div class="lbl" style="font-family:Archivo,sans-serif;font-weight:800;font-size:13px;color:var(--red)">${esc(x.type||'')} · due ${esc(fmt(x.deadline,{month:'short',day:'numeric'}))}</div><div class="t" style="font-family:Archivo,sans-serif;font-weight:800;font-size:19px">${esc(x.name)}</div><p style="margin:2px 0">${esc([x.prize,x.who].filter(Boolean).join(' · '))}</p>${/^https:\/\//.test(x.url||'')?`<div class="src"><a href="${esc(x.url)}" target="_blank" rel="noopener">Check the details and rules</a></div>`:''}</div></div>`};
 const NAV=[['today','Today'],...GENRES.slice(0,5).map(g=>[g[0],g[1]]),['writers','For writers'],['podcasts','Podcasts'],['shelf','My shelf'],['about','About']];
-const render=()=>{
+const render=()=>{SHARE=[];
   const eds=(data.editions||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
   const h=location.hash.slice(1);const isDate=/^\d{4}-\d{2}-\d{2}$/.test(h);
   const valid=['today','archive','about','podcasts','industry','writers','shelf',...GENRES.map(g=>g[0])];
@@ -245,9 +263,9 @@ const render=()=>{
     $('#stories').innerHTML=html;
     document.title='The Shelf Brief · '+fmt(ed.date,{month:'short',day:'numeric'});
   }else if(view==='writers'){
-    $('#gist').innerHTML=`<span class="k">For writers</span><p>One craft lesson a day, deadlines worth knowing, and what editors are buying.</p>`;
+    $('#gist').innerHTML=`<span class="k">For writers</span><p>What editors are buying now, plus one craft lesson a day and deadlines worth knowing.</p>`;
     const deals=eds.flatMap(e=>((e.writers||{}).deals||[]).map(x=>({...x,d:e.date}))).slice(0,15);
-    $('#stories').innerHTML=(W.craft?`<div class="wbox"><div class="cat">Craft note of the day</div><h3>${esc(W.craft.title)}</h3><div class="src" style="margin:0">From ${esc(W.craft.author)}${W.craft.source?', '+esc(W.craft.source):''}</div><ul>${(W.craft.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${srcLink(W.craft.url,'Read the full piece')}</div>`:'')+(W.prompt?`<div class="wbox" style="border-color:var(--red)"><div class="cat">Prompt of the day</div><p style="font-size:20px;margin:6px 0 0">${esc(W.prompt)}</p></div>`:'')+`<section class="genre"><h2 class="gh">Deadlines coming up</h2>${dls.length?dls.map(dlHTML).join(''):'<div class="quiet">No open deadlines listed right now.</div>'}<p class="src">Always check eligibility, fees and the exact deadline on the organizer's own page before you submit.</p></section>`+`<section class="genre"><h2 class="gh">What editors are buying</h2>${deals.length?deals.map(x=>`<div class="mini"><div><div class="lbl">${esc(gName(x.genre||'industry'))} · ${esc(fmt(x.d,{month:'short',day:'numeric'}))}</div><p>${esc(x.text)}</p>${srcLink(x.url,x.source)}</div></div>`).join(''):'<div class="quiet">New deals show up here every week.</div>'}</section>`;
+    $('#stories').innerHTML=`<section class="genre" style="margin-top:0"><h2 class="gh">What editors are buying now</h2>${deals.length?deals.map(x=>`<div class="mini"><div><div class="lbl">${esc(gName(x.genre||'industry'))} · ${esc(fmt(x.d,{month:'short',day:'numeric'}))}</div><p>${esc(x.text)}</p>${srcLink(x.url,x.source)}</div></div>`).join(''):'<div class="quiet">New deals show up here every week.</div>'}</section>`+(W.craft?`<div class="wbox"><div class="cat">Craft note of the day</div><h3>${esc(W.craft.title)}</h3><div class="src" style="margin:0">From ${esc(W.craft.author)}${W.craft.source?', '+esc(W.craft.source):''}</div><ul>${(W.craft.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${srcLink(W.craft.url,'Read the full piece')}</div>`:'')+(W.prompt?`<div class="wbox" style="border-color:var(--red)"><div class="cat">Prompt of the day</div><p style="font-size:20px;margin:6px 0 0">${esc(W.prompt)}</p></div>`:'')+`<section class="genre"><h2 class="gh">Deadlines coming up</h2>${dls.length?dls.map(dlHTML).join(''):'<div class="quiet">No open deadlines listed right now.</div>'}<p class="src">Always check eligibility, fees and the exact deadline on the organizer's own page before you submit.</p></section>`;
     document.title='The Shelf Brief · For writers';
   }else if(view==='shelf'){
     $('#gist').innerHTML=`<span class="k">My shelf</span><p>Pick your genres and Today shows only those. Save books as you go and they land on your TBR. It's all kept on this device, no sign-up.</p>`;
@@ -271,6 +289,46 @@ const render=()=>{
     document.title='The Shelf Brief · '+gName(view);
   }else document.title='The Shelf Brief · About';
 };
+
+/* ---------- share a story as an Instagram Story image ---------- */
+const GLABEL={romance:'Romance & romantasy',mystery:'Mystery & thriller',historical:'Historical fiction',fantasy:'Fantasy & sci-fi',bookclub:'Book club & literary',industry:'Publishing business'};
+function wrapLines(ctx,text,maxW){const words=String(text||'').split(/\s+/);const lines=[];let cur='';for(const w of words){const t=cur?cur+' '+w:w;if(ctx.measureText(t).width>maxW&&cur){lines.push(cur);cur=w}else cur=t}if(cur)lines.push(cur);return lines}
+async function storyImage(x){
+  try{await document.fonts.ready}catch(e){}
+  const W=1080,H=1920,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');
+  g.fillStyle='#111';g.fillRect(0,0,W,H);g.fillStyle='#ff4a3d';g.fillRect(0,0,W,22);
+  g.fillStyle='#f5f0e8';g.font='900 64px Archivo, Arial, sans-serif';g.fillText('The Shelf',90,190);const w1=g.measureText('The Shelf').width;g.fillStyle='#ff4a3d';g.fillText('.',90+w1,190);const w2=g.measureText('.').width;g.fillStyle='#f5f0e8';g.fillText('Brief',90+w1+w2,190);
+  g.fillStyle='#ff4a3d';g.font='800 36px Archivo, Arial, sans-serif';g.fillText((GLABEL[x.genre]||'Book news').toUpperCase(),90,420);
+  if(x.cat){g.fillStyle='#bdb5ab';g.font='600 34px Archivo, Arial, sans-serif';g.fillText(x.cat,90,475)}
+  let size=96;g.font=`800 ${size}px Archivo, Arial, sans-serif`;let lines=wrapLines(g,x.headline,900);
+  while(lines.length>6&&size>60){size-=6;g.font=`800 ${size}px Archivo, Arial, sans-serif`;lines=wrapLines(g,x.headline,900)}
+  g.fillStyle='#f5f0e8';let y=600;for(const l of lines){g.fillText(l,90,y);y+=size*1.12}
+  if(x.why){y+=40;g.font='italic 44px Newsreader, Georgia, serif';g.fillStyle='#d8cec3';const wl=wrapLines(g,x.why,880).slice(0,5);for(const l of wl){g.fillText(l,90,y);y+=60}}
+  g.fillStyle='#ff4a3d';g.fillRect(90,1640,900,4);
+  g.fillStyle='#f5f0e8';g.font='800 46px Archivo, Arial, sans-serif';g.fillText('Daily book news',90,1730);
+  g.fillStyle='#ff4a3d';g.font='800 46px Archivo, Arial, sans-serif';g.fillText('theshelfbrief.com',90,1800);
+  return await new Promise(r=>c.toBlob(r,'image/png'));
+}
+let shCur=null,shBlob=null,shUrl='';
+const caption=x=>{const tag=igOk(x.ig)?' @'+String(x.ig).replace(/^@/,''):'';return `${x.headline}${tag}\n\nThe daily book brief: theshelfbrief.com`};
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('button[data-share]');if(!b)return;
+  shCur=SHARE[+b.dataset.share];if(!shCur)return;
+  b.disabled=true;try{shBlob=await storyImage(shCur)}catch(err){shBlob=null}b.disabled=false;
+  if(shUrl)URL.revokeObjectURL(shUrl);shUrl=shBlob?URL.createObjectURL(shBlob):'';
+  $('#shmImg').src=shUrl;$('#shmDl').href=shUrl;
+  const tag=igOk(shCur.ig)?'@'+String(shCur.ig).replace(/^@/,''):'';
+  $('#shmTip').textContent='Post it to your Story, then add a link sticker to theshelfbrief.com'+(tag?` and a mention sticker for ${tag}.`:'.');
+  const canFile=!!(shBlob&&navigator.canShare&&navigator.canShare({files:[new File([shBlob],'story.png',{type:'image/png'})]}));
+  $('#shmShare').hidden=!canFile;
+  $('#shm').hidden=false;$('#shmClose').focus();
+  try{gtag('event','share_open',{headline:shCur.headline})}catch(err){}
+});
+$('#shmShare').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(caption(shCur))}catch(e){}try{await navigator.share({files:[new File([shBlob],'the-shelf-brief.png',{type:'image/png'})],text:caption(shCur)})}catch(e){}});
+$('#shmCopy').addEventListener('click',async()=>{const b=$('#shmCopy');try{await navigator.clipboard.writeText(caption(shCur));b.textContent='Copied'}catch(e){b.textContent='Copy blocked'}setTimeout(()=>b.textContent='Copy caption',1500)});
+$('#shmClose').addEventListener('click',()=>{$('#shm').hidden=true});
+$('#shm').addEventListener('click',e=>{if(e.target.id==='shm')$('#shm').hidden=true});
+addEventListener('keydown',e=>{if(e.key==='Escape')$('#shm').hidden=true});
 addEventListener('hashchange',()=>{if(data){render();scrollTo(0,0)}try{gtag('event','page_view',{page_title:document.title,page_location:location.href})}catch(e){}});
 const MAIL=()=>(data&&data.site&&/^[^@\s]+@[^@\s]+\.[a-z]+$/i.test(data.site.contactEmail||''))?data.site.contactEmail:'shelf.life.digest@gmail.com';
 const mailto=(sub,body)=>'mailto:'+MAIL()+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
