@@ -357,6 +357,7 @@ $('#idSend').addEventListener('click',async()=>{
   if(ok){$('#idMsg').value='';$('#idName').value='';updForms();thanks('Thank you! Your idea was sent.')}
   else{updForms();thanks('That didn\'t send. Please check your connection and try again.')}
 });
+$('#signup').addEventListener('submit',()=>{const em=$('#suEmail').value.trim();if(em){try{const f=new URLSearchParams();f.append('entry.1898254825',em);fetch('https://docs.google.com/forms/d/e/1FAIpQLSd0EQwR5dadboAfYectX2zJPRTlHYV49iiSD9BYfT0x1eD16A/formResponse',{method:'POST',mode:'no-cors',keepalive:true,body:f}).catch(()=>{})}catch(e){}try{gtag('event','sign_up',{method:'email'})}catch(e){}}});
 $('#signup').addEventListener('submit',()=>setTimeout(()=>{$('#suFine').textContent='Almost done: check the new tab, then confirm in the email follow.it sends you.';$('#suEmail').value=''},300));
 document.addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const go=()=>document.getElementById(a.dataset.jump).scrollIntoView({behavior:'smooth'});if($('#gridView').hidden){location.hash='today';setTimeout(go,60)}else go()});
 $('#ftIdea').addEventListener('click',e=>{if($('#gridView').hidden){e.preventDefault();location.hash='today';setTimeout(()=>$('#ideas').scrollIntoView(),50)}else{e.preventDefault();$('#ideas').scrollIntoView({behavior:'smooth'})}});
