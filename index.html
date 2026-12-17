@@ -161,7 +161,7 @@ footer a{color:inherit}
         <input id="idHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
         <button type="button" class="go" id="idSend" disabled>Send idea</button>
         <p class="fine" id="idFine" role="status">Goes straight to the Shelf Life team. No email app needed.</p>
-        <div class="alt" id="idAlt" hidden><a id="idGo" href="#" target="_blank" rel="noopener">Send with Gmail</a><a id="idMail" href="#">Other email app</a></div>
+
       </div>
     </aside>
   </div>
@@ -254,7 +254,6 @@ const idea=()=>{const m=$('#idMsg').value.trim();const n=$('#idName').value.trim
 const updForms=()=>{
   document.querySelectorAll('.mail').forEach(el=>el.textContent=MAIL());
   const i=idea();
-  $('#idGo').href=gmail(i.sub,i.body);$('#idMail').href=mailto(i.sub,i.body);
   if(!sending)$('#idSend').disabled=!i.ok;
 };
 let sending=false;
@@ -264,14 +263,14 @@ $('#idSend').addEventListener('click',async()=>{
   const i=idea();if(!i.ok||sending)return;
   if($('#idHp').value){thanks('Thanks! Your idea is on its way.');return}
   sending=true;const btn=$('#idSend');btn.disabled=true;btn.textContent='Sending…';
-  let ok=false;
+  let ok=false,j=null;
   try{const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),12000);
     const r=await fetch('https://formsubmit.co/ajax/'+MAIL(),{method:'POST',signal:ctl.signal,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:i.sub,_template:'box',_captcha:'false',type:$('#idType').value,idea:$('#idMsg').value.trim(),from:$('#idName').value.trim()||'(not given)',page:location.href})});
-    clearTimeout(t);const j=await r.json().catch(()=>({}));ok=r.ok&&String(j.success)!=='false';
+    clearTimeout(t);j=await r.json().catch(()=>({}));ok=r.ok&&String(j.success)!=='false';
   }catch(err){ok=false}
   sending=false;btn.textContent='Send idea';
-  if(ok){$('#idMsg').value='';$('#idName').value='';updForms();$('#idAlt').hidden=true;thanks('Thank you! Your idea was sent.')}
-  else{updForms();$('#idAlt').hidden=false;thanks('That didn\'t go through from here. You can send it by email instead:')}
+  if(ok){$('#idMsg').value='';$('#idName').value='';updForms();thanks('Thank you! Your idea was sent.')}
+  else{updForms();thanks(j&&j.message?'Not sent yet: '+String(j.message).slice(0,160):'That didn\'t send. Please try again in a minute.')}
 });
 document.addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const go=()=>document.getElementById(a.dataset.jump).scrollIntoView({behavior:'smooth'});if($('#gridView').hidden){location.hash='today';setTimeout(go,60)}else go()});
 $('#ftIdea').addEventListener('click',e=>{if($('#gridView').hidden){e.preventDefault();location.hash='today';setTimeout(()=>$('#ideas').scrollIntoView(),50)}else{e.preventDefault();$('#ideas').scrollIntoView({behavior:'smooth'})}});
