@@ -7,7 +7,7 @@ import json, datetime, html, os, re
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
 
-SITE = "https://shelflifedigest-jpg.github.io/shelf-life/"
+SITE = "https://theshelfbrief.com/"
 GENRES = [("romance", "Romance & romantasy", "Romance and romantasy book news"),
           ("mystery", "Mystery & thriller", "Mystery and thriller book news"),
           ("historical", "Historical fiction", "Historical fiction book news"),
@@ -75,7 +75,7 @@ def body(ed):
             name = f"{e(p.get('show'))}: {e(p.get('episode'))}"
             out.append(f'<li><a href="{e(u)}">{name}</a></li>' if u else f"<li>{name}</li>")
         out.append("</ul>")
-    out.append(f'<p><a href="{SITE}brief/{e(ed.get("date"))}/">Read the full brief on Shelf Life</a></p>')
+    out.append(f'<p><a href="{SITE}brief/{e(ed.get("date"))}/">Read the full brief on The Shelf Brief</a></p>')
     return "".join(out)
 
 
@@ -87,7 +87,7 @@ def build_feed(site, eds):
             dt = datetime.datetime.strptime(ed["date"], "%Y-%m-%d").replace(hour=10, minute=30, tzinfo=datetime.timezone.utc)
         except Exception:
             continue
-        title = ("Shelf Life weekly: " if ed.get("type") == "weekly" else "Shelf Life: ") + dt.strftime("%A, %b ") + str(dt.day)
+        title = ("The Shelf Brief weekly: " if ed.get("type") == "weekly" else "The Shelf Brief: ") + dt.strftime("%A, %b ") + str(dt.day)
         link = f"{SITE}brief/{ed['date']}/"
         items.append("<item>"
                      f"<title>{escape(title)}</title><link>{escape(link)}</link>"
@@ -95,7 +95,7 @@ def build_feed(site, eds):
                      f"<pubDate>{format_datetime(dt)}</pubDate>"
                      f"<description>{escape(body(ed))}</description></item>")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
-           f"<title>{escape(site.get('name') or 'Shelf Life')}</title><link>{SITE}</link>"
+           f"<title>{escape(site.get('name') or 'The Shelf Brief')}</title><link>{SITE}</link>"
            f'<atom:link href="{SITE}feed.xml" rel="self" type="application/rss+xml"/>'
            f"<description>{escape(site.get('tagline') or 'The daily book brief for readers and writers')}</description>"
            f"<language>en-us</language><lastBuildDate>{format_datetime(now)}</lastBuildDate>"
@@ -121,15 +121,15 @@ ul{padding-left:20px}li{margin:6px 0}footer{border-top:1px solid var(--line);pad
 
 
 def head(title, desc, canonical, extra_ld=None):
-    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Shelf Life", "url": SITE}]
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "The Shelf Brief", "url": SITE}]
     if extra_ld:
         ld.append(extra_ld)
     ld_txt = json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{e(canonical)}"><link rel="alternate" type="application/rss+xml" title="Shelf Life" href="{SITE}feed.xml">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Shelf Life"><meta property="og:title" content="{e(title)}">
+<link rel="canonical" href="{e(canonical)}"><link rel="alternate" type="application/rss+xml" title="The Shelf Brief" href="{SITE}feed.xml">
+<meta property="og:type" content="article"><meta property="og:site_name" content="The Shelf Brief"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canonical)}"><meta property="og:image" content="{SITE}og.png">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -138,12 +138,12 @@ def head(title, desc, canonical, extra_ld=None):
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9K6CG5FJ09"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-9K6CG5FJ09');</script>
 <script type="application/ld+json">{ld_txt}</script></head><body>
-<header><a href="{SITE}">Shelf Life</a><p>The daily book brief for readers and writers</p></header>
+<header><a href="{SITE}">The Shelf Brief</a><p>The daily book brief for readers and writers</p></header>
 <nav><a href="{SITE}">Today</a>{''.join(f'<a href="{SITE}{g}/">{e(n.split(" &")[0])}</a>' for g, n, _ in GENRES[:5])}<a href="{SITE}#writers">For writers</a></nav>
 <main>"""
 
 
-FOOT = f"""</main><footer>Shelf Life is an independent daily digest of public book news. Summaries are original; facts and quotes belong to the linked sources. <a href="{SITE}#about">About</a> · <a href="{SITE}feed.xml">RSS</a></footer></body></html>
+FOOT = f"""</main><footer>The Shelf Brief is an independent daily digest of public book news. Summaries are original; facts and quotes belong to the linked sources. <a href="{SITE}#about">About</a> · <a href="{SITE}feed.xml">RSS</a></footer></body></html>
 """
 
 
@@ -171,8 +171,8 @@ def brief_page(ed, prev_ed, next_ed):
     canon = f"{SITE}brief/{ds}/"
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": title[:110], "description": desc,
           "datePublished": ds, "dateModified": ds, "url": canon, "image": f"{SITE}og.png",
-          "publisher": {"@type": "Organization", "name": "Shelf Life", "url": SITE},
-          "author": {"@type": "Organization", "name": "Shelf Life"},
+          "publisher": {"@type": "Organization", "name": "The Shelf Brief", "url": SITE},
+          "author": {"@type": "Organization", "name": "The Shelf Brief"},
           "about": [s.get("headline", "") for s in stories][:8]}
     out = [head(title, desc, canon, ld)]
     out.append(f'<div class="meta">{"Weekly edition" if ed.get("type") == "weekly" else "Daily brief"} · {nice_date(ds)}</div>')
@@ -220,7 +220,7 @@ def brief_page(ed, prev_ed, next_ed):
             out.append(f"<h3>{e(p.get('show'))}: {e(p.get('episode'))}</h3><p>{e(p.get('summary'))}</p>")
             if u:
                 out.append(f'<p class="src"><a href="{e(u)}" rel="noopener">Listen</a></p>')
-    out.append(f'<p><a class="cta" href="{SITE}#{e(ds)}">Open the full Shelf Life site</a></p>')
+    out.append(f'<p><a class="cta" href="{SITE}#{e(ds)}">Open the full The Shelf Brief site</a></p>')
     nav = []
     if next_ed:
         nav.append(f'<a href="{SITE}brief/{next_ed["date"]}/">← {e(short_date(next_ed["date"]))}</a>')
@@ -234,7 +234,7 @@ def brief_page(ed, prev_ed, next_ed):
 
 def genre_page(gid, gname, gdesc, eds):
     canon = f"{SITE}{gid}/"
-    title = f"{gname} book news: the latest, updated daily | Shelf Life"
+    title = f"{gname} book news: the latest, updated daily | The Shelf Brief"
     rows = [(ed["date"], s) for ed in eds for s in (ed.get("stories") or []) if s.get("genre") == gid][:40]
     desc = f"{gdesc}: bestsellers, series news, screen adaptations and awards, summarized every morning."
     out = [head(title, desc, canon, {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": canon, "description": desc})]
@@ -247,7 +247,7 @@ def genre_page(gid, gname, gdesc, eds):
             out.append(f'<h2><a href="{SITE}brief/{ds}/" style="text-decoration:none">{e(nice_date(ds))}</a></h2>')
             last = ds
         out.append(story_html(s))
-    out.append(f'<p><a class="cta" href="{SITE}#{gid}">Open {e(gname)} on Shelf Life</a></p>')
+    out.append(f'<p><a class="cta" href="{SITE}#{gid}">Open {e(gname)} on The Shelf Brief</a></p>')
     out.append(FOOT)
     return "".join(out)
 
