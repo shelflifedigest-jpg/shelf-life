@@ -108,15 +108,16 @@ footer{border-top:1px solid var(--line);padding-block:22px;font-family:"Archivo"
 .box2 h3{margin:0 0 4px}
 .box2 p{font-size:15px;margin:0 0 10px;color:var(--soft)}
 .box2 label{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:13px;margin:8px 0 4px}
-.box2 input,.box2 select,.box2 textarea{width:100%;box-sizing:border-box;font:16px "Newsreader",serif;padding:10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.box2 input,.box2 select,.box2 textarea{width:100%;box-sizing:border-box;font:16px "Newsreader",serif;padding:10px;border:1px solid var(--soft);border-radius:8px;background:var(--bg);color:var(--ink)}
 .box2 textarea{min-height:96px;resize:vertical}
+.box2 input::placeholder,.box2 textarea::placeholder{color:var(--soft);opacity:1}
 .box2 .go{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;background:var(--red);color:#fff;border-radius:8px;font-family:"Archivo",sans-serif;font-weight:800;text-decoration:none}
 .box2 .go[aria-disabled=true]{opacity:.45;pointer-events:none}
 .box2 .fine{font-size:13px;margin:8px 0 0}
 footer a{color:inherit}
 .box2 .alt{display:flex;gap:8px;margin-top:8px}
-.box2 .alt a,.box2 .alt button{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);font:700 14px "Archivo",sans-serif;text-decoration:none;cursor:pointer}
-.box2 .alt [aria-disabled=true],.box2 .alt button:disabled{opacity:.45;pointer-events:none}
+.box2 .alt a,.box2 .alt button{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;border:1.5px solid var(--ink);border-radius:8px;background:transparent;color:var(--ink);font:700 14px "Archivo",sans-serif;text-decoration:none;cursor:pointer}
+.box2 .alt [aria-disabled=true],.box2 .alt button:disabled{opacity:.6;pointer-events:none}
 </style>
 <main class="band"><div class="wrap">
   <section id="aboutView" class="about" hidden>
