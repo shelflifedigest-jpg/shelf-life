@@ -1,0 +1,311 @@
+{
+ "site": {
+  "name": "Shelf Life",
+  "tagline": "Why books blow up. One short brief, every morning.",
+  "subscribeUrl": "",
+  "podcasts": [
+   {
+    "show": "No Write Way",
+    "host": "V. E. Schwab",
+    "url": "https://podcasts.apple.com/podcast/id1738545065",
+    "note": "Schwab talks craft with fellow authors"
+   },
+   {
+    "show": "Writing Excuses",
+    "host": "Mary Robinette Kowal, DongWon Song, Erin Roberts, Dan Wells, Howard Tayler",
+    "url": "https://writingexcuses.com/",
+    "note": "Short, practical episodes on the craft and business of writing"
+   },
+   {
+    "show": "Fiction Writing Made Easy",
+    "host": "Savannah Gilbo",
+    "url": "https://podcasts.apple.com/podcast/id1502307717",
+    "note": "A book coach's practical, step-by-step episodes on drafting and revising a novel"
+   },
+   {
+    "show": "Ink in Your Veins",
+    "host": "Rachael Herron",
+    "url": "https://castbox.fm/channel/Ink-in-Your-Veins-id2597478",
+    "note": "A bestselling author on writing with less perfectionism and more ease"
+   },
+   {
+    "show": "What Should I Read Next?",
+    "host": "Anne Bogel",
+    "url": "https://podcasts.apple.com/us/podcast/what-should-i-read-next%3F/id1073499086",
+    "note": "Reader-focused: what to read next and why"
+   },
+   {
+    "show": "Between the Covers",
+    "host": "David Naimon (Tin House)",
+    "url": "",
+    "note": "Long-form conversations with literary writers"
+   },
+   {
+    "show": "Smart Podcast, Trashy Books",
+    "host": "Sarah Wendell",
+    "url": "https://podcasts.apple.com/us/podcast/id1618827965",
+    "note": "Romance authors and readers"
+   }
+  ],
+  "deadlines": [
+   {
+    "name": "Mississippi Review Prize",
+    "type": "Contest",
+    "deadline": "2027-01-01",
+    "prize": "$1,000",
+    "who": "Fiction and poetry",
+    "url": "https://blankcanvaspost.substack.com/p/writing-contests-open-now-for-submissions"
+   },
+   {
+    "name": "Wisconsin Institute for Creative Writing Fellowship",
+    "type": "Fellowship",
+    "deadline": "2027-01-01",
+    "prize": "$42k+ and health benefits",
+    "who": "Fiction and poetry; MFA or PhD in creative writing, at most one book",
+    "url": "https://www.fountainpractice.com/opportunity-calendar"
+   },
+   {
+    "name": "Steinbeck Fellowships in Creative Writing (San José State)",
+    "type": "Fellowship",
+    "deadline": "2027-01-04",
+    "prize": "$15,000 for one year",
+    "who": "Fiction and nonfiction; must live in the Bay Area or nearby counties",
+    "url": "https://www.fountainpractice.com/opportunity-calendar"
+   },
+   {
+    "name": "Oxbelly Fiction Retreat (Greece)",
+    "type": "Retreat",
+    "deadline": "2027-01-12",
+    "prize": "All expenses covered",
+    "who": "Emerging prose fiction writers worldwide, unpublished welcome, no fee",
+    "url": "https://www.fountainpractice.com/opportunity-calendar"
+   },
+   {
+    "name": "Story Unlikely Short Story Contest",
+    "type": "Contest",
+    "deadline": "2027-01-14",
+    "prize": "$2,500 first prize",
+    "who": "Short story, any genre, free to enter",
+    "url": "https://wroteabook.org/free-writing-contests-december-2026-january-2027/"
+   },
+   {
+    "name": "Georgia Review Prose Prize",
+    "type": "Contest",
+    "deadline": "2027-01-15",
+    "prize": "$1,500",
+    "who": "Prose",
+    "url": "https://blankcanvaspost.substack.com/p/writing-contests-open-now-for-submissions"
+   }
+  ],
+  "contactEmail": "shelf.life.digest@gmail.com"
+ },
+ "editions": [
+  {
+   "date": "2026-12-16",
+   "gist": "Holiday buying is bending the bestseller lists, a 2015 novel is back thanks to one trailer, and the distributor behind a huge share of the book business is up for sale.",
+   "stories": [
+    {
+     "cat": "Blowing up",
+     "headline": "Sarah J. Maas retakes No. 1 as gift season kicks in",
+     "summary": "A Court of Splintered Harmony, book six in the A Court of Thorns and Roses series, climbed from No. 4 back to the top of the New York Times hardcover fiction list dated December 13, its fifth week on the list. John Grisham's The French Illusion jumped from No. 8 to No. 4 in its ninth week.",
+     "why": "December rewards series and brand-name authors: gift buyers pick names they already know. A series fan base also buys in waves, once at launch and again as presents.",
+     "source": "Books of Brilliance",
+     "url": "https://booksofbrilliance.com/2026/12/09/biggest-bestseller-winners-december-13-2026/",
+     "genre": "romance"
+    },
+    {
+     "cat": "Coming to screen",
+     "headline": "A 2015 novel is back on the lists because of one trailer",
+     "summary": "Kristin Hannah's The Nightingale has returned to the bestseller lists after the trailer for its film adaptation dropped this month. The movie isn't out until March 2027.",
+     "why": "A trailer works like a free ad campaign for the backlist: millions see it, and the book is the only way to get the story now. Expect another bump when the film opens.",
+     "source": "Book Riot",
+     "url": "https://bookriot.com/bestselling-books-december-10-2026/",
+     "genre": "historical"
+    },
+    {
+     "cat": "Blowing up",
+     "headline": "Rebecca Yarros switches genres and still debuts on the lists",
+     "summary": "Peculiar Stars, a contemporary romance from the author of Fourth Wing, made its first appearance on the bestseller lists this week. Apple TV bought the adaptation rights before the book was even published.",
+     "why": "Her readers follow her name, not the dragons. A screen deal before publication tells booksellers and readers the book is a big bet, which helps it land on front tables.",
+     "source": "Book Riot",
+     "url": "https://bookriot.com/bestselling-books-december-10-2026/",
+     "genre": "romance"
+    },
+    {
+     "cat": "Industry",
+     "headline": "Ingram, publishing's biggest distributor, is exploring a sale",
+     "summary": "Ingram Content Group, which prints, stores and ships books for a huge share of publishers and bookstores, said it is looking for a buyer. Publishing Perspectives called the news a shock to the industry.",
+     "why": "Most readers never hear the name, but Ingram is the plumbing behind a lot of indie bookstores and self-published authors. Whoever buys it could change prices and terms for both.",
+     "source": "Publishing Perspectives",
+     "url": "https://publishingperspectives.com/2026/12/around-the-book-world-monday-december-7-2026/",
+     "genre": "industry"
+    },
+    {
+     "cat": "New book coming",
+     "headline": "A newly discovered John le Carré novella is coming from Viking",
+     "summary": "Viking has acquired a newly discovered novella by the late spy novelist John le Carré. It was among the week's notable deals, alongside Random House winning Jordan Kisner's book on art-making and the American Shakers.",
+     "why": "A lost manuscript from a famous name sells itself: the discovery story is the marketing. Expect it to be positioned as an event release.",
+     "source": "Publishers Weekly",
+     "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/index.html",
+     "genre": "mystery"
+    },
+    {
+     "cat": "Coming to screen",
+     "headline": "Kevin Kline joins Meryl Streep in Netflix's The Corrections",
+     "summary": "Netflix's adaptation of Jonathan Franzen's 2001 National Book Award winner has added Kevin Kline, who will play Alfred Lambert opposite Meryl Streep as Enid.",
+     "why": "Star casting announcements send people back to 25-year-old novels. Paperback sales of The Corrections will likely rise long before the show airs.",
+     "source": "PureWow",
+     "url": "https://www.purewow.com/books/whats-new-in-books-december-2026",
+     "genre": "bookclub"
+    },
+    {
+     "cat": "Awards & lists",
+     "headline": "Min Jin Lee's American Hagwon is Amazon's best book of the year",
+     "summary": "Amazon named American Hagwon, Lee's long-awaited follow-up to Pachinko, its best book of 2026. Publishers Lunch's own year-end tally currently has Marlon James's The Disappearers and Patrick Radden Keefe's London Falling tied at the top.",
+     "why": "Year-end lists are December's biggest free promotion: a top spot puts a book on gift guides, store displays and recommendation emails right when people are shopping.",
+     "source": "PureWow",
+     "url": "https://www.purewow.com/books/whats-new-in-books-december-2026",
+     "genre": "bookclub"
+    },
+    {
+     "cat": "Trends",
+     "headline": "Amazon predicts dark romance and adult sticker books for 2027",
+     "summary": "Amazon's book team says dark romance and sticker books for adults will be big next year.",
+     "why": "Amazon sees what people search for before it shows up in sales. When it calls a trend publicly, publishers tend to fill that shelf fast.",
+     "source": "Publishers Lunch",
+     "url": "https://lunch.publishersmarketplace.com/",
+     "genre": "romance"
+    },
+    {
+     "cat": "Industry",
+     "headline": "MacKenzie Scott gives $7.5 million to the Literary Arts Fund",
+     "summary": "The gift pushes the fund past its initial $50 million goal to support nonprofit literary organizations.",
+     "why": "Nonprofit presses and reading programs launch many of the writers who later become bestsellers. This is money for the farm system.",
+     "source": "Publishers Weekly",
+     "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/index.html",
+     "genre": "industry"
+    },
+    {
+     "cat": "Industry",
+     "headline": "Korean publishers want 30 times the cover price to train AI on a book",
+     "summary": "The Korean Publishers Association is piloting a marketplace to license books for AI training, with about 300 publishers expected to take part and a proposed minimum fee of 30 times a book's retail price.",
+     "why": "Publishers everywhere are trying to set a price for training data. A public number like 30x gives everyone else a benchmark to negotiate from.",
+     "source": "Publishing Perspectives",
+     "url": "https://publishingperspectives.com/2026/12/around-the-book-world-monday-december-14-2026/",
+     "genre": "industry"
+    }
+   ],
+   "type": "daily",
+   "podcasts": [
+    {
+     "show": "Writing Excuses",
+     "host": "Mary Robinette Kowal and co-hosts",
+     "episode": "21.50: Now, Do It Again",
+     "date": "2026-12-13",
+     "url": "https://writingexcuses.com/21-50-now-do-it-again/",
+     "basis": "notes",
+     "summary": "How to write a sequel that keeps what readers loved about book one and still surprises them: what to keep, what to change, using the first ending to launch the next story, and catching new readers up without an info dump. Homework: pick something that ended too soon and pitch two sequels, one that turns up what you loved and one that would surprise you.",
+     "takeaways": []
+    },
+    {
+     "show": "Smart Podcast, Trashy Books",
+     "host": "Sarah Wendell",
+     "episode": "748. Holiday Wishes with Rhonda, Agnès, Carrie, and Elizabeth",
+     "date": "2026-12-11",
+     "url": "https://smartbitchestrashybooks.com/podcast/748-holiday-wishes-with-rhonda-agnes-carrie-and-elizabeth/",
+     "basis": "transcript",
+     "summary": "The annual Holiday Wishes episodes continue, with listeners sharing the books that made their year. Picks range from Sarina Bowen's low-angst hockey romance My Kind of Guy to Haley Cass's enemies-to-lovers country-singer romance The Whole Truth and Blair Fell's Disco Witches of Fire Island.",
+     "takeaways": [
+      "Comfort rereads count: one guest goes back to My Kind of Guy at bedtime for its low drama.",
+      "Emily Tesh's The Incandescent tells a magic-school story partly from a teacher's point of view.",
+      "Freida McFadden's The Witch surprised a skeptical reader with a twist she didn't see coming."
+     ]
+    },
+    {
+     "show": "What Should I Read Next?",
+     "host": "Anne Bogel",
+     "episode": "Ep 553: Books with a strong sense of winter",
+     "date": "2026-12-08",
+     "url": "https://modernmrsdarcy.com/553-episode/",
+     "basis": "transcript",
+     "summary": "Anne talks with Mel Joulwan and David Humphreys, hosts of the Strong Sense of Place podcast, about books that feel like winter. Their picks include Lucy Foley's The Hunting Party, Louise Penny's Bury Your Dead, Katherine Arden's The Bear and the Nightingale and Kristin Hannah's The Great Alone.",
+     "takeaways": [
+      "Winter does three jobs in a story: it sets the mood, it traps characters and drives the plot, and it stands in for grief, age or a pause before change.",
+      "A real sense of place goes past landmarks to home life and unspoken local rules; newcomers and returning natives make good narrators for it.",
+      "Bleak weather alone doesn't make a good winter book, so they mixed genres to reach readers who dislike winter."
+     ]
+    }
+   ],
+   "releases": [
+    {
+     "genre": "fantasy",
+     "title": "Chosen Son",
+     "author": "Adrienne Young",
+     "date": "2026-12-15",
+     "note": "Out December 15 from Saturday Books. A pick for readers who already love Young's earlier fantasy novels.",
+     "url": "https://inkandimaginings.com/december-2026-book-releases/"
+    }
+   ],
+   "readNext": [
+    {
+     "genre": "romance",
+     "because": "A Court of Splintered Harmony",
+     "title": "The Serpent and the Wings of Night",
+     "author": "Carissa Broadbent",
+     "why": "Dangerous immortal courts, sharp politics and a slow-burn romance, for when you finish the latest Maas."
+    },
+    {
+     "genre": "historical",
+     "because": "The Nightingale",
+     "title": "The Alice Network",
+     "author": "Kate Quinn",
+     "why": "Women in wartime, spy work and two timelines that close in on each other."
+    },
+    {
+     "genre": "bookclub",
+     "because": "The Corrections",
+     "title": "The Most Fun We Ever Had",
+     "author": "Claire Lombardo",
+     "why": "A big, funny, sad novel about grown children and the parents they can't quite escape."
+    }
+   ],
+   "buzz": [],
+   "writers": {
+    "craft": {
+     "title": "Love your messy process",
+     "author": "Sarah Blakley-Cartwright",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/i-love-my-broken-inefficient-writing-system/",
+     "date": "2026-12-11",
+     "points": [
+      "Comfort is a tool: the right cheap notebook and a fat marker can make it easier to show up.",
+      "Draft first, sort later. Let pages pile up and find the structure once the pieces start talking to each other.",
+      "A draft doesn't have to be a masterpiece. Dropping that pressure is what keeps you writing.",
+      "Keep what you cross out. An early line you rejected may turn out to be the one."
+     ]
+    },
+    "prompt": "Write the scene where a character opens a holiday gift and realizes the giver knows their secret. Don't name the secret.",
+    "deals": [
+     {
+      "genre": "mystery",
+      "text": "Viking acquired a newly discovered novella by John le Carré.",
+      "source": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/index.html"
+     },
+     {
+      "genre": "bookclub",
+      "text": "Pamela Dorman Books bought Temim Fruchter's novel about a missing indie rocker.",
+      "source": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/index.html"
+     },
+     {
+      "genre": "industry",
+      "text": "Random House won Jordan Kisner's nonfiction book on art-making and the American Shakers.",
+      "source": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/index.html"
+     }
+    ]
+   }
+  }
+ ]
+}

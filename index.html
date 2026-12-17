@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelf Life</title>
+<meta name="claude:search" content="A daily book news brief organized by genre (romance, mystery, historical fiction, fantasy, book club) plus a writers' section (craft notes, deadlines, book deals), podcast summaries and a personal TBR list: bestseller movers, new releases, series news, screen adaptations and awards, each with a short note on why it is selling or why it matters. Black masthead, a top menu of sections (today, bestsellers, screen, deals, industry, archive, about), bold headlines and red accents, with an about page and disclaimer. Similar to a morning newsletter or news digest.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#f2f2f2);--soft:light-dark(#555,#b5b5b5);--line:light-dark(#e3e3e3,#2c2c2c);--red:light-dark(#e2231a,#ff5a4f);--tint:light-dark(#fff1ef,#2a1513);--mast:#111;--mastInk:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Newsreader",Georgia,serif;overflow-x:clip}
+h1,h2,h3,.sans{font-family:"Archivo",system-ui,sans-serif}
+a{color:inherit}
+.band{padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--mast);color:var(--mastInk);padding-block:clamp(22px,4vw,44px)}
+header .top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+header h1{font-weight:900;font-size:clamp(46px,9vw,104px);line-height:.92;margin:0;letter-spacing:-.02em}
+header h1 i{font-style:normal;color:#ff4a3d}
+header .tag{font-family:"Newsreader",serif;font-style:italic;font-size:clamp(17px,2vw,21px);margin:10px 0 0;color:#d6d6d6;max-width:40ch}
+header .date{font-family:"Archivo",sans-serif;font-weight:600;font-size:15px;color:#d6d6d6;text-align:right}
+header .date b{display:block;color:#fff;font-size:20px}
+@media(max-width:600px){header .date{text-align:left}}
+.sub{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:#ff4a3d;color:#111;font-family:"Archivo",sans-serif;font-weight:800;text-decoration:none;margin-top:10px}
+</style>
+<header class="band"><div class="wrap">
+  <div class="top">
+    <div><h1>Shelf<i>.</i>Life</h1><p class="tag">Why books blow up. One short brief, every morning.</p></div>
+    <div class="date" id="date"></div>
+  </div>
+</div></header>
+
+<style>
+nav.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
+nav.top .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav.top a{flex:none;display:flex;align-items:center;min-height:48px;padding:0 14px;text-decoration:none;font-family:"Archivo",sans-serif;font-weight:800;font-size:15px;border-bottom:3px solid transparent;margin-bottom:-2px}
+nav.top a[aria-current=true]{color:var(--red);border-color:var(--red)}
+nav.top a.brand{font-weight:900;padding-left:0}
+.about{max-width:68ch;padding-block:28px 56px}
+.about h2{font-weight:900;font-size:clamp(30px,4vw,42px);line-height:1.05;margin:0 0 14px}
+.about h3{font-weight:800;font-size:20px;margin:28px 0 6px}
+.about p,.about li{margin:0 0 10px}
+.about .box{border:2px solid var(--ink);border-radius:12px;padding:16px 18px;margin-top:24px}
+.empty{padding:28px 0;color:var(--soft);font-family:"Archivo",sans-serif}
+section.genre{margin-bottom:8px}
+section.genre>h2.gh{font-weight:900;font-size:clamp(24px,3vw,32px);margin:28px 0 0;padding-bottom:8px;border-bottom:3px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+section.genre>h2.gh a{font-size:14px;font-weight:800;color:var(--red);text-decoration:none}
+.quiet{padding:16px 0;color:var(--soft);font-family:"Archivo",sans-serif;font-size:15px;border-bottom:1px solid var(--line)}
+.pod{padding:20px 0;border-bottom:1px solid var(--line)}
+.pod .show{font-family:"Archivo",sans-serif;font-weight:800;font-size:13px;color:var(--red)}
+.pod h3{font-family:"Archivo",sans-serif;font-weight:800;font-size:22px;line-height:1.15;margin:4px 0 8px}
+.pod ul{margin:6px 0 10px;padding-left:20px}
+.basis{font-family:"Archivo",sans-serif;font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:2px 8px;margin-left:6px;color:var(--soft)}
+.shows li{padding:8px 0;border-bottom:1px solid var(--line);list-style:none}
+.shows{padding:0}
+.mini{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}
+.mini .lbl{font-family:"Archivo",sans-serif;font-weight:800;font-size:13px;color:var(--red)}
+.mini .t{font-family:"Archivo",sans-serif;font-weight:800;font-size:19px;line-height:1.2;margin:2px 0 4px}
+.mini p{margin:0;font-size:16px}
+.save{font-family:"Archivo",sans-serif;font-weight:700;font-size:14px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.save[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.save:focus-visible,nav.top a:focus-visible,.chip:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wbox{border:2px solid var(--ink);border-radius:14px;padding:18px 20px;margin:20px 0}
+.wbox h3{font-family:"Archivo",sans-serif;font-weight:900;font-size:22px;margin:0 0 6px}
+.wbox ul{margin:8px 0;padding-left:20px}
+.dl{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.dl .days{font-family:"Archivo",sans-serif;font-weight:900;font-size:28px;color:var(--red);line-height:1}
+.dl .days small{display:block;font-size:12px;font-weight:700;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 20px}
+.chip{font-family:"Archivo",sans-serif;font-weight:700;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.story .when{font-family:"Archivo",sans-serif;font-size:13px;color:var(--soft);margin-left:8px;font-weight:600}
+</style>
+<nav class="top band" aria-label="Sections"><div class="wrap" id="nav"></div></nav>
+
+<style>
+.gist{border-bottom:1px solid var(--line);padding-block:22px}
+.gist p{margin:0;font-size:clamp(20px,2.4vw,26px);line-height:1.35;max-width:52ch}
+.gist .k{font-family:"Archivo",sans-serif;font-weight:800;font-size:14px;color:var(--red);display:block;margin-bottom:6px}
+main .grid{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:48px;padding-block:24px 56px}
+@media(max-width:860px){main .grid{grid-template-columns:minmax(0,1fr)}}
+.story{padding:22px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px}
+.story .n{font-family:"Archivo",sans-serif;font-weight:900;font-size:32px;color:var(--red);line-height:1}
+.cat{font-family:"Archivo",sans-serif;font-weight:800;font-size:13px;color:var(--red)}
+.story h2{font-weight:800;font-size:clamp(22px,2.6vw,28px);line-height:1.12;margin:4px 0 8px;letter-spacing:-.01em}
+.story p{margin:0 0 10px;max-width:66ch}
+.why{background:var(--tint);border-radius:10px;padding:10px 14px;max-width:66ch}
+.why b{font-family:"Archivo",sans-serif;font-size:14px;color:var(--red);display:block}
+.src{font-family:"Archivo",sans-serif;font-size:14px;color:var(--soft);margin-top:8px}
+.src a{color:var(--ink);font-weight:600}
+aside h3{font-weight:800;font-size:18px;margin:0 0 10px}
+aside ul{list-style:none;padding:0;margin:0 0 28px}
+aside li a{display:flex;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;font-family:"Archivo",sans-serif;font-size:15px;min-height:44px;align-items:center}
+aside li a[aria-current=true]{color:var(--red);font-weight:800}
+aside .note{font-size:15px;color:var(--soft)}
+.loading{padding:40px 0;color:var(--soft);font-family:"Archivo",sans-serif}
+footer{border-top:1px solid var(--line);padding-block:22px;font-family:"Archivo",sans-serif;font-size:14px;color:var(--soft)}
+.box2{background:var(--tint);border-radius:12px;padding:16px;margin:0 0 28px}
+.box2 h3{margin:0 0 4px}
+.box2 p{font-size:15px;margin:0 0 10px;color:var(--soft)}
+.box2 label{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:13px;margin:8px 0 4px}
+.box2 input,.box2 select,.box2 textarea{width:100%;box-sizing:border-box;font:16px "Newsreader",serif;padding:10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.box2 textarea{min-height:96px;resize:vertical}
+.box2 .go{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;background:var(--red);color:#fff;border-radius:8px;font-family:"Archivo",sans-serif;font-weight:800;text-decoration:none}
+.box2 .go[aria-disabled=true]{opacity:.45;pointer-events:none}
+.box2 .fine{font-size:13px;margin:8px 0 0}
+footer a{color:inherit}
+.box2 .alt{display:flex;gap:8px;margin-top:8px}
+.box2 .alt a,.box2 .alt button{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);font:700 14px "Archivo",sans-serif;text-decoration:none;cursor:pointer}
+.box2 .alt [aria-disabled=true],.box2 .alt button:disabled{opacity:.45;pointer-events:none}
+</style>
+<main class="band"><div class="wrap">
+  <section id="aboutView" class="about" hidden>
+    <h2>About Shelf Life</h2>
+    <p>Shelf Life is a short daily brief on books, organized by genre: romance and romantasy, mystery and thriller, historical fiction, fantasy and sci-fi, and book club picks. Each day you get up to three stories per genre: what's blowing up, what's new, series news, screen adaptations and awards, each with a quick note on why it's moving. Every Friday it's the Top 5 of the week for each genre. You'll also find new releases and read-next picks in every genre, a For writers page with a daily craft note, contest and fellowship deadlines, and the week's book deals, plus a roundup of writer and author podcasts. My shelf lets you pick your genres and keep a TBR list on your own device.</p>
+    <h3>How it's made</h3>
+    <p>Shelf Life is put together automatically every morning. AI tools search recent public reporting from book-industry and entertainment outlets, check each story against its original article, and write a short summary in their own words. Every story links to the source it came from.</p>
+    <p>Podcast summaries are written from each show's published transcript when there is one, and otherwise from the episode notes. Each one is labeled with which it came from and links to the full episode. Shelf Life doesn't host or reproduce any audio.</p>
+    <p>The "Why it's moving" notes are analysis and opinion about the marketing and business behind a book. They are not reporting and they are not statements of fact.</p>
+    <h3>Get in touch</h3>
+    <p>Story tips, book and podcast suggestions, corrections and ideas are welcome. Use the Idea box on any page, or write to <span class="mail"></span>.</p>
+    <div class="box">
+      <h3 style="margin-top:0">Disclaimer</h3>
+      <ul>
+        <li>Shelf Life is independent. It is not affiliated with, sponsored by or endorsed by any author, publisher, bookseller, studio, bestseller list or news outlet it mentions.</li>
+        <li>Summaries are original. Facts, reporting, podcast content and any short quotes belong to the linked sources and creators. Book titles, names and trademarks belong to their owners.</li>
+        <li>Because the brief is compiled automatically, it can contain mistakes or miss updates. Check the original source before you rely on anything here.</li>
+        <li>Nothing on Shelf Life is paid placement, and there are no affiliate links. "Read next" picks are editorial suggestions, not endorsements by the authors or publishers.</li>
+        <li>Contest, fellowship and submission listings are for information only. Always confirm eligibility, fees and deadlines with the organizer.</li>
+        <li>This is general information about the book business, not legal, financial or professional advice.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="gist" id="gist"><span class="k">Today in one line</span><p class="loading">Loading today's brief…</p></section>
+  <div class="grid" id="gridView">
+    <div id="stories" aria-live="polite"></div>
+    <aside>
+      <h3>Past briefs</h3>
+      <ul id="archive"></ul>
+      <p class="note">Every story is summarized in our own words and links to the original reporting. Read the full piece at the source.</p>
+      <div class="box2" id="ideas" style="margin-top:28px">
+        <h3>Idea box</h3>
+        <p>Tip us off to a story, suggest a book, a podcast or a deadline, or tell us what you'd like to see.</p>
+        <label for="idType">What is it?</label>
+        <select id="idType"><option>Story tip</option><option>Book to feature</option><option>Podcast to cover</option><option>Contest or deadline</option><option>Idea for the site</option><option>Something else</option></select>
+        <label for="idMsg">Your note</label>
+        <textarea id="idMsg" maxlength="1500" placeholder="Links welcome"></textarea>
+        <label for="idName">Name or handle (optional)</label>
+        <input id="idName" autocomplete="nickname" placeholder="@yourbookstagram">
+        <a class="go" id="idGo" href="#" target="_blank" rel="noopener" aria-disabled="true">Send with Gmail</a>
+        <div class="alt"><a id="idMail" href="#" aria-disabled="true">Other email app</a><button type="button" id="idCopy" disabled>Copy my note</button></div>
+        <p class="fine" id="idFine">Your note goes to <span class="mail"></span>.</p>
+      </div>
+    </aside>
+  </div>
+</div></main>
+<footer class="band"><div class="wrap">Shelf Life is an independent daily digest of public book-industry news. Summaries and analysis are original; facts and quotes belong to the linked sources. <a href="#ideas" id="ftIdea">Send an idea</a></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(d,o)=>new Date(d+'T12:00:00').toLocaleDateString('en-US',o);
+let data=null;
+const ls={get(k,d){try{const v=localStorage.getItem('sl.'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('sl.'+k,JSON.stringify(v))}catch(e){}}};
+const GENRES=[['romance','Romance','Romance & romantasy'],['mystery','Mystery','Mystery & thriller'],['historical','Historical','Historical fiction'],['fantasy','Fantasy','Fantasy & sci-fi'],['bookclub','Book club','Book club & literary'],['industry','Industry','The business of books']];
+const gOf=x=>GENRES.some(g=>g[0]===x.genre)?x.genre:'industry';
+const gName=id=>(GENRES.find(g=>g[0]===id)||GENRES[5])[2];
+let mine=ls.get('genres',[]);let tbr=ls.get('tbr',[]);
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const daysTo=s=>Math.round((new Date(s+'T12:00:00')-new Date(today()+'T12:00:00'))/864e5);
+const key=(t,a)=>(String(t)+'|'+String(a||'')).toLowerCase();
+const saveBtn=(t,a,u)=>{const k=key(t,a);const on=tbr.some(x=>x.k===k);return`<button class="save" data-save="${esc(k)}" data-t="${esc(t)}" data-a="${esc(a||'')}" data-u="${esc(u||'')}" aria-pressed="${on}">${on?'Saved':'Save to TBR'}</button>`};
+const srcLink=(u,s)=>/^https:\/\//.test(u||'')?`<div class="src">Source: <a href="${esc(u)}" target="_blank" rel="noopener">${esc(s||'Read more')}</a></div>`:'';
+const storyHTML=(x,i,date)=>`<article class="story"><div class="n">${i+1}</div><div><div class="cat">${esc(x.cat||'')}${date?`<span class="when">${esc(fmt(date,{month:'short',day:'numeric'}))}</span>`:''}</div><h2>${esc(x.headline)}</h2><p>${esc(x.summary)}</p>${x.why?`<div class="why"><b>Why it's moving</b>${esc(x.why)}</div>`:''}${srcLink(x.url,x.source)}</div></article>`;
+const relHTML=r=>`<div class="mini"><div><div class="lbl">Out this week${r.date?' · '+esc(fmt(r.date,{month:'short',day:'numeric'})):''}</div><div class="t">${esc(r.title)} <span style="font-weight:600">by ${esc(r.author)}</span></div><p>${esc(r.note||'')}</p>${srcLink(r.url,'Details')}</div>${saveBtn(r.title,r.author,r.url)}</div>`;
+const nextHTML=r=>`<div class="mini"><div><div class="lbl">Read next · if you loved ${esc(r.because)}</div><div class="t">${esc(r.title)} <span style="font-weight:600">by ${esc(r.author)}</span></div><p>${esc(r.why||'')}</p></div>${saveBtn(r.title,r.author,r.url)}</div>`;
+const buzzHTML=r=>`<div class="mini"><div><div class="lbl">Buzzing online${r.where?' · '+esc(r.where):''}</div><div class="t">${esc(r.title)}${r.author?` <span style="font-weight:600">by ${esc(r.author)}</span>`:''}</div><p>${esc(r.summary||'')}</p>${srcLink(r.url,r.source)}</div>${r.author?saveBtn(r.title,r.author,r.url):''}</div>`;
+const podHTML=p=>`<article class="pod"><div class="show">${esc(p.show)}${p.host?' · '+esc(p.host):''}${p.date?`<span class="when">${esc(fmt(p.date,{month:'short',day:'numeric'}))}</span>`:''}<span class="basis">${p.basis==='transcript'?'From the transcript':'From the episode notes'}</span></div><h3>${esc(p.episode)}</h3><p>${esc(p.summary)}</p>${(p.takeaways||[]).length?`<ul>${p.takeaways.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}${/^https:\/\//.test(p.url||'')?`<div class="src"><a href="${esc(p.url)}" target="_blank" rel="noopener">Listen to the full episode</a></div>`:''}</article>`;
+const dlHTML=x=>{const n=daysTo(x.deadline);return`<div class="dl"><div class="days">${n<=0?'Today':n}<small>${n<=0?'last day':n===1?'day left':'days left'}</small></div><div><div class="lbl" style="font-family:Archivo,sans-serif;font-weight:800;font-size:13px;color:var(--red)">${esc(x.type||'')} · due ${esc(fmt(x.deadline,{month:'short',day:'numeric'}))}</div><div class="t" style="font-family:Archivo,sans-serif;font-weight:800;font-size:19px">${esc(x.name)}</div><p style="margin:2px 0">${esc([x.prize,x.who].filter(Boolean).join(' · '))}</p>${/^https:\/\//.test(x.url||'')?`<div class="src"><a href="${esc(x.url)}" target="_blank" rel="noopener">Check the details and rules</a></div>`:''}</div></div>`};
+const NAV=[['today','Today'],...GENRES.slice(0,5).map(g=>[g[0],g[1]]),['writers','For writers'],['podcasts','Podcasts'],['shelf','My shelf'],['about','About']];
+const render=()=>{
+  const eds=(data.editions||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  const h=location.hash.slice(1);const isDate=/^\d{4}-\d{2}-\d{2}$/.test(h);
+  const valid=['today','archive','about','podcasts','industry','writers','shelf',...GENRES.map(g=>g[0])];
+  const view=isDate?'today':(valid.includes(h)?h:'today');
+  $('#nav').innerHTML=NAV.map(([id,l])=>`<a href="#${id}"${id==='today'?' class="brand"':''} aria-current="${id===view&&!(isDate&&eds[0]&&h!==eds[0].date)}">${esc(l)}</a>`).join('');
+  $('#aboutView').hidden=view!=='about';$('#gist').hidden=view==='about';$('#gridView').hidden=view==='about';
+  const s=data.site||{};
+  if(!eds.length){$('#stories').innerHTML='<p class="empty">No briefs yet.</p>';return}
+  const ed=(isDate&&eds.find(e=>e.date===h))||eds[0];
+  $('#date').innerHTML=`<b>${esc(fmt(ed.date,{weekday:'long'}))}</b>${esc(fmt(ed.date,{month:'long',day:'numeric',year:'numeric'}))}`;
+  $('#archive').innerHTML=eds.slice(0,30).map(e=>`<li><a href="#${esc(e.date)}" aria-current="${view==='today'&&e===ed}"><span>${esc(fmt(e.date,{weekday:'short',month:'short',day:'numeric'}))}${e.type==='weekly'?' · Top 5':''}</span><span>${(e.stories||[]).length} stories</span></a></li>`).join('')+`<li><a href="#archive"><span>All briefs</span><span>→</span></a></li>`;
+  const allPods=eds.flatMap(e=>(e.podcasts||[]).map(p=>({...p,date:p.date||e.date})));
+  const dls=(s.deadlines||[]).filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x.deadline||'')&&daysTo(x.deadline)>=0).sort((a,b)=>a.deadline.localeCompare(b.deadline));
+  const W=ed.writers||{};
+  if(view==='today'){
+    const weekly=ed.type==='weekly';
+    $('#gist').innerHTML=`<span class="k">${weekly?'Top 5 of the week':ed===eds[0]?'Today in one line':esc(fmt(ed.date,{weekday:'long',month:'long',day:'numeric'}))+' in one line'}</span><p>${esc(ed.gist)}</p>${mine.length?`<p class="src" style="font-size:14px;margin-top:8px">Showing your genres. <a href="#shelf">Change</a></p>`:''}`;
+    const st=ed.stories||[];
+    const show=g=>g==='industry'||!mine.length||mine.includes(g);
+    let html=GENRES.filter(g=>show(g[0])).map(g=>{const id=g[0];const xs=st.filter(x=>gOf(x)===id);const rel=(ed.releases||[]).filter(x=>x.genre===id);const nx=(ed.readNext||[]).filter(x=>x.genre===id);const bz=(ed.buzz||[]).filter(x=>x.genre===id);
+      if(id==='industry'&&!xs.length)return'';
+      const extra=bz.map(buzzHTML).join('')+rel.map(relHTML).join('')+nx.map(nextHTML).join('');
+      return`<section class="genre"><h2 class="gh">${esc(g[2])}${id!=='industry'?`<a href="#${id}">More ${esc(g[1].toLowerCase())} →</a>`:''}</h2>${xs.map((x,i)=>storyHTML(x,i)).join('')}${extra}${!xs.length&&!extra?'<div class="quiet">Quiet day in this genre. Nothing new worth your time.</div>':''}</section>`}).join('');
+    if(W.craft||dls.length)html+=`<section class="genre"><h2 class="gh">For writers today<a href="#writers">All of it →</a></h2>${W.craft?`<div class="mini"><div><div class="lbl">Craft note</div><div class="t">${esc(W.craft.title)}</div><p>${esc((W.craft.points||[])[0]||'')}</p></div></div>`:''}${dls.slice(0,2).map(dlHTML).join('')}</section>`;
+    if((ed.podcasts||[]).length)html+=`<section class="genre"><h2 class="gh">From the podcasts<a href="#podcasts">All episodes →</a></h2>${ed.podcasts.map(podHTML).join('')}</section>`;
+    $('#stories').innerHTML=html;
+    document.title='Shelf Life · '+fmt(ed.date,{month:'short',day:'numeric'});
+  }else if(view==='writers'){
+    $('#gist').innerHTML=`<span class="k">For writers</span><p>One craft lesson a day, deadlines worth knowing, and what editors are buying.</p>`;
+    const deals=eds.flatMap(e=>((e.writers||{}).deals||[]).map(x=>({...x,d:e.date}))).slice(0,15);
+    $('#stories').innerHTML=(W.craft?`<div class="wbox"><div class="cat">Craft note of the day</div><h3>${esc(W.craft.title)}</h3><div class="src" style="margin:0">From ${esc(W.craft.author)}${W.craft.source?', '+esc(W.craft.source):''}</div><ul>${(W.craft.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${srcLink(W.craft.url,'Read the full piece')}</div>`:'')+(W.prompt?`<div class="wbox" style="border-color:var(--red)"><div class="cat">Prompt of the day</div><p style="font-size:20px;margin:6px 0 0">${esc(W.prompt)}</p></div>`:'')+`<section class="genre"><h2 class="gh">Deadlines coming up</h2>${dls.length?dls.map(dlHTML).join(''):'<div class="quiet">No open deadlines listed right now.</div>'}<p class="src">Always check eligibility, fees and the exact deadline on the organizer's own page before you submit.</p></section>`+`<section class="genre"><h2 class="gh">What editors are buying</h2>${deals.length?deals.map(x=>`<div class="mini"><div><div class="lbl">${esc(gName(x.genre||'industry'))} · ${esc(fmt(x.d,{month:'short',day:'numeric'}))}</div><p>${esc(x.text)}</p>${srcLink(x.url,x.source)}</div></div>`).join(''):'<div class="quiet">New deals show up here every week.</div>'}</section>`;
+    document.title='Shelf Life · For writers';
+  }else if(view==='shelf'){
+    $('#gist').innerHTML=`<span class="k">My shelf</span><p>Pick your genres and Today shows only those. Save books as you go and they land on your TBR. It's all kept on this device, no sign-up.</p>`;
+    $('#stories').innerHTML=`<div class="chips" role="group" aria-label="My genres">${GENRES.slice(0,5).map(g=>`<button class="chip" data-genre="${g[0]}" aria-pressed="${mine.includes(g[0])}">${esc(g[2])}</button>`).join('')}</div><section class="genre"><h2 class="gh">My TBR <span class="src" style="margin:0">${tbr.length} saved</span></h2>${tbr.length?tbr.map(x=>`<div class="mini"><div><div class="t">${esc(x.t)}${x.a?` <span style="font-weight:600">by ${esc(x.a)}</span>`:''}</div>${/^https:\/\//.test(x.u||'')?`<div class="src"><a href="${esc(x.u)}" target="_blank" rel="noopener">Details</a></div>`:''}</div><button class="save" data-remove="${esc(x.k)}">Remove</button></div>`).join(''):'<div class="quiet">Nothing saved yet. Tap "Save to TBR" on any book.</div>'}</section>`;
+    document.title='Shelf Life · My shelf';
+  }else if(view==='archive'){
+    $('#gist').innerHTML=`<span class="k">Archive</span><p>Every brief so far, newest first.</p>`;
+    $('#stories').innerHTML=eds.map(e=>`<article class="story"><div class="n" style="font-size:20px">${esc(fmt(e.date,{month:'short',day:'numeric'}))}</div><div>${e.type==='weekly'?'<div class="cat">Top 5 of the week</div>':''}<h2><a href="#${esc(e.date)}" style="text-decoration:none">${esc(e.gist)}</a></h2><div class="src">${(e.stories||[]).length} stories · ${esc((e.stories||[]).slice(0,3).map(x=>x.headline).join(' · '))}</div></div></article>`).join('');
+    document.title='Shelf Life · Archive';
+  }else if(view==='podcasts'){
+    $('#gist').innerHTML=`<span class="k">Podcasts</span><p>New episodes from writer and author podcasts, summarized so you know which ones to play.</p>`;
+    const shows=(s.podcasts||[]);
+    $('#stories').innerHTML=(allPods.length?allPods.map(podHTML).join(''):'<p class="empty">New episode summaries show up here as the shows release them.</p>')+(shows.length?`<section class="genre"><h2 class="gh">Shows we follow</h2><ul class="shows">${shows.map(p=>`<li><b class="sans">${/^https:\/\//.test(p.url||'')?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.show)}</a>`:esc(p.show)}</b> · ${esc(p.host)}<br><span style="color:var(--soft)">${esc(p.note||'')}</span></li>`).join('')}</ul></section>`:'');
+    document.title='Shelf Life · Podcasts';
+  }else if(view!=='about'){
+    const items=eds.flatMap(e=>(e.stories||[]).filter(x=>gOf(x)===view).map(x=>({x,d:e.date})));
+    const extras=eds.slice(0,7).flatMap(e=>[...(e.buzz||[]).filter(x=>x.genre===view).map(buzzHTML),...(e.releases||[]).filter(x=>x.genre===view).map(relHTML),...(e.readNext||[]).filter(x=>x.genre===view).map(nextHTML)]);
+    $('#gist').innerHTML=`<span class="k">${esc(gName(view))}</span><p>${esc({romance:'What romance and romantasy readers are buying, and what is coming next.',mystery:'The thrillers and mysteries everyone is talking about.',historical:'Historical fiction on the lists, on screen and on the way.',fantasy:'Fantasy and sci-fi: breakouts, sequels and adaptations.',bookclub:'The book club and literary picks people are actually reading.',industry:'Publishers, bookstores, distribution, AI and the law.'}[view]||'')}</p>`;
+    $('#stories').innerHTML=(items.length?items.map((o,i)=>storyHTML(o.x,i,o.d)).join(''):'')+(extras.length?`<section class="genre"><h2 class="gh">New, buzzing and what to read next</h2>${extras.join('')}</section>`:'')||'<p class="empty">Nothing in this genre yet. Check back tomorrow morning.</p>';
+    if(!items.length&&!extras.length)$('#stories').innerHTML='<p class="empty">Nothing in this genre yet. Check back tomorrow morning.</p>';
+    document.title='Shelf Life · '+gName(view);
+  }else document.title='Shelf Life · About';
+};
+addEventListener('hashchange',()=>{if(data){render();scrollTo(0,0)}});
+const MAIL=()=>(data&&data.site&&/^[^@\s]+@[^@\s]+\.[a-z]+$/i.test(data.site.contactEmail||''))?data.site.contactEmail:'shelf.life.digest@gmail.com';
+const mailto=(sub,body)=>'mailto:'+MAIL()+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
+const gmail=(sub,body)=>'https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(MAIL())+'&su='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
+const idea=()=>{const m=$('#idMsg').value.trim();const n=$('#idName').value.trim();return{sub:'Shelf Life idea: '+$('#idType').value,body:m+(n?'\n\nFrom: '+n:''),ok:m.length>2}};
+const updForms=()=>{
+  document.querySelectorAll('.mail').forEach(el=>el.textContent=MAIL());
+  const i=idea();
+  $('#idGo').href=gmail(i.sub,i.body);$('#idMail').href=mailto(i.sub,i.body);
+  $('#idGo').setAttribute('aria-disabled',String(!i.ok));$('#idMail').setAttribute('aria-disabled',String(!i.ok));$('#idCopy').disabled=!i.ok;
+};
+['#idMsg','#idName','#idType'].forEach(s=>{$(s).addEventListener('input',updForms);$(s).addEventListener('change',updForms)});
+const thanks=t=>{$('#idFine').textContent=t};
+$('#idGo').addEventListener('click',()=>thanks('A Gmail tab should open with your note ready. Just hit Send. Thank you!'));
+$('#idMail').addEventListener('click',()=>thanks('If no email app opened, use Copy my note and email it to '+MAIL()+'.'));
+$('#idCopy').addEventListener('click',async()=>{const i=idea();const txt='To: '+MAIL()+'\nSubject: '+i.sub+'\n\n'+i.body;let ok=false;try{await navigator.clipboard.writeText(txt);ok=true}catch(err){try{const t=document.createElement('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(e2){}}thanks(ok?'Copied. Paste it into an email to '+MAIL()+'. Thank you!':'Copy didn\'t work here. Please email your note to '+MAIL()+'.')});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const go=()=>document.getElementById(a.dataset.jump).scrollIntoView({behavior:'smooth'});if($('#gridView').hidden){location.hash='today';setTimeout(go,60)}else go()});
+$('#ftIdea').addEventListener('click',e=>{if($('#gridView').hidden){e.preventDefault();location.hash='today';setTimeout(()=>$('#ideas').scrollIntoView(),50)}else{e.preventDefault();$('#ideas').scrollIntoView({behavior:'smooth'})}});
+$('#stories').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.save){const k=b.dataset.save;const i=tbr.findIndex(x=>x.k===k);if(i>=0)tbr.splice(i,1);else tbr.unshift({k,t:b.dataset.t,a:b.dataset.a,u:b.dataset.u});ls.set('tbr',tbr);document.querySelectorAll(`button[data-save="${CSS.escape(k)}"]`).forEach(x=>{const on=i<0;x.setAttribute('aria-pressed',on);x.textContent=on?'Saved':'Save to TBR'})}
+  if(b.dataset.remove){tbr=tbr.filter(x=>x.k!==b.dataset.remove);ls.set('tbr',tbr);render()}
+  if(b.dataset.genre){const g=b.dataset.genre;mine=mine.includes(g)?mine.filter(x=>x!==g):[...mine,g];ls.set('genres',mine);render()}
+});
+fetch('edition.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{data=j;render();updForms()}).catch(()=>{data={editions:[]};render();updForms();$('#gist').innerHTML='<p class="loading">Today\'s brief couldn\'t load. Try refreshing in a minute.</p>'});
+}
+</script>
+</body>
+</html>
