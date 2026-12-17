@@ -112,10 +112,10 @@ footer{border-top:1px solid var(--line);padding-block:22px;font-family:"Archivo"
 .box2 textarea{min-height:96px;resize:vertical}
 .box2 input::placeholder,.box2 textarea::placeholder{color:var(--soft);opacity:1}
 .box2 .go{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;background:var(--red);color:#fff;border-radius:8px;font-family:"Archivo",sans-serif;font-weight:800;text-decoration:none}
-.box2 .go[aria-disabled=true]{opacity:.45;pointer-events:none}
+.box2 .go[aria-disabled=true],.box2 .go:disabled{opacity:.45;pointer-events:none}
+.box2 button.go{width:100%;border:0;cursor:pointer;font-size:16px}
 .box2 .fine{font-size:13px;margin:8px 0 0}
 footer a{color:inherit}
-.box2 .go.ig{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
 .box2 .alt{display:flex;gap:8px;margin-top:8px}
 .box2 .alt a,.box2 .alt button{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;border:1.5px solid var(--ink);border-radius:8px;background:transparent;color:var(--ink);font:700 14px "Archivo",sans-serif;text-decoration:none;cursor:pointer}
 .box2 .alt [aria-disabled=true],.box2 .alt button:disabled{opacity:.6;pointer-events:none}
@@ -158,10 +158,10 @@ footer a{color:inherit}
         <textarea id="idMsg" maxlength="1500" placeholder="Links welcome"></textarea>
         <label for="idName">Name or handle (optional)</label>
         <input id="idName" autocomplete="nickname" placeholder="@yourbookstagram">
-        <a class="go" id="idGo" href="#" target="_blank" rel="noopener" aria-disabled="true">Send with Gmail</a>
-        <div class="alt"><a id="idMail" href="#" aria-disabled="true">Other email app</a><button type="button" id="idCopy" disabled>Copy my note</button></div>
-        <a class="go ig" href="https://ig.me/m/andreasauthor" target="_blank" rel="noopener">Or DM it on Instagram</a>
-        <p class="fine" id="idFine">Email goes to <span class="mail"></span>. Instagram DMs go to @andreasauthor.</p>
+        <input id="idHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+        <button type="button" class="go" id="idSend" disabled>Send idea</button>
+        <p class="fine" id="idFine" role="status">Goes straight to the Shelf Life team. No email app needed.</p>
+        <div class="alt" id="idAlt" hidden><a id="idGo" href="#" target="_blank" rel="noopener">Send with Gmail</a><a id="idMail" href="#">Other email app</a></div>
       </div>
     </aside>
   </div>
@@ -255,13 +255,24 @@ const updForms=()=>{
   document.querySelectorAll('.mail').forEach(el=>el.textContent=MAIL());
   const i=idea();
   $('#idGo').href=gmail(i.sub,i.body);$('#idMail').href=mailto(i.sub,i.body);
-  $('#idGo').setAttribute('aria-disabled',String(!i.ok));$('#idMail').setAttribute('aria-disabled',String(!i.ok));$('#idCopy').disabled=!i.ok;
+  if(!sending)$('#idSend').disabled=!i.ok;
 };
+let sending=false;
 ['#idMsg','#idName','#idType'].forEach(s=>{$(s).addEventListener('input',updForms);$(s).addEventListener('change',updForms)});
 const thanks=t=>{$('#idFine').textContent=t};
-$('#idGo').addEventListener('click',()=>thanks('A Gmail tab should open with your note ready. Just hit Send. Thank you!'));
-$('#idMail').addEventListener('click',()=>thanks('If no email app opened, use Copy my note and email it to '+MAIL()+'.'));
-$('#idCopy').addEventListener('click',async()=>{const i=idea();const txt='To: '+MAIL()+'\nSubject: '+i.sub+'\n\n'+i.body;let ok=false;try{await navigator.clipboard.writeText(txt);ok=true}catch(err){try{const t=document.createElement('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(e2){}}thanks(ok?'Copied. Paste it into an email to '+MAIL()+'. Thank you!':'Copy didn\'t work here. Please email your note to '+MAIL()+'.')});
+$('#idSend').addEventListener('click',async()=>{
+  const i=idea();if(!i.ok||sending)return;
+  if($('#idHp').value){thanks('Thanks! Your idea is on its way.');return}
+  sending=true;const btn=$('#idSend');btn.disabled=true;btn.textContent='Sending…';
+  let ok=false;
+  try{const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),12000);
+    const r=await fetch('https://formsubmit.co/ajax/'+MAIL(),{method:'POST',signal:ctl.signal,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:i.sub,_template:'box',_captcha:'false',type:$('#idType').value,idea:$('#idMsg').value.trim(),from:$('#idName').value.trim()||'(not given)',page:location.href})});
+    clearTimeout(t);const j=await r.json().catch(()=>({}));ok=r.ok&&String(j.success)!=='false';
+  }catch(err){ok=false}
+  sending=false;btn.textContent='Send idea';
+  if(ok){$('#idMsg').value='';$('#idName').value='';updForms();$('#idAlt').hidden=true;thanks('Thank you! Your idea was sent.')}
+  else{updForms();$('#idAlt').hidden=false;thanks('That didn\'t go through from here. You can send it by email instead:')}
+});
 document.addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const go=()=>document.getElementById(a.dataset.jump).scrollIntoView({behavior:'smooth'});if($('#gridView').hidden){location.hash='today';setTimeout(go,60)}else go()});
 $('#ftIdea').addEventListener('click',e=>{if($('#gridView').hidden){e.preventDefault();location.hash='today';setTimeout(()=>$('#ideas').scrollIntoView(),50)}else{e.preventDefault();$('#ideas').scrollIntoView({behavior:'smooth'})}});
 $('#stories').addEventListener('click',e=>{
