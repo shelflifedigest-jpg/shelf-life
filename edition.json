@@ -101,6 +101,204 @@
  },
  "editions": [
   {
+   "date": "2026-12-17",
+   "type": "daily",
+   "gist": "Netflix dropped a new Narnia trailer a day after Middle-earth's first Hunt for Gollum teaser, a murder-mystery puzzle book is the UK's top seller, and Jhumpa Lahiri's Unaccustomed Earth reaches Netflix today.",
+   "stories": [
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "Greta Gerwig's Narnia gets a new trailer and poster",
+     "summary": "Netflix released a new trailer, images and the main poster for Narnia: The Magician's Nephew, Greta Gerwig's adaptation of the C. S. Lewis novel. The film opens in theaters worldwide on February 12, 2027, with Emma Mackey as Jadis, Daniel Craig as Uncle Andrew and Meryl Streep voicing Aslan.",
+     "why": "The Magician's Nephew is the Narnia book many readers skipped, since it is a prequel. Expect a run on boxed sets and first-time reads before February.",
+     "source": "The Viewer's Perspective",
+     "url": "https://theviewersperspective.com/2026/12/15/narnia-the-magicians-nephew-new-trailer/"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "First Hunt for Gollum teaser puts Jamie Dornan's Aragorn on screen",
+     "summary": "Warner Bros. and New Line released the first teaser for The Lord of the Rings: The Hunt for Gollum, directed by Andy Serkis, who also plays Gollum. Ian McKellen and Elijah Wood return alongside newcomers Jamie Dornan, Kate Winslet, Anya Taylor-Joy and Leo Woodall, and the film opens December 17, 2027.",
+     "why": "The story fills a gap Tolkien only sketched, between The Hobbit and Fellowship, so the appendices and Unfinished Tales are about to get a lot more readers.",
+     "source": "Flickering Myth",
+     "url": "https://www.flickeringmyth.com/return-to-middle-earth-with-the-lord-of-the-rings-the-hunt-for-gollum-teaser-trailer/"
+    },
+    {
+     "genre": "mystery",
+     "cat": "Blowing up",
+     "headline": "A murder-mystery puzzle book is the UK's top seller",
+     "summary": "Murdoku by M. Garand, a puzzle book that pairs sudoku-style grids with murder mysteries, was No. 1 on LoveReading's UK chart for the week ending December 12. G. T. Karber's Murdle entered at No. 15, and Richard Osman's We Chase Shadows climbed to No. 13.",
+     "why": "Solve-it-yourself mysteries make easy gifts for crime readers, and they sell to people who already have every Osman. Publishers have noticed: expect more puzzle tie-ins on the mystery table next year.",
+     "source": "LoveReading",
+     "url": "https://www.lovereading.co.uk/genres/lrt10/uk-top-10-books"
+    },
+    {
+     "genre": "historical",
+     "cat": "Blowing up",
+     "headline": "The Calamity Club tops the indie-press fiction list",
+     "summary": "Kathryn Stockett's The Calamity Club, her Depression-era Mississippi novel and first book since The Help, was No. 1 on the Independent Press Top 40 fiction list for the week ending December 13, based on sales in independent bookstores. Claire Keegan's Small Things Like These was No. 4.",
+     "why": "A big, warm, 600-plus-page historical is a classic holiday gift, and Stockett's name sells it to readers who rarely buy new hardcovers.",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/the-independent-press-top-40-bestsellers-fiction-46/"
+    },
+    {
+     "genre": "romance",
+     "cat": "Coming to screen",
+     "headline": "Hulu picks up Meg Cabot's new ranch romance, Kissing Cowboys",
+     "summary": "Days after Meg Cabot published Kissing Cowboys, the first of a planned two-book YA series about a New York teen stuck on a Montana school ranch, Hulu picked up the rights for a TV series. Erin and Sara Foster, the sisters behind Nobody Wants This, are producing with Cabot, and a writer is still being sought.",
+     "why": "A love triangle plus a cowboy setting is a proven streaming formula, and the Princess Diaries author's name brings in millennial readers along with teens.",
+     "source": "TV Insider",
+     "url": "https://www.tvinsider.com/swooon/1326314/kissing-cowboys-series-cast-release-date-plot-updates/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Coming to screen",
+     "headline": "Jhumpa Lahiri's Unaccustomed Earth arrives on Netflix today",
+     "summary": "Netflix's series based on Lahiri's 2008 story collection premieres December 17, with Freida Pinto as Parul Chaudhury and Siddharth as Amith. Showrunner Madhuri Shekar turns the separate stories into one drama about a family that moves from India to Cambridge, Massachusetts.",
+     "why": "Linking stand-alone stories into one show is a big swing, and book clubs will want to compare. The collection is short enough to read before the binge.",
+     "source": "The Hollywood Reporter India",
+     "url": "https://www.hollywoodreporterindia.com/features/insight/netflix-reveals-first-look-of-unaccustomed-earth-freida-pinto-and-siddharth-star-in-this-diaspora-family-drama-set-for-december-release"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Awards & lists",
+     "headline": "National Book Critics Circle names its fiction longlist",
+     "summary": "The NBCC announced ten books on its fiction longlist, including Edwidge Danticat's Dèy, Ben Lerner's Transcription, Karl Ove Knausgaard's The School of Night and May We Feed the King. Winners will be announced in March.",
+     "why": "Critics' prizes favor quieter books than the bestseller lists do, so this is a good list for book clubs looking past the year's obvious picks.",
+     "source": "Book Riot",
+     "url": "https://bookriot.com/national-book-critics-circle-longlist-for-fiction/"
+    },
+    {
+     "genre": "industry",
+     "cat": "Industry",
+     "headline": "Spotify adds a no-hours-needed audiobook shelf of about 10,000 titles",
+     "summary": "Spotify announced Audiobooks+ changes, including an unlimited-listening catalog of about 10,000 titles in the US, UK, Canada, Australia and New Zealand that don't count against monthly hours. A new 30-hour add-on brings Premium users to as many as 45 hours a month in some countries.",
+     "why": "Monthly hour caps were the main complaint from heavy listeners. Titles like Fourth Wing and The Housemaid in the unlimited set show Spotify is chasing the BookTok crowd directly.",
+     "source": "Publishing Perspectives",
+     "url": "https://publishingperspectives.com/2026/12/spotify-announces-more-audiobooks-options/"
+    }
+   ],
+   "releases": [
+    {
+     "genre": "romance",
+     "title": "Rabbit Rabbit",
+     "author": "Jennifer E. Smith",
+     "date": "2026-12-15",
+     "note": "A 39-year-old who wants a baby on her own falls for a Scottish conservationist who doesn't want children. For readers who like their romance with real stakes.",
+     "url": "https://bookriot.com/new-book-releases-december-15-2026/"
+    },
+    {
+     "genre": "mystery",
+     "title": "Face Last Seen",
+     "author": "Jeffery Deaver and Isabella Maldonado",
+     "date": "2026-12-15",
+     "note": "Third Sanchez and Heron techno-thriller: an agent and a hacker chase a stolen AI weapon. For readers who like their thrillers fast and gadget-heavy.",
+     "url": "https://mysterytribune.com/20-best-crime-mystery-and-thriller-books-of-december-2026/"
+    },
+    {
+     "genre": "mystery",
+     "title": "They Only Found Her",
+     "author": "Emy McGuire",
+     "date": "2026-12-15",
+     "note": "Five members of a wealthy family vanish from their island party and only one is found; a podcaster digs in. Dual-timeline suspense for locked-island fans.",
+     "url": "https://mysterytribune.com/20-best-crime-mystery-and-thriller-books-of-december-2026/"
+    },
+    {
+     "genre": "bookclub",
+     "title": "Between You a River",
+     "author": "Kimberly Garza",
+     "date": "2026-12-15",
+     "note": "Two estranged sisters return to the Philippine island of Mindoro after their mother's death to decide the fate of family land. A family saga for book clubs.",
+     "url": "https://bookriot.com/new-book-releases-december-15-2026/"
+    }
+   ],
+   "readNext": [
+    {
+     "genre": "fantasy",
+     "because": "The Magician's Nephew",
+     "title": "The Ten Thousand Doors of January",
+     "author": "Alix E. Harrow",
+     "why": "Doors between worlds and a girl who finds a book that changes everything, written as a love letter to stories."
+    },
+    {
+     "genre": "mystery",
+     "because": "Murdoku",
+     "title": "The Westing Game",
+     "author": "Ellen Raskin",
+     "why": "The original puzzle-mystery: sixteen heirs, one strange will, and clues the reader can solve along with them."
+    },
+    {
+     "genre": "historical",
+     "because": "The Calamity Club",
+     "title": "The Four Winds",
+     "author": "Kristin Hannah",
+     "why": "Another Depression-era story of women holding a family together, set in the Dust Bowl."
+    },
+    {
+     "genre": "romance",
+     "because": "Kissing Cowboys",
+     "title": "My Life with the Walter Boys",
+     "author": "Ali Novak",
+     "why": "A city girl, a house full of boys and a love triangle, the book the publisher itself compares Cabot's to."
+    },
+    {
+     "genre": "bookclub",
+     "because": "Unaccustomed Earth",
+     "title": "A Place for Us",
+     "author": "Fatima Farheen Mirza",
+     "why": "An Indian-American family saga told from shifting points of view, about parents' hopes and children's choices."
+    }
+   ],
+   "buzz": [],
+   "writers": {
+    "craft": {
+     "title": "Unstick a memoir with a timeline",
+     "author": "Joshua Doležal",
+     "source": "Jane Friedman",
+     "url": "https://janefriedman.com/find-the-bullet-hole-break-writers-block-with-a-timeline/",
+     "date": "2026-12-15",
+     "points": [
+      "Block is often doubt, not a lack of ideas: you suspect your life isn't worth writing about.",
+      "Draw a line from birth to now and mark big and small moments. Listing them shakes loose other scenes.",
+      "Chase the mysteries: memory gaps and family stories that don't match make better essays than tidy milestones.",
+      "Zoom in on one place and one time, and ask yourself specific sensory questions to pull up images a general memory skips.",
+      "Expect writing to correct you. A vivid memory may turn out to be a story you were told."
+     ]
+    },
+    "prompt": "The longest night of the year is Monday. Write a scene where two characters wait up for sunrise for different reasons, and reveal each reason only through what they brought with them.",
+    "deals": [
+     {
+      "genre": "romance",
+      "text": "Avon A acquired world rights to Ismée Williams's YA romance Fast & Forever, about a young mechanic who recruits a former pro racer to win a local drag race.",
+      "source": "Publishers Weekly Rights Report (via NewsBreak)",
+      "url": "https://www.newsbreak.com/news/5072384777407-rights-report-week-of-december-14-2026"
+     },
+     {
+      "genre": "historical",
+      "text": "Simon & Schuster Canada acquired North American rights to Genevieve Graham's The Prairie Pattern Company, about a widow in postwar Saskatchewan whose knitting becomes a lifeline for other women.",
+      "source": "Transatlantic Agency",
+      "url": "https://transatlanticagency.com/2026/12/10/deal-news-genevieve-grahams-the-prairie-pattern-company"
+     }
+    ]
+   },
+   "podcasts": [
+    {
+     "show": "What Should I Read Next?",
+     "host": "Anne Bogel",
+     "episode": "Ep 554: Choosing themes to shape your 2027 TBR",
+     "date": "2026-12-15",
+     "url": "https://modernmrsdarcy.com/554-episode/",
+     "basis": "transcript",
+     "summary": "Anne talks with Ontario teacher Megan Turner McMillan, who reads in loose themes, picking five to ten unread books from her shelf for each. They brainstorm 2027 themes such as words and language, old secrets surfacing and extreme settings.",
+     "takeaways": [
+      "Broad themes like isolation and survival or meaningful work lasted; narrow ones like space exploration ran dry.",
+      "Read other books alongside a theme so it never feels like homework.",
+      "Megan's 2027 plan adds memoir, nonfiction, childhood rereads and prize-list books."
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "gist": "Holiday buying is bending the bestseller lists, a 2015 novel is back thanks to one trailer, and the distributor behind a huge share of the book business is up for sale.",
    "stories": [

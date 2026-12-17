@@ -18,6 +18,10 @@ a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script>
+if(/github\.io$/.test(location.hostname)){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9K6CG5FJ09';document.head.appendChild(s);}
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-9K6CG5FJ09');
+</script>
 </head>
 <body>
 
@@ -137,6 +141,7 @@ footer a{color:inherit}
         <li>Summaries are original. Facts, reporting, podcast content and any short quotes belong to the linked sources and creators. Book titles, names and trademarks belong to their owners.</li>
         <li>Because the brief is compiled automatically, it can contain mistakes or miss updates. Check the original source before you rely on anything here.</li>
         <li>Nothing on Shelf Life is paid placement, and there are no affiliate links. "Read next" picks are editorial suggestions, not endorsements by the authors or publishers.</li>
+        <li>We count visits with Google Analytics, which uses cookies, to see which sections readers use. We don't sell or share anything about readers. Ideas sent through the Idea box are used only to improve Shelf Life.</li>
         <li>Contest, fellowship and submission listings are for information only. Always confirm eligibility, fees and deadlines with the organizer.</li>
         <li>This is general information about the book business, not legal, financial or professional advice.</li>
       </ul>
@@ -246,7 +251,7 @@ const render=()=>{
     document.title='Shelf Life · '+gName(view);
   }else document.title='Shelf Life · About';
 };
-addEventListener('hashchange',()=>{if(data){render();scrollTo(0,0)}});
+addEventListener('hashchange',()=>{if(data){render();scrollTo(0,0)}try{gtag('event','page_view',{page_title:document.title,page_location:location.href})}catch(e){}});
 const MAIL=()=>(data&&data.site&&/^[^@\s]+@[^@\s]+\.[a-z]+$/i.test(data.site.contactEmail||''))?data.site.contactEmail:'shelf.life.digest@gmail.com';
 const mailto=(sub,body)=>'mailto:'+MAIL()+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
 const gmail=(sub,body)=>'https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(MAIL())+'&su='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
