@@ -169,13 +169,13 @@ footer a{color:inherit}
   <div class="grid" id="gridView">
     <div id="stories" aria-live="polite"></div>
     <aside>
-      <form class="box2" id="signup" action="https://api.follow.it/subscription-form/UDFVSGtqd3cwdGlhSEpXVlZBcGtpMzNpNW1OTlduSWlXQ3dVbi9YaFZGS0Z2czZSTk9XaHpsQStvKzI1VGY3VDhFYzJSRk9lN2FlaklyaUVBc2xwUHNFR1RJdVNxbC9weUlFQTNYVGF6Qk5lbXh1UGlHQW8yWURyNGoxRW41Q0h8aUxvYVdydkxBeE9nMDNTR1h5Y21OUS9ROTM0bHVDQTNZQktXYUJLTG1Sbz0=/8" method="post" target="_blank">
-        <h3>Get it by email</h3>
-        <p>The morning brief in your inbox every day. Free, and you can leave anytime.</p>
+      <form class="box2" id="signup" novalidate>
+        <h3>Be the first to know</h3>
+        <p>The Shelf Brief is coming to your inbox soon. Leave your email and you'll be first on the list. Free.</p>
         <label for="suEmail">Your email</label>
         <input id="suEmail" type="email" name="email" required autocomplete="email" placeholder="you@example.com">
-        <button type="submit" class="go">Sign me up</button>
-        <p class="fine" id="suFine">You'll confirm on the next page. Emails are delivered by follow.it.</p>
+        <button type="submit" class="go">Count me in</button>
+        <p class="fine" id="suFine" role="status">We only use your email for The Shelf Brief.</p>
       </form>
       <h3>Past briefs</h3>
       <ul id="archive"></ul>
@@ -244,7 +244,7 @@ const render=()=>{SHARE=[];
   if(!eds.length){$('#stories').innerHTML='<p class="empty">No briefs yet.</p>';return}
   const ed=(isDate&&eds.find(e=>e.date===h))||eds[0];
   $('#date').innerHTML=`<b>${esc(fmt(ed.date,{weekday:'long'}))}</b>${esc(fmt(ed.date,{month:'long',day:'numeric',year:'numeric'}))}`;
-  $('#date').insertAdjacentHTML('beforeend',`<br><a class="sub" href="#signup" data-jump="signup">Get it by email</a>`);
+  $('#date').insertAdjacentHTML('beforeend',`<br><a class="sub" href="#signup" data-jump="signup">Join the list</a>`);
   $('#archive').innerHTML=eds.slice(0,30).map(e=>`<li><a href="#${esc(e.date)}" aria-current="${view==='today'&&e===ed}"><span>${esc(fmt(e.date,{weekday:'short',month:'short',day:'numeric'}))}${e.type==='weekly'?' · Top 5':''}</span><span>${(e.stories||[]).length} stories</span></a></li>`).join('')+`<li><a href="#archive"><span>All briefs</span><span>→</span></a></li>`;
   const allPods=eds.flatMap(e=>(e.podcasts||[]).map(p=>({...p,date:p.date||e.date})));
   const dls=(s.deadlines||[]).filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x.deadline||'')&&daysTo(x.deadline)>=0).sort((a,b)=>a.deadline.localeCompare(b.deadline));
@@ -357,8 +357,14 @@ $('#idSend').addEventListener('click',async()=>{
   if(ok){$('#idMsg').value='';$('#idName').value='';updForms();thanks('Thank you! Your idea was sent.')}
   else{updForms();thanks('That didn\'t send. Please check your connection and try again.')}
 });
-$('#signup').addEventListener('submit',()=>{const em=$('#suEmail').value.trim();if(em){try{const f=new URLSearchParams();f.append('entry.1898254825',em);fetch('https://docs.google.com/forms/d/e/1FAIpQLSd0EQwR5dadboAfYectX2zJPRTlHYV49iiSD9BYfT0x1eD16A/formResponse',{method:'POST',mode:'no-cors',keepalive:true,body:f}).catch(()=>{})}catch(e){}try{gtag('event','sign_up',{method:'email'})}catch(e){}}});
-$('#signup').addEventListener('submit',()=>setTimeout(()=>{$('#suFine').textContent='Almost done: check the new tab, then confirm in the email follow.it sends you.';$('#suEmail').value=''},300));
+$('#signup').addEventListener('submit',e=>{e.preventDefault();const inp=$('#suEmail');const em=inp.value.trim();const btn=$('#signup button');
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){$('#suFine').textContent='Please enter a valid email address.';inp.focus();return}
+  btn.disabled=true;btn.textContent='Adding you…';
+  const f=new URLSearchParams();f.append('entry.1898254825',em);
+  fetch('https://docs.google.com/forms/d/e/1FAIpQLSd0EQwR5dadboAfYectX2zJPRTlHYV49iiSD9BYfT0x1eD16A/formResponse',{method:'POST',mode:'no-cors',body:f})
+   .then(()=>{inp.value='';btn.textContent="You're on the list ✓";$('#suFine').textContent="Thank you. You'll be the first to know when it launches.";try{gtag('event','sign_up',{method:'email'})}catch(err){}})
+   .catch(()=>{btn.disabled=false;btn.textContent='Count me in';$('#suFine').textContent="That didn't go through. Please check your connection and try again."});
+});
 document.addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const go=()=>document.getElementById(a.dataset.jump).scrollIntoView({behavior:'smooth'});if($('#gridView').hidden){location.hash='today';setTimeout(go,60)}else go()});
 $('#ftIdea').addEventListener('click',e=>{if($('#gridView').hidden){e.preventDefault();location.hash='today';setTimeout(()=>$('#ideas').scrollIntoView(),50)}else{e.preventDefault();$('#ideas').scrollIntoView({behavior:'smooth'})}});
 $('#stories').addEventListener('click',e=>{
