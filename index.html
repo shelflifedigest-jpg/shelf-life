@@ -268,14 +268,16 @@ $('#idSend').addEventListener('click',async()=>{
   const i=idea();if(!i.ok||sending)return;
   if($('#idHp').value){thanks('Thanks! Your idea is on its way.');return}
   sending=true;const btn=$('#idSend');btn.disabled=true;btn.textContent='Sending…';
-  let ok=false,j=null;
+  let ok=false;
   try{const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),12000);
-    const r=await fetch('https://formsubmit.co/ajax/'+MAIL(),{method:'POST',signal:ctl.signal,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:i.sub,_template:'box',_captcha:'false',type:$('#idType').value,idea:$('#idMsg').value.trim(),from:$('#idName').value.trim()||'(not given)',page:location.href})});
-    clearTimeout(t);j=await r.json().catch(()=>({}));ok=r.ok&&String(j.success)!=='false';
+    const n=$('#idName').value.trim();
+    const f=new URLSearchParams();f.append('entry.834923996',$('#idType').value);f.append('entry.458891985',$('#idMsg').value.trim()+(n?'\n\nFrom: '+n:''));
+    await fetch('https://docs.google.com/forms/d/e/1FAIpQLSdykhEnkyTJTxkQLkfR9cMJiTynbu-_-AxZ0yIDiN0n1lRHQg/formResponse',{method:'POST',mode:'no-cors',signal:ctl.signal,body:f});
+    clearTimeout(t);ok=true;
   }catch(err){ok=false}
   sending=false;btn.textContent='Send idea';
   if(ok){$('#idMsg').value='';$('#idName').value='';updForms();thanks('Thank you! Your idea was sent.')}
-  else{updForms();thanks(j&&j.message?'Not sent yet: '+String(j.message).slice(0,160):'That didn\'t send. Please try again in a minute.')}
+  else{updForms();thanks('That didn\'t send. Please check your connection and try again.')}
 });
 document.addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const go=()=>document.getElementById(a.dataset.jump).scrollIntoView({behavior:'smooth'});if($('#gridView').hidden){location.hash='today';setTimeout(go,60)}else go()});
 $('#ftIdea').addEventListener('click',e=>{if($('#gridView').hidden){e.preventDefault();location.hash='today';setTimeout(()=>$('#ideas').scrollIntoView(),50)}else{e.preventDefault();$('#ideas').scrollIntoView({behavior:'smooth'})}});
