@@ -95,11 +95,256 @@
     "prize": "$1,500",
     "who": "Prose",
     "url": "https://blankcanvaspost.substack.com/p/writing-contests-open-now-for-submissions"
+   },
+   {
+    "name": "On The Premises Short Story Contest",
+    "type": "Contest",
+    "deadline": "2027-02-12",
+    "prize": "$250 first prize, plus publication",
+    "who": "Fiction in any genre, 1,000-5,000 words, story must feature a game or sport; no fee",
+    "url": "https://winningwriters.com/meta-nav/our-sponsors/on-the-premises-short-story-contest-no-fee"
    }
   ],
   "contactEmail": "shelf.life.digest@gmail.com"
  },
  "editions": [
+  {
+   "date": "2026-12-18",
+   "type": "weekly",
+   "gist": "Dune: Part Three opens in theaters today, Kathryn Stockett's The Calamity Club takes No. 1 on the PW hardcover list with Brandon Sanderson's The Fires of December debuting at No. 5, and Apple TV renewed the Lars Kepler thriller Nocturne.",
+   "stories": [
+    {
+     "genre": "fantasy",
+     "cat": "Top 5 of the week",
+     "headline": "Dune: Part Three opens today, adapting Frank Herbert's Dune Messiah",
+     "summary": "Denis Villeneuve's final Dune film reaches theaters December 18 after Thursday previews, with Timothee Chalamet, Zendaya, Florence Pugh and Robert Pattinson. It adapts Herbert's 1969 sequel Dune Messiah, with changes, and in the US it plays only in IMAX for its first three weeks. Boston.com's critic gave it three stars out of four.",
+     "why": "Messiah is the short, bleak book where Paul's victory curdles, so expect a wave of first-time readers picking it up this weekend to see what was changed.",
+     "source": "Boston.com",
+     "url": "https://www.boston.com/culture/movie-reviews/2026/12/17/dune-part-three-review-2026/"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Top 5 of the week",
+     "headline": "Brandon Sanderson's The Fires of December debuts at No. 5",
+     "summary": "Sanderson's standalone Cosmere novel entered Publishers Weekly's hardcover fiction list at No. 5 for the week ending December 12, its first week in print. The book follows an orphaned foundling named December who warns a royal court about a coming plague; the ebook and audiobook came out in October.",
+     "why": "A top-five hardcover debut for a book whose digital editions were already out for two months says a lot about how many Sanderson readers still want the physical copy.",
+     "source": "Spokesman-Review (PW list)",
+     "url": "https://www.spokesman.com/stories/2026/dec/17/this-weeks-bestsellers-from-publishers-weekly/"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Top 5 of the week",
+     "headline": "Dungeon Crawler Carl lands on all five major bestseller lists",
+     "summary": "Matt Dinniman's LitRPG series opener was one of only two books on every list Book Riot tracks this week: NYT, Amazon, Publishers Weekly, USA Today and the Indie Bestsellers.",
+     "why": "A self-published-born gamelit series sitting on the indie list next to literary fiction is a sign the genre has moved well past its online niche.",
+     "source": "Book Riot",
+     "url": "https://bookriot.com/bestselling-books-december-17-2026/"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Top 5 of the week",
+     "headline": "Project Hail Mary deluxe edition slips from No. 1 to No. 7",
+     "summary": "Andy Weir's deluxe Project Hail Mary fell from first to seventh on PW's hardcover fiction list, but it still appears on three of the five lists Book Riot tracks.",
+     "why": "Gift-season deluxe editions tend to peak early in December; a seven-spot slide while holding three lists is still a strong week.",
+     "source": "Spokesman-Review (PW list)",
+     "url": "https://www.spokesman.com/stories/2026/dec/17/this-weeks-bestsellers-from-publishers-weekly/"
+    },
+    {
+     "genre": "mystery",
+     "cat": "Top 5 of the week",
+     "headline": "Apple TV renews Lars Kepler thriller Nocturne for Season 2",
+     "summary": "Apple TV renewed Nocturne, based on Lars Kepler's Joona Linna crime novels, ahead of its December 23 finale. Season 1 adapted The Sandman and stars Liev Schreiber, Zazie Beetz and Stephen Graham; which book Season 2 will draw on hasn't been announced.",
+     "why": "The Joona Linna series runs ten books, so there is plenty of source material, and the renewal should send new viewers to the novels while they wait.",
+     "source": "TV Insider",
+     "url": "https://www.tvinsider.com/1343996/nocturne-season-2-cast-premiere-date-book-trailer-details/"
+    },
+    {
+     "genre": "mystery",
+     "cat": "Top 5 of the week",
+     "headline": "Murdoku and Murdle puzzle books hit US bestseller lists",
+     "summary": "Manuel Garand's Murdoku and G. T. Karber's Murdle: Volume 1, both murder-mystery logic puzzle books, appeared on three major US lists this week, the only first-time entries in Book Riot's roundup.",
+     "why": "These are stocking-stuffer buys for mystery fans, but they also show how hungry readers are for whodunits they can solve themselves.",
+     "source": "Book Riot",
+     "url": "https://bookriot.com/bestselling-books-december-17-2026/"
+    },
+    {
+     "genre": "mystery",
+     "cat": "Top 5 of the week",
+     "headline": "John Grisham's The French Illusion climbs to No. 4",
+     "summary": "Grisham's The French Illusion rose from sixth to fourth on Publishers Weekly's hardcover fiction list for the week ending December 12.",
+     "why": "A new Grisham is a dependable gift for the thriller reader in the family, and the climb suggests holiday buying is kicking in.",
+     "source": "Spokesman-Review (PW list)",
+     "url": "https://www.spokesman.com/stories/2026/dec/17/this-weeks-bestsellers-from-publishers-weekly/"
+    },
+    {
+     "genre": "historical",
+     "cat": "Top 5 of the week",
+     "headline": "Allison Pataki sells a novel about Lilly and Walt Disney",
+     "summary": "Ballantine bought world rights to Allison Pataki's The Magic Makers, a decade-spanning novel about Lilly Disney and her marriage to Walt Disney. It is planned for spring 2028.",
+     "why": "Pataki has built a following on novels about women beside famous men, and the Disney marriage is ready-made book club material.",
+     "source": "NewsBreak (PW Book Deals)",
+     "url": "https://www.newsbreak.com/news/5062919041650-book-deals-december-7-10-2026"
+    },
+    {
+     "genre": "historical",
+     "cat": "Top 5 of the week",
+     "headline": "Ariel Lawhon's The Pirate Queen climbs to No. 9",
+     "summary": "Lawhon's The Pirate Queen moved up from 11th to 9th on Publishers Weekly's hardcover fiction list for the week ending December 12.",
+     "why": "Historical fiction rarely climbs this late in the season without strong word of mouth, so this one is worth a look.",
+     "source": "Spokesman-Review (PW list)",
+     "url": "https://www.spokesman.com/stories/2026/dec/17/this-weeks-bestsellers-from-publishers-weekly/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Top 5 of the week",
+     "headline": "Kathryn Stockett's The Calamity Club takes No. 1 in hardcover fiction",
+     "summary": "The Calamity Club rose from second to first on Publishers Weekly's hardcover fiction list for the week ending December 12. Book Riot counts it on four of the five major lists, including the NYT and Indie Bestsellers.",
+     "why": "The author of The Help now has the country's top-selling hardcover novel in peak gift season, which puts it on a lot of 2027 book club lists.",
+     "source": "Spokesman-Review (PW list)",
+     "url": "https://www.spokesman.com/stories/2026/dec/17/this-weeks-bestsellers-from-publishers-weekly/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Top 5 of the week",
+     "headline": "Mary Beth Keane's Whale Harbor jumps to No. 2",
+     "summary": "Whale Harbor rose from fifth to second on Publishers Weekly's hardcover fiction list, just behind The Calamity Club.",
+     "why": "Keane's Ask Again, Yes was a book club staple, and this jump suggests her readers are buying the new one as gifts.",
+     "source": "Spokesman-Review (PW list)",
+     "url": "https://www.spokesman.com/stories/2026/dec/17/this-weeks-bestsellers-from-publishers-weekly/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Top 5 of the week",
+     "headline": "Theo of Golden by Allen Levi is on every major list",
+     "summary": "Allen Levi's Theo of Golden joined Dungeon Crawler Carl as the only books on all five lists Book Riot tracks this week.",
+     "why": "A gentle, word-of-mouth novel sharing that spot with a LitRPG series is a fun snapshot of how wide holiday buying gets.",
+     "source": "Book Riot",
+     "url": "https://bookriot.com/bestselling-books-december-17-2026/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Top 5 of the week",
+     "headline": "Ann Patchett's Whistler climbs five spots to No. 8",
+     "summary": "Patchett's Whistler moved from 13th to 8th on Publishers Weekly's hardcover fiction list, the biggest jump in the top ten this week.",
+     "why": "Patchett is a reliable gift author, and a late-season climb like this usually means booksellers are handselling it.",
+     "source": "Spokesman-Review (PW list)",
+     "url": "https://www.spokesman.com/stories/2026/dec/17/this-weeks-bestsellers-from-publishers-weekly/"
+    },
+    {
+     "genre": "romance",
+     "cat": "Top 5 of the week",
+     "headline": "Netflix's Twisted Love series, from Ana Huang's novel, gets a showrunner",
+     "summary": "Netflix's seven-episode adaptation of Ana Huang's bestselling romance Twisted Love is being run by Kelli Breslin, a writer on Gossip Girl and You. No cast or release date has been announced.",
+     "why": "Twisted Love spent 60 weeks on the NYT list, and a showrunner known for glossy, dark drama tells fans which way the tone will lean.",
+     "source": "ComingSoon.net",
+     "url": "https://comingsoon.net/tv/news/2247320-netflix-new-tv-show-forbidden-secret-gossip-girl-connection"
+    },
+    {
+     "genre": "industry",
+     "cat": "Industry",
+     "headline": "YouTube opens a books space with audiobooks for US viewers",
+     "summary": "YouTube launched youtube.com/books, a US-only space for reviews, book clubs, reading lists and audiobooks. The first audiobooks come largely from partners Podium and INaudio, free with ads or ad-free with YouTube Premium.",
+     "why": "YouTube is where many readers already watch book reviews, so putting the audiobook next to the review is a real threat to existing audio stores.",
+     "source": "Publishing Perspectives",
+     "url": "https://publishingperspectives.com/2026/12/youtube-is-the-new-kid-on-the-audiobook-block/"
+    },
+    {
+     "genre": "industry",
+     "cat": "Industry",
+     "headline": "Ingram signs four Spanish-language publishers for North American distribution",
+     "summary": "Ingram's Two Rivers Distribution will sell and distribute VR Editoras, Hachette Editorial Mexico and Ediciones Larousse in the US, Canada and Puerto Rico, with Ediciones Castillo/Macmillan Educacion Mexico joining in 2027.",
+     "why": "More Spanish-language books reaching US stores matters for a fast-growing readership, even as Ingram itself explores a sale.",
+     "source": "Publishing Perspectives",
+     "url": "https://publishingperspectives.com/2026/12/ingram-announces-new-deals-to-distribute-spanish-language-publishers-in-north-america/"
+    }
+   ],
+   "releases": [
+    {
+     "genre": "historical",
+     "title": "Floodmarks",
+     "author": "Dale Neal",
+     "date": "2026-12-15",
+     "note": "A novella in which a 1984 cub reporter meets a woman wrongly listed among the dead of the 1916 Asheville flood, then returns decades later as Hurricane Helene approaches; for readers who like small-town history with a present-day echo.",
+     "url": "https://www.historythroughfiction.com/blog/december-2026"
+    }
+   ],
+   "readNext": [
+    {
+     "genre": "fantasy",
+     "because": "The Fires of December",
+     "title": "Uprooted",
+     "author": "Naomi Novik",
+     "why": "A standalone, fairy-tale-flavored fantasy about a village girl and a dangerous wood, for readers who like their epic fantasy in one book."
+    },
+    {
+     "genre": "mystery",
+     "because": "Nocturne",
+     "title": "The Girl with the Dragon Tattoo",
+     "author": "Stieg Larsson",
+     "why": "The Swedish crime novel that started the Scandinavian thriller boom Lars Kepler came out of."
+    },
+    {
+     "genre": "bookclub",
+     "because": "The Calamity Club",
+     "title": "The Secret Life of Bees",
+     "author": "Sue Monk Kidd",
+     "why": "A Southern book club classic about a girl taken in by three beekeeping sisters, for readers who loved Stockett's The Help."
+    },
+    {
+     "genre": "romance",
+     "because": "Twisted Love",
+     "title": "Things We Never Got Over",
+     "author": "Lucy Score",
+     "why": "A grumpy-hero, small-town romance that became one of BookTok's biggest crossover hits."
+    }
+   ],
+   "buzz": [
+    {
+     "genre": "romance",
+     "title": "Heated Rivalry",
+     "author": "Rachel Reid",
+     "where": "BookTok",
+     "summary": "Reid's 2019 hockey romance surged again after its TV adaptation and sold 384,004 US print copies in the first half of 2026, per Circana figures cited in a December roundup.",
+     "source": "Books of Brilliance",
+     "url": "https://booksofbrilliance.com/2026/12/11/books-that-become-popular-because-of-tik-tok/"
+    },
+    {
+     "genre": "bookclub",
+     "title": "Yesteryear",
+     "author": "Caro Claire Burke",
+     "where": "BookTok",
+     "summary": "Burke's April 2026 debut is on the same roundup of BookTok-made bestsellers, with about 402,000 US print copies sold in the first half of the year, per Circana via PW.",
+     "source": "Books of Brilliance",
+     "url": "https://booksofbrilliance.com/2026/12/11/books-that-become-popular-because-of-tik-tok/"
+    }
+   ],
+   "writers": {
+    "craft": {
+     "title": "Let food carry the research",
+     "author": "Kimberly Garza",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/how-the-food-of-the-philippines-helped-me-write-my-novel/",
+     "date": "2026-12-14",
+     "points": [
+      "Pick one physical anchor, like food, to keep you grounded when research gets overwhelming.",
+      "Research how a place makes you feel, not only what it looks like, and treat that as material.",
+      "When a draft stalls, put a dish in front of a character and write them eating it.",
+      "Cut scenes that do no plot work, even the ones that mean a lot to you.",
+      "Plan research trips around sensory detail and conversations with people who remember."
+     ]
+    },
+    "prompt": "Write a short mystery set on the last weekend before the holidays where the key clue is written on a gift tag. Give the reader every clue they need before the reveal.",
+    "deals": [
+     {
+      "genre": "historical",
+      "text": "Ballantine bought world rights to Allison Pataki's The Magic Makers, a novel about Lilly Disney and her marriage to Walt Disney, for spring 2028.",
+      "source": "NewsBreak (PW Book Deals)",
+      "url": "https://www.newsbreak.com/news/5062919041650-book-deals-december-7-10-2026"
+     }
+    ]
+   },
+   "podcasts": []
+  },
   {
    "date": "2026-12-17",
    "type": "daily",
