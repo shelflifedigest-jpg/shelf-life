@@ -113,7 +113,39 @@
     "url": "https://www.writersandartists.co.uk/competitions/writers-artists-short-story-competition-2027"
    }
   ],
-  "contactEmail": "shelf.life.digest@gmail.com"
+  "contactEmail": "shelf.life.digest@gmail.com",
+  "arcs": [
+   {
+    "genre": "mystery",
+    "title": "Bottled in Bond",
+    "author": "CJ Fraser",
+    "release": "2026-12-29",
+    "link": "https://cjfraser.com/arc",
+    "platform": "Author's site",
+    "note": "The second Claire Harland thriller: a driverless truck did everything right, and $28 million still vanished. Copies are emailed right away, and a review is welcome but not required."
+   },
+   {
+    "genre": "bookclub",
+    "title": "Not on the Itinerary",
+    "author": "Julia Miles",
+    "release": "2027-02-23",
+    "closes": "2026-12-31",
+    "link": "https://juliamileswrites-noti-arc.subscribepage.io/",
+    "platform": "Author's newsletter page",
+    "ig": "juliamileswrites",
+    "note": "A debut about a marriage and three weeks in Italy, after the carefully planned itinerary falls apart. Readers chosen by Jan 8, with an honest review expected around launch."
+   },
+   {
+    "genre": "historical",
+    "title": "Nahui Ollin, the Fifth Sun",
+    "author": "Kyle Alexandre Struan",
+    "release": "2027-02-05",
+    "closes": "2027-01-10",
+    "link": "https://kylealexandrestruan.com/Readers.html",
+    "platform": "Author's site",
+    "note": "One bloodline from the fall of Granada to the fall of Tenochtitlan. 20 places, first come, first served."
+   }
+  ]
  },
  "editions": [
   {
