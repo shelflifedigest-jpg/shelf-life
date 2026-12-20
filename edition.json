@@ -149,6 +149,83 @@
  },
  "editions": [
   {
+   "date": "2026-12-20",
+   "type": "daily",
+   "gist": "Dune: Part Three took about $40 million on its first day, a record for Denis Villeneuve's Frank Herbert films, Netflix's Pride and Prejudice logged nearly half a billion viewing minutes in three days, and HBO set a weekly companion podcast for its Harry Potter series.",
+   "stories": [
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "Dune: Part Three opens to about $40 million, a franchise record",
+     "summary": "Denis Villeneuve's adaptation of Frank Herbert's Dune Messiah took more than $40 million in North America on its first day, including about $20 million from Thursday previews. That beats the opening day of Dune: Part Two, and projections have the weekend passing $85 million. Audiences gave it an A- CinemaScore, even as it opened against Avengers: Doomsday.",
+     "why": "Messiah is the shortest and strangest of the early Dune books, and a big opening tends to send new readers to the source to see how Paul's story really ends. Expect the paperback to climb through the holidays.",
+     "source": "Collider",
+     "url": "https://collider.com/dune-part-3-box-office-franchise-record-opening-weekend/"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "HBO launches a weekly Harry Potter companion podcast before Christmas premiere",
+     "summary": "HBO released a trailer for Harry Potter: The Official Series Podcast, hosted by Rhianna Dhillon, Law Sharma and Matt Edmondson, with Janet McTeer and Paapa Essiedu among the guests. It will break down each episode of season 1 weekly. The series itself, adapting J.K. Rowling's first novel, premieres with two episodes on December 25.",
+     "why": "An official recap show signals HBO wants a weekly watch-and-discuss habit, the same rhythm book clubs already have. Readers who want to stay a chapter ahead of the show have five days to start.",
+     "source": "Screen Rant",
+     "url": "https://screenrant.com/hbo-harry-potter-the-official-series-podcast-trailer/"
+    },
+    {
+     "genre": "romance",
+     "cat": "Coming to screen",
+     "headline": "Netflix's Pride and Prejudice draws nearly half a billion minutes",
+     "summary": "The six-part Jane Austen adaptation, written by Dolly Alderton with Emma Corrin as Elizabeth and Jack Lowden as Darcy, logged nearly half a billion minutes viewed in its first three days, according to Nielsen figures reported by CBR. That made it the No. 5 streaming show for the week of November 30. Reviews are split, with a 64% critics score and a lower audience score.",
+     "why": "Viewers who argue about a new Darcy usually end up rereading the 1813 original to settle it. Mixed reviews don't seem to be slowing the audience.",
+     "source": "CBR (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/netflixs-6-part-bestselling-book-200011720.html"
+    }
+   ],
+   "releases": [],
+   "readNext": [
+    {
+     "genre": "fantasy",
+     "because": "Dune Messiah",
+     "title": "Hyperion",
+     "author": "Dan Simmons",
+     "why": "Seven pilgrims, one far-future war and a monster called the Shrike: big ideas and religion in space, for readers who liked Dune's politics more than its sandworms."
+    },
+    {
+     "genre": "romance",
+     "because": "Pride and Prejudice",
+     "title": "Longbourn",
+     "author": "Jo Baker",
+     "why": "The Bennet household seen from the servants' quarters, with its own quiet love story, for Austen fans who want the same house from a new angle."
+    }
+   ],
+   "buzz": [],
+   "writers": {
+    "craft": {
+     "title": "One minute at a time",
+     "author": "Colin Winnette and Tobias Carroll",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/how-do-you-write-a-book-about-a-movie/",
+     "date": "2026-12-18",
+     "points": [
+      "A strict format can be a gift: it answers the hardest structural question before you start.",
+      "Choose a subject you genuinely have something to say about, even if it looks like the obvious pick.",
+      "Let the form decide how much research you do, and use outside sources as a check on your own reading rather than a replacement for it.",
+      "Build a repeatable routine, such as looping one small unit of material until a way in appears, and expect to write far more than you keep.",
+      "Nonfiction can expose you more than fiction does, so be ready for the personal story that shows up uninvited."
+     ]
+    },
+    "prompt": "Pick a movie you know almost by heart and choose a single minute of it. Write 300 words about only that minute, and let it lead you somewhere personal you didn't plan to go.",
+    "deals": [
+     {
+      "text": "St. Martin's won world rights at auction to Water Has No Memory, endurance swimmer Catherine Breed's memoir of a 900-mile swim down the California coast, set for winter 2029.",
+      "source": "Publishers Weekly (via NewsBreak)",
+      "url": "https://www.newsbreak.com/news/5078606836403-book-deals-december-14-20-2026"
+     }
+    ]
+   },
+   "podcasts": []
+  },
+  {
    "date": "2026-12-19",
    "type": "daily",
    "gist": "HBO's Harry Potter series premiered in London a week before its Christmas Day debut, Carrie Coon joined Netflix's The Corrections, and Outlander is headed to a Spanish stage musical and to Netflix US in January.",
