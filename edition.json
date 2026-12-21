@@ -49,6 +49,14 @@
   ],
   "deadlines": [
    {
+    "name": "Plentitudes Prizes in Fiction, Nonfiction, Poetry and Flash",
+    "type": "Contest",
+    "deadline": "2026-12-31",
+    "prize": "Four prizes of $1,000 plus publication",
+    "who": "Stories or essays 1,000-5,000 words, flash up to 1,000, or poems; $20 fee",
+    "url": "https://www.pw.org/writing_contests/plentitudes_prizes_in_fiction_nonfiction_poetry_and_flash"
+   },
+   {
     "name": "Mississippi Review Prize",
     "type": "Contest",
     "deadline": "2027-01-01",
@@ -73,6 +81,14 @@
     "url": "https://www.fountainpractice.com/opportunity-calendar"
    },
    {
+    "name": "Bristol Short Story Prize 2027",
+    "type": "Contest",
+    "deadline": "2027-01-08",
+    "prize": "£1,500 first prize plus anthology publication",
+    "who": "Short stories up to 4,000 words, writers 16+ worldwide; £14 fee, one free low-income entry",
+    "url": "https://bssp.blogs.bristol.ac.uk/rules"
+   },
+   {
     "name": "Oxbelly Fiction Retreat (Greece)",
     "type": "Retreat",
     "deadline": "2027-01-12",
@@ -95,6 +111,14 @@
     "prize": "$1,500",
     "who": "Prose",
     "url": "https://blankcanvaspost.substack.com/p/writing-contests-open-now-for-submissions"
+   },
+   {
+    "name": "Dobie Paisano Fellowships",
+    "type": "Fellowship",
+    "deadline": "2027-01-15",
+    "prize": "$6,000 a month ($18,000-$24,000) with a ranch residency",
+    "who": "Writers in any genre, full-time residency in Texas; $20 fee for first-time applicants",
+    "url": "https://dobiepaisano.utexas.edu/application"
    },
    {
     "name": "On The Premises Short Story Contest",
@@ -148,6 +172,101 @@
   ]
  },
  "editions": [
+  {
+   "date": "2026-12-21",
+   "type": "daily",
+   "gist": "Dune: Part Three opened to an estimated $78 million on the biggest box-office weekend on record, Kennedy Ryan confirmed a fourth Skyland book for November 2027, and J.K. Rowling has two more Pocket Potters picture books coming.",
+   "stories": [
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "Dune: Part Three opens to an estimated $78 million in North America",
+     "summary": "Denis Villeneuve's adaptation of Frank Herbert's Dune Messiah took an estimated $78 million from 3,602 theaters over the weekend, and $181 million worldwide. That is a little under the $82.5 million Dune: Part Two opened to in 2024. It shared the frame with Avengers: Doomsday, and the two drove what Boxoffice Pro calls the best domestic weekend on record.",
+     "why": "Opening against the year's biggest superhero film and still landing near the series high is a solid result, and a reliable nudge for new readers to try Herbert's shorter, stranger second book.",
+     "source": "Boxoffice Pro",
+     "url": "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Series news",
+     "headline": "J.K. Rowling adds two Pocket Potters picture books for 2027",
+     "summary": "Two more 32-page Pocket Potters hardcovers are coming: Professor McGonagall, illustrated by Natalie Smith, and Fred and George Weasley, illustrated by Helen Brady. They are the eighth and ninth books in the series and are due February 23, 2027 in the UK and March 2 in the US.",
+     "why": "With HBO's series arriving on Christmas Day, the publisher is lining up small, giftable books for a new wave of young fans; these are illustrated character books, not new novels.",
+     "source": "CBR via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/j-k-rowling-confirms-two-133011688.html"
+    },
+    {
+     "genre": "romance",
+     "cat": "Series news",
+     "headline": "Kennedy Ryan confirms a fourth Skyland book for November 2027",
+     "summary": "Kennedy Ryan told readers in an Instagram video on December 17 that there will be a fourth Skyland novel, now set for November 2027 after first being planned for August. It will be told from the points of view of Yasmen, Hendrix and Soledad, and no title has been announced. The series follows Before I Let Go, This Could Be Us and Can't Get Enough.",
+     "why": "Skyland is also headed to Peacock with Teyonah Parris and Danielle Brooks, so the TV work explains the delay, and the new book should land while the show is building an audience.",
+     "source": "Parade via Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/articles/kennedy-ryan-announces-fourth-book-164821411.html"
+    },
+    {
+     "genre": "industry",
+     "cat": "Industry",
+     "headline": "Scholastic names Sasha Quinton president and CEO as Peter Warwick retires",
+     "summary": "Sasha Quinton, president of Scholastic's Children's Book Group since June 2025, will succeed Peter Warwick as president and CEO on January 1, 2027. Publishing Perspectives reports she is the first woman to lead the company in its 106-year history.",
+     "why": "Scholastic controls US rights to Harry Potter, The Hunger Games and Dog Man, so its next chief inherits some of the biggest children's franchises in the business.",
+     "source": "Publishing Perspectives",
+     "url": "https://publishingperspectives.com/2026/12/at-scholastic-sasha-quinton-named-president-and-ceo-peter-warwick-to-retire/"
+    },
+    {
+     "genre": "industry",
+     "cat": "Industry",
+     "headline": "Pottermore Publishing posts record £63.7 million revenue on Harry Potter audiobooks",
+     "summary": "Pottermore Publishing, Rowling's digital publisher, grew revenue 17 percent to a record £63.7 million, according to The Bookseller as summarized by Publishing Perspectives. Full-cast Harry Potter audiobooks made with Audible drove the growth.",
+     "why": "A 25-year-old series is still finding new money in new formats, which is the case every publisher makes for investing in premium audio.",
+     "source": "Publishing Perspectives",
+     "url": "https://publishingperspectives.com/2026/12/around-the-book-world-monday-december-21-2026/"
+    }
+   ],
+   "releases": [
+    {
+     "genre": "mystery",
+     "title": "Murder Returns to Gravigna",
+     "author": "Camilla Trinchieri",
+     "date": "2026-12-22",
+     "note": "Book six of the Tuscan Mysteries: ex-NYPD detective Nico Doyle helps investigate when the village butcher is found stabbed in his shop. For cozy-crime readers who like food and Tuscany.",
+     "url": "https://www.barnesandnoble.com/w/murder-returns-to-gravigna-camilla-trinchieri/1149600242"
+    }
+   ],
+   "readNext": [
+    {
+     "genre": "fantasy",
+     "because": "Dune: Part Three",
+     "title": "The Left Hand of Darkness",
+     "author": "Ursula K. Le Guin",
+     "why": "Another sci-fi classic about politics, ice and one outsider trying to understand a whole world."
+    },
+    {
+     "genre": "romance",
+     "because": "Skyland",
+     "title": "Seven Days in June",
+     "author": "Tia Williams",
+     "why": "Two Black writers with a shared past, told with the same warmth and adult stakes Kennedy Ryan readers come for."
+    }
+   ],
+   "buzz": [
+    {
+     "genre": "romance",
+     "title": "A Court of Splintered Harmony",
+     "author": "Sarah J. Maas",
+     "where": "online",
+     "summary": "The sixth A Court of Thorns and Roses book, which opens the Valkyrie Cycle, was the second most-read book on Goodreads this week, with about 24,000 readers.",
+     "source": "Book Riot",
+     "url": "https://bookriot.com/most-read-books-on-goodreads-december-18-2026/"
+    }
+   ],
+   "writers": {
+    "craft": null,
+    "prompt": "It is the longest night of the year. Write a scene in which two characters agree to stay awake until sunrise, and one of them has a reason they will not say out loud.",
+    "deals": []
+   },
+   "podcasts": []
+  },
   {
    "date": "2026-12-20",
    "type": "daily",
