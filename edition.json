@@ -121,6 +121,30 @@
     "url": "https://dobiepaisano.utexas.edu/application"
    },
    {
+    "name": "Caine Prize for African Writing 2027",
+    "type": "Contest",
+    "deadline": "2027-01-25",
+    "prize": "£10,000; £500 for each shortlisted writer",
+    "who": "Published short fiction in English by African writers, 3,000-10,000 words; publishers submit; no fee stated",
+    "url": "https://www.pawnerspaper.com/2026/12/2027-short-story-competitions-short.html"
+   },
+   {
+    "name": "Margery Allingham Short Mystery Competition 2027",
+    "type": "Contest",
+    "deadline": "2027-01-29",
+    "prize": "£500 plus a year of Crime Writers' Association membership",
+    "who": "Unpublished mystery or crime story up to 3,500 words, writers 18+ worldwide; £25 fee",
+    "url": "https://www.pawnerspaper.com/2026/12/2027-short-story-competitions-short.html"
+   },
+   {
+    "name": "Jerry Jazz Musician Short Fiction Contest (74th)",
+    "type": "Contest",
+    "deadline": "2027-01-31",
+    "prize": "$150 plus online publication",
+    "who": "One story, ideally up to 3,000 words, worldwide, in English; free",
+    "url": "https://www.pawnerspaper.com/2026/12/2027-short-story-competitions-short.html"
+   },
+   {
     "name": "On The Premises Short Story Contest",
     "type": "Contest",
     "deadline": "2027-02-12",
@@ -172,6 +196,109 @@
   ]
  },
  "editions": [
+  {
+   "date": "2026-12-22",
+   "type": "daily",
+   "gist": "Taika Waititi will direct a Dungeon Crawler Carl movie, Netflix's Unaccustomed Earth climbed to No. 7 worldwide, and Murdle: Volume 1 has sold 448,252 copies in a US puzzle-book boom.",
+   "stories": [
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "Taika Waititi will direct a Dungeon Crawler Carl movie",
+     "summary": "Matt Dinniman's LitRPG series is now getting a theatrical film from Taika Waititi that will follow the books' main story, according to Variety's reporting as summarized by Gizmodo. The Peacock series produced by Seth MacFarlane is still on, but it will shift to other corners of the world instead of Carl's main plot. Jeff Hays, who narrates the audiobooks, will voice Princess Donut in every version.",
+     "why": "Splitting one book series across a film and a TV show is unusual, and the plans are described as still in flux. Keeping the audiobook narrator as the cat is a clear nod to the listeners who made the series a hit.",
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/dungeon-crawler-carl-will-now-be-a-taika-waititi-movie-too-2000854798"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "Anne Rice's Mayfair Witches season 3 arrives early on AMC+",
+     "summary": "Mayfair Witches: Salem Coven, the third season of AMC's Anne Rice series, put its first episode, \"Witch City,\" on AMC+ on December 21, nine days before its December 30 broadcast on AMC. Alexandra Daddario returns as Rowan Mayfair, and this season is set in Salem, Massachusetts. Showrunners Tom Schnauz and Esta Spalding still draw on Rice's novels but no longer follow their plot.",
+     "why": "The Salem setting is the show's own invention, so book readers should expect a loose cousin of The Witching Hour, not a faithful retelling. A good week to try the novels and compare.",
+     "source": "Creepy Catalog",
+     "url": "https://creepycatalog.com/mayfair-witches-season-3-will-premiere-9-days-early-on-amc/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Coming to screen",
+     "headline": "Netflix's Unaccustomed Earth, from Jhumpa Lahiri's stories, climbs the global top 10",
+     "summary": "The eight-episode drama based on Jhumpa Lahiri's story collection entered Netflix's worldwide top 10 at No. 10 by December 19 and had risen to No. 7 when ScreenRant wrote on December 21, citing FlixPatrol. It was trending in 48 countries and sat at No. 10 in the US, with a 73% Rotten Tomatoes score from 22 reviews. Netflix has not renewed it, though showrunner Madhuri Shekar has said a small writers room is working on a possible second season.",
+     "why": "A quiet literary family drama climbing during Harry Potter and Dune week says a lot about the appetite for adult, book-based TV. Expect the 2008 collection to find new readers over the holidays.",
+     "source": "ScreenRant",
+     "url": "https://screenrant.com/unaccustomed-earth-netflix-streaming-success-december-2026"
+    },
+    {
+     "genre": "mystery",
+     "cat": "Blowing up",
+     "headline": "Murdle: Volume 1 tops 448,000 copies as US puzzle books boom",
+     "summary": "Circana BookScan figures through November 21, reported by Publishers Weekly and gathered by Publishing Perspectives, show print sales of sudoku books up 139% on last year and word puzzles up 52%. Murdle: Volume 1 has sold 448,252 copies and Murdoku 331,809. Puzzle Mania!, made with NYT Games, is at about 250,000.",
+     "why": "Murder-mystery puzzle books let readers play detective without committing to 400 pages, which makes them easy gifts. The numbers show this is a real category now, not a one-season fad.",
+     "source": "Publishing Perspectives",
+     "url": "https://publishingperspectives.com/2026/12/around-the-book-world-monday-december-21-2026/"
+    },
+    {
+     "genre": "industry",
+     "cat": "Industry",
+     "headline": "Readwise Books opens its ebook store and reading app to everyone",
+     "summary": "Readwise Books launched publicly on December 16 after two months as an invitation-only ebook store and reading app, Publishing Perspectives reports, citing Publishers Weekly. It syncs with Audible, Kindle, Goodreads and StoryGraph, the core service is free, and a paid Books Plus tier sells US print books at cost. All five major US trade publishers are on board.",
+     "why": "An independent ebook store with every big publisher signed up is rare, and pulling Audible and Goodreads data into one app is aimed squarely at heavy readers who juggle several platforms.",
+     "source": "Publishing Perspectives",
+     "url": "https://publishingperspectives.com/2026/12/around-the-book-world-monday-december-21-2026/"
+    }
+   ],
+   "releases": [],
+   "readNext": [
+    {
+     "genre": "fantasy",
+     "because": "Dungeon Crawler Carl",
+     "title": "Ready Player One",
+     "author": "Ernest Cline",
+     "why": "Another deadly game-world contest told by a funny, pop-culture-soaked narrator, for readers waiting on the Carl movie."
+    },
+    {
+     "genre": "bookclub",
+     "because": "Unaccustomed Earth",
+     "title": "Behold the Dreamers",
+     "author": "Imbolo Mbue",
+     "why": "A Cameroonian family chasing a better life in New York, for viewers drawn to the show's immigrant family pressures."
+    },
+    {
+     "genre": "mystery",
+     "because": "Murdle: Volume 1",
+     "title": "The Thursday Murder Club",
+     "author": "Richard Osman",
+     "why": "A warm, clever whodunit for puzzle fans who like solving alongside amateur sleuths."
+    }
+   ],
+   "buzz": [],
+   "writers": {
+    "craft": {
+     "title": "Borrow a classic's bones, then argue with them",
+     "author": "Ellena Savage",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/ellena-savage-on-writing-a-polyphonic-narrative-inspired-by-classic-literature/",
+     "date": "2026-12-08",
+     "points": [
+      "You can build a proper beginning, middle and end and still quietly question that structure; Savage moves her novel from Melbourne to Greece, Berlin and Bosnia, then flips perspective in the last part.",
+      "Reread a classic as a mechanic, not a critic: she studied how Great Expectations uses class and psychology to drive the plot, and borrowed Pip's climb.",
+      "Update an old story by finding today's version of its accepted wrong; Dickens's colonial trade became the illegal waste trade in The Ruiners.",
+      "Several narrators telling one story can undercut any single narrator's authority, since hearing someone else's account destabilizes your own.",
+      "Invent the plot but keep the context real: her fictional details rest on wide reading about actual waste scandals."
+     ]
+    },
+    "prompt": "A character's cat becomes far more famous than they are, almost overnight. Write the scene where the cat's new agent calls, and the human has to decide whether to tag along.",
+    "deals": [
+     {
+      "genre": "historical",
+      "text": "Storm Publishing bought world all-language rights to three more books in Irina Shapiro's Tate and Bell Victorian mystery series, which follows Detective Inspector Sebastian Bell and his wife.",
+      "source": "Storm Publishing",
+      "url": "https://stormpublishing.co/storm-publishing-acquires-three-new-victorian-mysteries-from-irina-shapiro/"
+     }
+    ]
+   },
+   "podcasts": []
+  },
   {
    "date": "2026-12-21",
    "type": "daily",
