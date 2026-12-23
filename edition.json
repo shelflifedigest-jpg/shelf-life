@@ -137,12 +137,36 @@
     "url": "https://www.pawnerspaper.com/2026/12/2027-short-story-competitions-short.html"
    },
    {
+    "name": "CWA Emerging Author Dagger 2027",
+    "type": "Contest",
+    "deadline": "2027-01-29",
+    "prize": "£500, and shortlisted entries go to agents and publishers",
+    "who": "Unagented, unpublished crime writers worldwide; opening up to 3,000 words plus synopsis; £42 fee",
+    "url": "https://thecwa.co.uk/awards-and-competitions/the-daggers/emerging-author-dagger/"
+   },
+   {
     "name": "Jerry Jazz Musician Short Fiction Contest (74th)",
     "type": "Contest",
     "deadline": "2027-01-31",
     "prize": "$150 plus online publication",
     "who": "One story, ideally up to 3,000 words, worldwide, in English; free",
     "url": "https://www.pawnerspaper.com/2026/12/2027-short-story-competitions-short.html"
+   },
+   {
+    "name": "The Masters Review Winter Short Story Award for New Writers",
+    "type": "Contest",
+    "deadline": "2027-01-31",
+    "prize": "$3,000 first prize, publication and agency review",
+    "who": "Emerging writers, fiction or narrative nonfiction under 6,000 words; $20 fee",
+    "url": "https://mastersreview.com/winter-short-story-award-for-new-writers/"
+   },
+   {
+    "name": "Black Lawrence Press Big Moose Prize",
+    "type": "Contest",
+    "deadline": "2027-01-31",
+    "prize": "$1,000 plus publication",
+    "who": "Unpublished novel manuscripts, 90+ pages; $30 fee",
+    "url": "https://www.pw.org/writing_contests/big_moose_prize"
    },
    {
     "name": "On The Premises Short Story Contest",
@@ -196,6 +220,205 @@
   ]
  },
  "editions": [
+  {
+   "date": "2026-12-23",
+   "type": "daily",
+   "gist": "Hulu set a March 23 premiere for Sophie Stava's Count My Lies, Netflix renewed Detective Hole to adapt Jo Nesbø's The Redeemer, and Stephen King's The Institute hit No. 1 on MGM+ after its Season 2 finale.",
+   "stories": [
+    {
+     "genre": "mystery",
+     "cat": "Coming to screen",
+     "headline": "Hulu sets March 23 for Sophie Stava's Count My Lies series",
+     "summary": "Hulu's limited series based on Sophie Stava's debut thriller Count My Lies premieres with three episodes on March 23, 2027, then drops new episodes on Tuesdays through an April 27 finale. Shailene Woodley plays Sloane Caraway, Lindsay Lohan plays Violet Lockhart and Kit Harington plays Violet's husband, Jay. Isaac Aptaker and Elizabeth Berger created the show, and Stava is a producer.",
+     "why": "A debut domestic thriller with this cast is the kind of adaptation that sends a backlist paperback up the charts, and readers now have three months to get to the book first.",
+     "source": "TVLine",
+     "url": "https://www.tvline.com/2354520/lindsay-lohan-count-my-lies-premiere-date-hulu-baywatch-fox/"
+    },
+    {
+     "genre": "mystery",
+     "cat": "Coming to screen",
+     "headline": "Netflix renews Jo Nesbø's Detective Hole, adapting The Redeemer next",
+     "summary": "Netflix made a second season of Jo Nesbø's Detective Hole official in Oslo on December 21, after Norwegian outlets reported it over the weekend. Season 2 adapts The Redeemer, the sixth Harry Hole novel, first published in 2005, across seven episodes, with filming in Oslo set for summer 2027. Tobias Santelmann stays on as Harry, and Nesbø remains creator and writer.",
+     "why": "Skipping ahead in the series gives the show one of the darker Christmas-set Hole books, so expect new readers to start hunting for the Oslo novels in order.",
+     "source": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/jo-nesbos-detective-hole-season-2-officially-confirmed-at-netflix-the-redeemer-adaptation-films-summer-2027/"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "Stephen King's The Institute hits No. 1 on MGM+ after Season 2 finale",
+     "summary": "After its Season 2 finale aired on December 20, the series based on Stephen King's The Institute ranked No. 1 on MGM+ in the US as of December 22, per FlixPatrol, and also led in Germany, Italy and the UK. Season 2 premiered on November 8, and both seasons run eight episodes. No viewing totals were given.",
+     "why": "A finale bump is a reliable nudge back to the novel, especially for viewers who want to know how King himself ended the story.",
+     "source": "CBR",
+     "url": "https://cbr.com/stephen-king-the-institute-mgm-plus-success-december-2026"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Awards & lists",
+     "headline": "Shen Tao's The Poet Empress tops authors' picks of 2026 at Gizmodo",
+     "summary": "Gizmodo asked 39 sci-fi, fantasy and horror authors for their favorite genre books of 2026, and Shen Tao's The Poet Empress was the most-picked title, chosen by Lilly Lu, Demi Winters and Andrea Stewart. China Miéville's The Rouse, Micaiah Johnson's The Unhaunting, Kylie Lee Baker's Japanese Gothic and Danielle L. Jensen's Defy the Dusk each got two picks.",
+     "why": "When working novelists agree on a book, it tends to be one with staying power past the holiday lists, so it is a safe gift-card pick for fantasy readers.",
+     "source": "Gizmodo",
+     "url": "https://gizmodo.com/39-sci-fi-fantasy-and-horror-authors-pick-their-favorite-sci-fi-fantasy-and-horror-books-of-2026-2000852016"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Awards & lists",
+     "headline": "CBR names Ilona Andrews' This Kingdom Will Not Kill Me best fantasy of 2026",
+     "summary": "CBR's ranked list of the year's best fantasy puts Ilona Andrews' This Kingdom Will Not Kill Me at No. 1. S.A. Chakraborty's The Tapestry of Fate, Leigh Bardugo's Dead Beat, Shen Tao's The Poet Empress and Robert Jackson Bennett's A Trade of Blood round out the top five.",
+     "why": "The Andrews book opens a series with a sequel already announced, so readers who start now are in good time for book two.",
+     "source": "CBR",
+     "url": "https://www.cbr.com/best-fantasy-books-2026-ranked-list/"
+    },
+    {
+     "genre": "romance",
+     "cat": "Coming to screen",
+     "headline": "Netflix's Pride and Prejudice holds No. 4 with 18.5 million views",
+     "summary": "Netflix's limited series adaptation of Jane Austen's Pride and Prejudice ranked No. 4 for the week of December 14 to 20 with 3.4 million views, down 58% from the week before. That brings it to 18.5 million views in its first 18 days.",
+     "why": "A drop that size in week three is normal for a limited series, and the running total keeps Austen in front of a new generation right as gift cards get spent.",
+     "source": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Coming to screen",
+     "headline": "Netflix's Unaccustomed Earth misses global top 10, then hits No. 9 in US",
+     "summary": "Netflix data for December 14 to 20 shows the Jhumpa Lahiri adaptation Unaccustomed Earth drew fewer than 1.8 million views in its first four days, short of the global top 10. It was charting in 34 countries by December 20, though not the US or UK, and by December 22 it was in 57 countries, including No. 9 in the US.",
+     "why": "A slow-burn start fits a quiet literary drama, and word of mouth over the holidays is what usually carries this kind of show and its source book.",
+     "source": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Awards & lists",
+     "headline": "Edwidge Danticat's Déy wins Publishers Lunch readers' favorite vote",
+     "summary": "Edwidge Danticat's Déy drew the most votes in Publishers Lunch's poll of its readers' favorite books of the year. Publishers Lunch readers are largely people who work in the book business.",
+     "why": "An industry-insider vote is a decent signal for book clubs looking for a title with plenty to discuss.",
+     "source": "Publishers Lunch",
+     "url": "https://lunch.publishersmarketplace.com/2026/12/the-edit-pl-readers-favorite-books-of-the-year/"
+    },
+    {
+     "genre": "industry",
+     "cat": "Industry",
+     "headline": "Publishers Lunch: US publisher sales set five straight monthly records",
+     "summary": "Publishers Lunch's year-end finance review says publisher sales reported to the AAP set new records five months in a row, with October the biggest month on record at $1.233 billion. Adult nonfiction was up 2% for the first ten months, and the review also points to audio growth and continued acquisitions.",
+     "why": "Record months in a year full of worry about prices and screens suggest readers are still buying, which matters for what publishers take on in 2027.",
+     "source": "Publishers Lunch",
+     "url": "https://lunch.publishersmarketplace.com/2026/12/2026-the-year-in-finance/"
+    },
+    {
+     "genre": "industry",
+     "cat": "Industry",
+     "headline": "Libby and Goodreads launch an 80-book Libby's List reading challenge",
+     "summary": "Library app Libby and Goodreads are teaming up on Libby's List, an 80-title achievement inside the Goodreads Reading Challenge, picked by Libby's librarians. It runs from January 1 to March 31, 2027, and many of the titles have short or no Libby wait times.",
+     "why": "It is a free way to hit a 2027 reading goal early, and a nudge toward library borrowing for readers who usually buy.",
+     "source": "Publishers Lunch",
+     "url": "https://lunch.publishersmarketplace.com/2026/12/libby-and-goodreads-partner-on-libbys-list/"
+    }
+   ],
+   "releases": [],
+   "readNext": [
+    {
+     "genre": "mystery",
+     "because": "Count My Lies",
+     "title": "The Housemaid",
+     "author": "Freida McFadden",
+     "why": "Another household-help thriller where nobody in the nice house is who they seem."
+    },
+    {
+     "genre": "fantasy",
+     "because": "The Institute",
+     "title": "The Girl with All the Gifts",
+     "author": "M. R. Carey",
+     "why": "A gifted child held in a locked facility, told with more heart than you'd expect."
+    },
+    {
+     "genre": "romance",
+     "because": "Pride and Prejudice",
+     "title": "Eligible",
+     "author": "Curtis Sittenfeld",
+     "why": "A sharp modern retelling that moves the Bennets to Cincinnati."
+    },
+    {
+     "genre": "bookclub",
+     "because": "Unaccustomed Earth",
+     "title": "Pachinko",
+     "author": "Min Jin Lee",
+     "why": "A sweeping immigrant family saga for readers who loved Lahiri's quiet generational stories."
+    },
+    {
+     "genre": "fantasy",
+     "because": "The Poet Empress",
+     "title": "The Poppy War",
+     "author": "R. F. Kuang",
+     "why": "Ambitious, dark fantasy drawn from Chinese history, for readers who want more political stakes."
+    }
+   ],
+   "buzz": [
+    {
+     "genre": "mystery",
+     "title": "The Most Wonderful Crime of the Year",
+     "author": "Ally Carter",
+     "where": "online",
+     "summary": "Christmas books have taken over Goodreads' most-read chart, with eight of the top 50 holiday-themed, including Ally Carter's festive mystery and B.K. Borison's Good Spirits.",
+     "source": "Book Riot",
+     "url": "https://bookriot.com/most-read-books-on-goodreads-december-18-2026/"
+    }
+   ],
+   "writers": {
+    "craft": {
+     "title": "Stay steady while the work is unfinished",
+     "author": "Andrea Pippins",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/how-and-why-to-stay-grounded-when-making-art/",
+     "date": "2026-12-18",
+     "points": [
+      "Expect the messy middle: delays and doubt are part of any creative project, so plan for them instead of reading them as failure.",
+      "Keep a small daily routine, even a few minutes, and keep practicing and pitching.",
+      "When fear of failing stops you, ask how much it would cost you not to try.",
+      "Weigh shiny opportunities against your values, such as a deal that would take ownership of your work.",
+      "Practice a calming habit, like a few slow breaths, when things are easy so it is there when they aren't."
+     ]
+    },
+    "prompt": "It is the night before Christmas Eve and the house is full. Write a scene in which one guest quietly wraps a gift for someone who isn't coming, and another guest notices.",
+    "deals": [
+     {
+      "genre": "mystery",
+      "text": "Bookouture signed two more psychological thrillers from Lauren North and three more Nikki Hunt detective novels from Stacy Green, with world all-language rights.",
+      "source": "Bookouture",
+      "url": "https://bookouture.com/bookouture-to-publish-more-thriller-novels-from-authors-lauren-north-and-stacy-green/"
+     },
+     {
+      "genre": "romance",
+      "text": "Sphere, Dutton and Penguin Canada bought Catherine Walsh's Festive Fling, a brother's-best-friend Christmas romcom set in a small Irish town, due from Sphere in October 2027.",
+      "source": "LBA Books",
+      "url": "https://lbabooks.com/news/sphere-snaps-up-new-christmas-romcom-from-catherine-walsh"
+     }
+    ]
+   },
+   "podcasts": [
+    {
+     "show": "What Should I Read Next?",
+     "host": "Anne Bogel",
+     "episode": "Ep 555: Our team recaps our 2026 reading year",
+     "date": "2026-12-22",
+     "url": "https://castbox.fm/episode/Ep-555%3A-Our-team-recaps-our-2026-reading-year-id6652232-id1038309611",
+     "basis": "notes",
+     "summary": "Anne talks with members of her team about what worked and what didn't in their 2026 reading, with a wild-card question about something unusual each has been reading.",
+     "takeaways": []
+    },
+    {
+     "show": "Smart Podcast, Trashy Books",
+     "host": "Sarah Wendell",
+     "episode": "749. Holiday Wishes with Lillie, Bull, Varian, Lilisonna and Sue",
+     "date": "2026-12-18",
+     "url": "https://smartbitchestrashybooks.com/podcast/749-holiday-wishes-with-lillie-bull-varian-lilisonna-and-sue/",
+     "basis": "notes",
+     "summary": "Another listener Holiday Wishes episode, with callers from California to Norway sharing their standout books of the year.",
+     "takeaways": []
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "type": "daily",
