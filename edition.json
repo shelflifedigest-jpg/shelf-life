@@ -36,8 +36,8 @@
    },
    {
     "show": "Between the Covers",
-    "host": "David Naimon (Tin House)",
-    "url": "",
+    "host": "David Naimon",
+    "url": "https://milkweed.org/between-the-covers",
     "note": "Long-form conversations with literary writers"
    },
    {
@@ -169,6 +169,30 @@
     "url": "https://www.pw.org/writing_contests/big_moose_prize"
    },
    {
+    "name": "Nimrod Literary Awards",
+    "type": "Contest",
+    "deadline": "2027-01-31",
+    "prize": "Two $2,000 prizes plus publication; $1,000 runners-up",
+    "who": "Poetry (3-8 pages) or fiction up to 5,000 words; $25 fee includes a subscription",
+    "url": "https://www.pw.org/writing_contests/nimrod_literary_awards"
+   },
+   {
+    "name": "PEN America Emerging Voices Fellowship",
+    "type": "Fellowship",
+    "deadline": "2027-01-31",
+    "prize": "Ten fellowships of $1,500, a five-month virtual mentorship and editor and agent introductions",
+    "who": "Emerging poets and fiction or nonfiction writers from communities underrepresented in publishing; no published book; $25 fee",
+    "url": "https://www.pw.org/writing_contests/emerging_voices_fellowship"
+   },
+   {
+    "name": "Philip Roth Residencies (Bucknell University)",
+    "type": "Residency",
+    "deadline": "2027-02-01",
+    "prize": "Two residencies of up to four months with a $5,000 stipend",
+    "who": "Writers working on a first or second book in any genre; no fee",
+    "url": "https://www.pw.org/writing_contests/philip_roth_residencies"
+   },
+   {
     "name": "On The Premises Short Story Contest",
     "type": "Contest",
     "deadline": "2027-02-12",
@@ -220,6 +244,112 @@
   ]
  },
  "editions": [
+  {
+   "date": "2026-12-24",
+   "type": "daily",
+   "gist": "M Garand's puzzle book Murdoku is the UK's Christmas No. 1 on the lowest total ever, Paul Howard's A Nation Once Again tops Ireland's Christmas chart, and Prime Video's Maxton Hall wraps up its three-season run.",
+   "stories": [
+    {
+     "genre": "mystery",
+     "cat": "Blowing up",
+     "headline": "Murdoku by M Garand is the UK's Christmas No. 1 book",
+     "summary": "The mystery-puzzle book Murdoku sold 39,939 copies in the final UK chart week before Christmas, holding the top spot for a second week. The Bookseller says it is the lowest-selling Christmas No. 1 since records began and the first to fall short of 40,000. Bob Mortimer's novel Michael was second with 32,538.",
+     "why": "It is only the second puzzle book to take the Christmas crown, after GT Karber's Murdle in 2023, so whodunit-as-game is now a proven gift-season format rather than a fluke.",
+     "source": "The Bookseller",
+     "url": "https://www.thebookseller.com/bestsellers/murdoku-sleighs-it-m-garands-mystery-puzzle-takes-the-christmas-number-one"
+    },
+    {
+     "genre": "romance",
+     "cat": "Coming to screen",
+     "headline": "Maxton Hall, from Mona Kasten's Save novels, airs its final episodes",
+     "summary": "Prime Video's German series Maxton Hall: The World Between Us released the last two episodes of Season 3 on December 22 in the US and December 23 worldwide, ending a three-season run. This season draws on Kasten's novel Save Us. Producer UFA says the first two seasons drew more than 60 million viewers.",
+     "why": "Star Harriet Herbig-Matten has not ruled out a spinoff, but nothing is announced, so fans finishing the show have only the books left for now.",
+     "source": "FandomWire",
+     "url": "https://fandomwire.com/prime-video-bridgerton-rival-maxton-hall-season-3-finale"
+    },
+    {
+     "genre": "romance",
+     "cat": "Coming to screen",
+     "headline": "Legendary's Alchemised movie still has no director, writer or cast",
+     "summary": "More than a year after Legendary picked up film rights to SenLinYu's romantasy Alchemised, FanBolt reports that no screenwriter, director, cast or release window has been announced as of December 22. The 1,040-page Del Rey novel grew out of the author's fan fiction Manacled.",
+     "why": "Big-ticket book buys often sit quietly for years, so readers hoping to see Helena and Kaine on screen should treat this as a long wait, not a stalled project.",
+     "source": "FanBolt",
+     "url": "https://www.fanbolt.com/193104/alchemised-movie-update-legendary-senlinyu/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Blowing up",
+     "headline": "Paul Howard's A Nation Once Again tops Ireland's Christmas book chart",
+     "summary": "Paul Howard's satirical novel, about a retired diplomat handed the job of preparing for a united Ireland, sold 5,900 copies in the week ending December 19, per NielsenIQ BookData. It was named Irish Book of the Year at the Irish Book Awards earlier this month. Virginia Evans's The Correspondent also made the top ten at No. 8.",
+     "why": "Howard is best known for his Ross O'Carroll-Kelly books, and an award win plus gift season pushed a novel past every nonfiction title in Ireland's all-Irish top three.",
+     "source": "The Irish Times",
+     "url": "https://www.irishtimes.com/culture/books/2026/12/22/paul-howards-a-nation-once-again-tops-christmas-book-charts/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Coming to screen",
+     "headline": "Three new films reimagine Virginia Woolf's Mrs Dalloway",
+     "summary": "In a Literary Hub essay, Meg Walters looks at three 2026 films drawn from Woolf's novel: Yann Gozlan's The Residence with Cécile de France, Rachel Rose's The Last Day with Alicia Vikander, and Arie and Chuko Esiri's Clarissa, set in Lagos. The versions range from an AI assistant named Dalloway in Gozlan's film to a Lagos-set retelling.",
+     "why": "A century-old novel about one ordinary day keeps proving adaptable, and book clubs now have three very different screen versions to argue about.",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/bringing-the-mind-to-life-mrs-dalloway-on-screen/"
+    }
+   ],
+   "releases": [],
+   "readNext": [
+    {
+     "genre": "mystery",
+     "because": "Murdoku",
+     "title": "The Seven Deaths of Evelyn Hardcastle",
+     "author": "Stuart Turton",
+     "why": "A country-house murder told as a time-loop puzzle, for readers who want to solve the case themselves."
+    },
+    {
+     "genre": "romance",
+     "because": "Maxton Hall",
+     "title": "Paper Princess",
+     "author": "Erin Watt",
+     "why": "A scholarship-girl-meets-rich-family romance with the same class friction that drives Maxton Hall."
+    },
+    {
+     "genre": "bookclub",
+     "because": "Mrs Dalloway",
+     "title": "The Hours",
+     "author": "Michael Cunningham",
+     "why": "The Pulitzer-winning novel that braids Woolf's day with two other women's, a natural pairing with the new films."
+    }
+   ],
+   "buzz": [],
+   "writers": {
+    "craft": {
+     "title": "Build the detective from people you know",
+     "author": "Sara Paretsky",
+     "source": "CrimeReads (My First Thriller, interview by Rick Pullen)",
+     "url": "https://crimereads.com/my-first-thriller-sara-paretsky/",
+     "date": "2026-12-21",
+     "points": [
+      "Paretsky dropped an early heroine who felt false and built V.I. Warshawski on herself and her friends instead.",
+      "Take pointed feedback seriously: a teacher told her she leaned on old 1930s noir tropes, and she rewrote in current language.",
+      "Give the hero real faults; she handed V.I. her own quick temper and poor housekeeping.",
+      "Track series continuity, since small habits like a character's drinking can drift without you noticing.",
+      "Expect rejection: her first novel, Indemnity Only, took about 40 rejections and a year to sell."
+     ]
+    },
+    "prompt": "It is Christmas Eve and the one relative who always hosts has quietly cancelled. Write the scene where someone else has to open their door to the whole family for the first time.",
+    "deals": []
+   },
+   "podcasts": [
+    {
+     "show": "Fiction Writing Made Easy",
+     "host": "Savannah Gilbo",
+     "episode": "#271. 10 Most Popular Writing Tips From FWME In 2026",
+     "date": "2026-12-23",
+     "url": "https://podcasts.apple.com/ca/podcast/271-10-most-popular-writing-tips-from-fwme-in-2026/id1502307717?i=1000808966538",
+     "basis": "notes",
+     "summary": "Gilbo counts down the show's ten most popular tips of the year, from getting unstuck in the messy middle to why plot, character and theme can't all be fixed in a single revision pass."
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "type": "daily",
