@@ -143,7 +143,7 @@ def head(title, desc, canonical, extra_ld=None):
 <main>"""
 
 
-FOOT = f"""</main><footer>The Shelf Brief is an independent daily digest of public book news. Summaries are original; facts and quotes belong to the linked sources. <a href="{SITE}#about">About</a> · <a href="{SITE}feed.xml">RSS</a></footer></body></html>
+FOOT = f"""</main><footer>The Shelf Brief is an independent daily digest of public book news. Summaries are original; facts and quotes belong to the linked sources. <a href="{SITE}#about">About</a> · <a href="{SITE}feed.xml">RSS</a> · <a href="{SITE}unsubscribe/">Unsubscribe</a></footer></body></html>
 """
 
 
