@@ -253,6 +253,80 @@
  },
  "editions": [
   {
+   "date": "2026-12-26",
+   "type": "daily",
+   "gist": "HBO's Harry Potter opened to a B+ from TVLine, Dune: Part Three neared $250 million worldwide over Christmas, and Virginia Evans's The Correspondent was the New York Public Library's most borrowed book of 2026.",
+   "stories": [
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "HBO's Harry Potter series opens to warm but split reviews",
+     "summary": "HBO's Harry Potter released its first two episodes on Christmas Day, and TVLine gave the pair a B+. The review singles out Dominic McLaughlin's Harry, Janet McTeer's McGonagall and the Dursley scenes, but calls a new Dumbledore subplot about a Gringotts robbery \"unnecessary and thin.\" Six episodes of the first season remain.",
+     "why": "Added material is where book loyalists will argue loudest, so expect a lot of readers pulling the 1997 novel off the shelf to check what the show invented.",
+     "source": "TVLine",
+     "url": "https://www.tvline.com/2356267/harry-potter-hbo-tv-series-season-1-review/"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Blowing up",
+     "headline": "Dune: Part Three nears $250 million worldwide over Christmas",
+     "summary": "Dune: Part Three has taken roughly $250 million worldwide, about $99 million in the US and $142 million abroad, following its $78 million North American opening. Business Today reports its Christmas Day takings in India jumped about 75 percent on the day before.",
+     "why": "The film adapts Dune Messiah, Frank Herbert's short and deliberately bleak follow-up, so viewers who leave the cinema unsettled have a quick read that explains why the story turns the way it does.",
+     "source": "Business Today",
+     "url": "https://www.businesstoday.in/trending/box-office/story/box-office-clash-avengers-doomsday-to-cross-rs550-crore-soon-worldwide-dune-part-three-gets-a-christmas-boost-575714-2026-12-26"
+    },
+    {
+     "genre": "romance",
+     "cat": "Coming to screen",
+     "headline": "Heated Rivalry season 2 wraps, six episodes due spring 2027",
+     "summary": "Showrunner Jacob Tierney and executive producer Brendan Brady previewed the second season of the Crave and HBO Max hockey romance, which has finished filming and will run six episodes in spring 2027. New storylines come from Rachel Reid's The Long Game and Role Model, with Charlie Gillespie and Justice Smith joining returning stars Connor Storrie and Hudson Williams.",
+     "why": "The team says the season won't adapt either novel in full, so readers who catch up on The Long Game before spring will be the ones spotting what changed.",
+     "source": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647096/what-can-fans-expect-from-shane-and-ilya-in-heated-rivalry-season-2"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Awards & lists",
+     "headline": "Virginia Evans's The Correspondent tops New York Public Library checkouts for 2026",
+     "summary": "The Correspondent was the most borrowed title across the New York Public Library system this year, ahead of Rachel Reid's Heated Rivalry and Caro Claire Burke's Yesteryear, according to amNY's roundup of the city's three library systems. Heated Rivalry led in Brooklyn and topped the combined citywide list, with Percival Everett's James and Liz Moore's The God of the Woods also in NYPL's top 10.",
+     "why": "A quiet novel told in letters beating a hit hockey romance and a buzzy debut at the country's biggest public library is a good sign for word of mouth, and it makes an easy January book-club pick.",
+     "source": "amNY",
+     "url": "https://amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out"
+    }
+   ],
+   "releases": [],
+   "readNext": [
+    {
+     "genre": "fantasy",
+     "because": "Harry Potter and the Philosopher's Stone",
+     "title": "A Wizard of Earthsea",
+     "author": "Ursula K. Le Guin",
+     "why": "The older wizard-school story: a gifted, proud boy at a school for mages learns what showing off can cost."
+    },
+    {
+     "genre": "romance",
+     "because": "Heated Rivalry",
+     "title": "Him",
+     "author": "Sarina Bowen and Elle Kennedy",
+     "why": "Two former friends end up coaching at the same summer hockey camp, for readers who want more queer hockey romance while season 2 waits."
+    },
+    {
+     "genre": "bookclub",
+     "because": "The Correspondent",
+     "title": "84, Charing Cross Road",
+     "author": "Helene Hanff",
+     "why": "Twenty years of real letters between a New York writer and a London bookshop, short enough to read in an evening."
+    }
+   ],
+   "buzz": [],
+   "writers": {
+    "craft": null,
+    "prompt": "It's December 26 and someone is returning a gift they secretly love. Write the exchange at the returns counter, where the clerk can tell.",
+    "deals": []
+   },
+   "podcasts": []
+  },
+  {
    "date": "2026-12-25",
    "type": "weekly",
    "gist": "HBO's Harry Potter series premieres today, Dune: Part Three heads into Christmas after a $78 million opening, and Kathryn Stockett's The Calamity Club tops the indie hardcover list ahead of Ariel Lawhon's The Pirate Queen.",
