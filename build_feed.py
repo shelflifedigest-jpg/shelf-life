@@ -234,9 +234,9 @@ def brief_page(ed, prev_ed, next_ed):
 
 def genre_page(gid, gname, gdesc, eds):
     canon = f"{SITE}{gid}/"
-    title = f"{gname} book news: the latest, updated daily | The Shelf Brief"
+    title = f"{gname} book news: the latest, updated every weekday | The Shelf Brief"
     rows = [(ed["date"], s) for ed in eds for s in (ed.get("stories") or []) if s.get("genre") == gid][:40]
-    desc = f"{gdesc}: bestsellers, series news, screen adaptations and awards, summarized every morning."
+    desc = f"{gdesc}: bestsellers, series news, screen adaptations and awards, summarized every weekday morning."
     out = [head(title, desc, canon, {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": canon, "description": desc})]
     out.append(f"<h1>{e(gname)} book news</h1><p class=\"meta\">{e(desc)}</p>")
     if not rows:

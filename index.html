@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Shelf Brief: daily book news for readers and writers</title>
-<meta name="description" content="Daily book news by genre: romance, mystery, historical fiction, fantasy and book club picks, plus bestsellers, screen adaptations, new releases and tips for writers. Free, every morning.">
+<meta name="description" content="Daily book news by genre: romance, mystery, historical fiction, fantasy and book club picks, plus bestsellers, screen adaptations, new releases and tips for writers. Free, every weekday morning.">
 <link rel="canonical" href="https://theshelfbrief.com/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Shelf Brief"><meta property="og:title" content="The Shelf Brief: daily book news">
-<meta property="og:description" content="Daily book news by genre: romance, mystery, historical fiction, fantasy and book club picks, plus bestsellers, screen adaptations, new releases and tips for writers. Free, every morning."><meta property="og:url" content="https://theshelfbrief.com/"><meta property="og:image" content="https://theshelfbrief.com/og.png">
+<meta property="og:description" content="Daily book news by genre: romance, mystery, historical fiction, fantasy and book club picks, plus bestsellers, screen adaptations, new releases and tips for writers. Free, every weekday morning."><meta property="og:url" content="https://theshelfbrief.com/"><meta property="og:image" content="https://theshelfbrief.com/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://theshelfbrief.com/og.png">
 <meta name="theme-color" content="#111111">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "The Shelf Brief", "url": "https://theshelfbrief.com/", "description": "Daily book news by genre: romance, mystery, historical fiction, fantasy and book club picks, plus bestsellers, screen adaptations, new releases and tips for writers. Free, every morning."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "The Shelf Brief", "url": "https://theshelfbrief.com/", "description": "Daily book news by genre: romance, mystery, historical fiction, fantasy and book club picks, plus bestsellers, screen adaptations, new releases and tips for writers. Free, every weekday morning."}</script>
 <meta name="claude:search" content="A daily book news brief organized by genre (romance, mystery, historical fiction, fantasy, book club) plus a writers' section (craft notes, deadlines, book deals), podcast summaries and a personal TBR list: bestseller movers, new releases, series news, screen adaptations and awards, each with a short note on why it is selling or why it matters. Black masthead, a top menu of sections (today, bestsellers, screen, deals, industry, archive, about), bold headlines and red accents, with an about page and disclaimer. Similar to a morning newsletter or news digest.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -47,7 +47,7 @@ header .date b{display:block;color:#fff;font-size:20px}
 </style>
 <header class="band"><div class="wrap">
   <div class="top">
-    <div><h1>The Shelf<i>.</i>Brief</h1><p class="tag">Why books blow up. One short brief, every morning.</p></div>
+    <div><h1>The Shelf<i>.</i>Brief</h1><p class="tag">Why books blow up. One short brief, every weekday morning.</p></div>
     <div class="date" id="date"></div>
   </div>
 </div></header>
@@ -147,7 +147,7 @@ footer a{color:inherit}
     <h2>About The Shelf Brief</h2>
     <p>The Shelf Brief is a short daily brief on books, organized by genre: romance and romantasy, mystery and thriller, historical fiction, fantasy and sci-fi, and book club picks. Each day you get up to three stories per genre: what's blowing up, what's new, series news, screen adaptations and awards, each with a quick note on why it's moving. Every Friday it's the Top 5 of the week for each genre. You'll also find new releases and read-next picks in every genre, a For writers page with a daily craft note, contest and fellowship deadlines, and the week's book deals, plus a roundup of writer and author podcasts. My shelf lets you pick your genres and keep a TBR list on your own device.</p>
     <h3>How it's made</h3>
-    <p>The Shelf Brief is put together automatically every morning. AI tools search recent public reporting from book-industry and entertainment outlets, check each story against its original article, and write a short summary in their own words. Every story links to the source it came from.</p>
+    <p>The Shelf Brief is put together automatically every weekday morning. AI tools search recent public reporting from book-industry and entertainment outlets, check each story against its original article, and write a short summary in their own words. Every story links to the source it came from.</p>
     <p>Podcast summaries are written from each show's published transcript when there is one, and otherwise from the episode notes. Each one is labeled with which it came from and links to the full episode. The Shelf Brief doesn't host or reproduce any audio.</p>
     <p>The "Why it's moving" notes are analysis and opinion about the marketing and business behind a book. They are not reporting and they are not statements of fact.</p>
     <h3>Get in touch</h3>
@@ -263,7 +263,7 @@ const render=()=>{SHARE=[];
       if(id==='industry'&&!xs.length)return'';
       const extra=bz.map(buzzHTML).join('')+rel.map(relHTML).join('')+nx.map(nextHTML).join('');
       return`<section class="genre"><h2 class="gh">${esc(g[2])}${id!=='industry'?`<a href="#${id}">More ${esc(g[1].toLowerCase())} →</a>`:''}</h2>${xs.map((x,i)=>storyHTML(x,i)).join('')}${extra}${!xs.length&&!extra?'<div class="quiet">Quiet day in this genre. Nothing new worth your time.</div>':''}</section>`}).join('');
-    if(arcs.length)html+=`<section class="genre"><h2 class="gh">ARC sign-ups open now<a href="#arcs">All sign-ups →</a></h2>${arcs.slice(0,4).map(arcHTML).join('')}<p class="src">New sign-ups are added every morning by 10 a.m. ET.</p></section>`;
+    if(arcs.length)html+=`<section class="genre"><h2 class="gh">ARC sign-ups open now<a href="#arcs">All sign-ups →</a></h2>${arcs.slice(0,4).map(arcHTML).join('')}<p class="src">New sign-ups are added every weekday morning by 10 a.m. ET.</p></section>`;
     if(W.craft||dls.length)html+=`<section class="genre"><h2 class="gh">For writers today<a href="#writers">All of it →</a></h2>${W.craft?`<div class="mini"><div><div class="lbl">Craft note</div><div class="t">${esc(W.craft.title)}</div><p>${esc((W.craft.points||[])[0]||'')}</p></div></div>`:''}${dls.slice(0,2).map(dlHTML).join('')}</section>`;
     if((ed.podcasts||[]).length)html+=`<section class="genre"><h2 class="gh">From the podcasts<a href="#podcasts">All episodes →</a></h2>${ed.podcasts.map(podHTML).join('')}</section>`;
     $('#stories').innerHTML=html;
@@ -274,9 +274,9 @@ const render=()=>{SHARE=[];
     $('#stories').innerHTML=`<section class="genre" style="margin-top:0"><h2 class="gh">What editors are buying now</h2>${deals.length?deals.map(x=>`<div class="mini"><div><div class="lbl">${esc(gName(x.genre||'industry'))} · ${esc(fmt(x.d,{month:'short',day:'numeric'}))}</div><p>${esc(x.text)}</p>${srcLink(x.url,x.source)}</div></div>`).join(''):'<div class="quiet">New deals show up here every week.</div>'}</section>`+(W.craft?`<div class="wbox"><div class="cat">Craft note of the day</div><h3>${esc(W.craft.title)}</h3><div class="src" style="margin:0">From ${esc(W.craft.author)}${W.craft.source?', '+esc(W.craft.source):''}</div><ul>${(W.craft.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${srcLink(W.craft.url,'Read the full piece')}</div>`:'')+(W.prompt?`<div class="wbox" style="border-color:var(--red)"><div class="cat">Prompt of the day</div><p style="font-size:20px;margin:6px 0 0">${esc(W.prompt)}</p></div>`:'')+`<section class="genre"><h2 class="gh">Deadlines coming up</h2>${dls.length?dls.map(dlHTML).join(''):'<div class="quiet">No open deadlines listed right now.</div>'}<p class="src">Always check eligibility, fees and the exact deadline on the organizer's own page before you submit.</p></section>`;
     document.title='The Shelf Brief · For writers';
   }else if(view==='arcs'){
-    $('#gist').innerHTML=`<span class="k">ARC sign-ups open now</span><p>Authors looking for early readers, in one place. Request an advance copy, read before release day and leave an honest review. New sign-ups are added every morning by 10 a.m. ET, so check back daily.</p>`;
+    $('#gist').innerHTML=`<span class="k">ARC sign-ups open now</span><p>Authors looking for early readers, in one place. Request an advance copy, read before release day and leave an honest review. New sign-ups are added every weekday morning by 10 a.m. ET, so check back Monday to Friday.</p>`;
     const gs=GENRES.slice(0,5).filter(g=>arcs.some(x=>(x.genre||'bookclub')===g[0]));
-    $('#stories').innerHTML=(arcs.length?gs.map(g=>`<section class="genre"><h2 class="gh">${esc(g[2])}</h2>${arcs.filter(x=>(x.genre||'bookclub')===g[0]).map(arcHTML).join('')}</section>`).join(''):'<p class="empty">No open sign-ups right now. New ones are added every morning by 10 a.m. ET.</p>')+arcAuthorBox+`<p class="src">Each sign-up is run by the author or publisher, not by The Shelf Brief. Read their terms before you apply. A real ARC sign-up never asks for payment, card details or passwords.</p>`;
+    $('#stories').innerHTML=(arcs.length?gs.map(g=>`<section class="genre"><h2 class="gh">${esc(g[2])}</h2>${arcs.filter(x=>(x.genre||'bookclub')===g[0]).map(arcHTML).join('')}</section>`).join(''):'<p class="empty">No open sign-ups right now. New ones are added every weekday morning by 10 a.m. ET.</p>')+arcAuthorBox+`<p class="src">Each sign-up is run by the author or publisher, not by The Shelf Brief. Read their terms before you apply. A real ARC sign-up never asks for payment, card details or passwords.</p>`;
     document.title='The Shelf Brief · ARC sign-ups';
   }else if(view==='shelf'){
     $('#gist').innerHTML=`<span class="k">My shelf</span><p>Pick your genres and Today shows only those. Save books as you go and they land on your TBR. It's all kept on this device, no sign-up.</p>`;
