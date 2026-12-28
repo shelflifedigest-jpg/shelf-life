@@ -253,6 +253,129 @@
  },
  "editions": [
   {
+   "date": "2026-12-28",
+   "type": "daily",
+   "gist": "Netflix set May 13 for Bridgerton season 5, adapted from Julia Quinn's When He Was Wicked, HBO's Harry Potter drew an 82% Rotten Tomatoes audience score, and Apple TV ended Blake Crouch's Dark Matter after two seasons.",
+   "stories": [
+    {
+     "genre": "romance",
+     "cat": "Coming to screen",
+     "headline": "Bridgerton season 5, adapting When He Was Wicked, lands May 13",
+     "summary": "Netflix will drop all eight episodes of Bridgerton's fifth season at once on May 13, 2027, it announced on Christmas Day with a teaser and first-look photos. The season adapts Julia Quinn's When He Was Wicked and centers on Francesca (Hannah Dodd) and Michaela (Masali Baduza), with Victor Alli as John, Francesca's late husband.",
+     "why": "It is a return to a single release day after two seasons split in halves. Readers who want to get ahead have four and a half months to read Francesca's book, a second-chance story about grief and new love.",
+     "source": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/bridgerton-season-5-release-date-announcement-teaser-photos"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "HBO's Harry Potter series earns 82% from Rotten Tomatoes audiences",
+     "summary": "Two episodes in, HBO's Harry Potter holds an 82% audience score and 81% from critics on Rotten Tomatoes, MovieWeb reported, a shade above the 80% critics gave the 2001 Sorcerer's Stone film. Episode 3 arrives Sunday, January 3, with weekly episodes through a February 7 finale.",
+     "why": "Viewers so far look warmer than last week's split reviews suggested. With a new episode every Sunday, this is the week to reread Sorcerer's Stone and keep pace.",
+     "source": "MovieWeb",
+     "url": "https://movieweb.com/harry-potter-audience-reviews/"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "Dune: Part Three slips only about 45% in its second weekend",
+     "summary": "Dune: Part Three was projected to earn about $40 million in its second North American weekend, roughly a 45% drop from its $78 million opening, according to Saturday estimates cited by Screen Rant. Avengers: Doomsday was expected to fall more than 65% over the same days.",
+     "why": "A slim second-weekend drop, alongside an A- CinemaScore, points to solid word of mouth for the Frank Herbert adaptation. The figures were early projections and could shift in final counts.",
+     "source": "Screen Rant",
+     "url": "https://screenrant.com/dune-part-three-box-office-week-2-domestic-drop/"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "Apple TV ends Blake Crouch's Dark Matter after two seasons",
+     "summary": "Apple TV will not make a third season of Dark Matter, the series Blake Crouch adapted from his own novel, Creepy Catalog reported, citing Deadline. Crouch had pitched Apple a three-season story in 2020, and season 2 ended with Daniela stepping through the Box to find Charlie, with no answer about where they land.",
+     "why": "It is one of several shows caught in a quiet year-end cancellation wave. Fans left on the cliffhanger can go back to the novel, though season 2 had already moved past it.",
+     "source": "Creepy Catalog",
+     "url": "https://creepycatalog.com/dark-matter-ends-after-2-seasons-deadline-reports-blake-crouch-had-pitched-a-3-season-story/"
+    }
+   ],
+   "releases": [
+    {
+     "genre": "historical",
+     "title": "Meet the Newmans",
+     "author": "Jennifer Niven",
+     "date": "2026-12-29",
+     "note": "New in paperback: in 1964 a beloved TV family hits a crisis, and a young writer is hired to script the final episode. For readers who like old Hollywood behind the curtain.",
+     "url": "https://www.bookreporter.com/features/new-in-paperback/week-of-december-28-2026"
+    },
+    {
+     "genre": "mystery",
+     "title": "Best Offer Wins",
+     "author": "Marisa Kashino",
+     "date": "2026-12-29",
+     "note": "New in paperback: a DC-area publicist chases a house before it even hits the market, and her tactics get steadily more unhinged. Darkly funny domestic suspense.",
+     "url": "https://www.bookreporter.com/features/new-in-paperback/week-of-december-28-2026"
+    },
+    {
+     "genre": "mystery",
+     "title": "The Murder of Harry Houdini",
+     "author": "Sara Herchenroether",
+     "date": "2027-01-01",
+     "note": "New in paperback: a WWI veteran joins Houdini's ghost-debunking agency while someone plots to kill the magician himself. A historical mystery with a speculative edge.",
+     "url": "https://www.bookreporter.com/features/new-in-paperback/week-of-december-28-2026"
+    }
+   ],
+   "readNext": [
+    {
+     "genre": "romance",
+     "because": "When He Was Wicked",
+     "title": "Devil in Winter",
+     "author": "Lisa Kleypas",
+     "why": "Another Regency romance where a marriage made for practical reasons turns into the real thing."
+    },
+    {
+     "genre": "fantasy",
+     "because": "Harry Potter and the Sorcerer's Stone",
+     "title": "The Lightning Thief",
+     "author": "Rick Riordan",
+     "why": "A kid finds out he belongs to a hidden magical world and gets a school, a trio and a quest out of it."
+    },
+    {
+     "genre": "fantasy",
+     "because": "Dark Matter",
+     "title": "The Midnight Library",
+     "author": "Matt Haig",
+     "why": "A gentler take on the same question: what if you could step into the lives you didn't choose."
+    }
+   ],
+   "buzz": [],
+   "writers": {
+    "craft": {
+     "title": "The best advice ten writers ever got",
+     "author": "Tara Menon, Tom Junod, Fatimah Asghar and others",
+     "source": "Poets & Writers",
+     "url": "https://www.pw.org/node/1218636",
+     "date": "2026-12-22",
+     "points": [
+      "Give yourself permission to write a bad book first (Tara Menon, passing on Barbara Kingsolver).",
+      "Tell the reader early that the piece is going somewhere and will end (Tom Junod, from an editor).",
+      "Ask whether you want to be someone who wrote today or someone who only thought about it (Fatimah Asghar, via Safia Elhillo).",
+      "You were born into the middle of things, so start your story there (Adrian Matejka, from Al Young).",
+      "Try drafting at sunrise or sunset, when your day brain and night brain overlap (Emma Copley Eisenberg)."
+     ]
+    },
+    "prompt": "It is the last week of the year. A widow finds a letter her late husband meant to mail on New Year's Day; decide in your first line whether she opens it, and make us feel the cost either way.",
+    "deals": []
+   },
+   "podcasts": [
+    {
+     "show": "Smart Podcast, Trashy Books",
+     "host": "Sarah Wendell",
+     "episode": "750. Holiday Wishes with Amanda Matta, Tess, Dylan Allen, Lucy Wilson-Tagoe, Garlic Knitter, and Dr. Chanda Prescod-Weinstein",
+     "date": "2026-12-25",
+     "url": "https://smartbitchestrashybooks.com/podcast/750-holiday-wishes-with-amanda-matta-tess-dylan-allen-lucy-wilson-tagoe-garlic-knitter-and-dr-chanda-prescod-weinstein/",
+     "basis": "notes",
+     "summary": "For the show's 750th episode, listeners take the guest seats to share holiday wishes and book picks, among them The Rose Bargain and The Astral Library.",
+     "takeaways": []
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "type": "daily",
    "gist": "HBO's Harry Potter opened to a B+ from TVLine, Dune: Part Three neared $250 million worldwide over Christmas, and Virginia Evans's The Correspondent was the New York Public Library's most borrowed book of 2026.",
