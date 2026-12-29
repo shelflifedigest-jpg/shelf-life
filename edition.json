@@ -253,6 +253,132 @@
  },
  "editions": [
   {
+   "date": "2026-12-29",
+   "type": "daily",
+   "gist": "HBO says its Harry Potter premiere reached 46.8 million viewers worldwide in three days, Peacock renewed Dig, adapted from Kate Myers's Excavations, and CrimeReads named Donna Freitas's Wolves of Summer among the year's best psychological thrillers.",
+   "stories": [
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "HBO's Harry Potter premiere reaches 46.8 million viewers in three days",
+     "summary": "Warner Bros. Discovery's internal numbers put the series premiere at 46.8 million viewers worldwide in its first three days, after the first two episodes dropped on Christmas Day. TheWrap reports that beats House of the Dragon, HBO's previous record holder, by 18 million. New episodes move to Sundays from January 3, and the season ends February 7.",
+     "why": "Holiday timing helped, but these are franchise-level numbers, and a second season is already in production. Expect a fresh wave of first-time readers picking up Philosopher's Stone this winter.",
+     "source": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Coming to screen",
+     "headline": "Peacock renews Dig, the Hugh Laurie comedy based on Kate Myers's Excavations",
+     "summary": "Peacock confirmed a second season of Dig, the Mike Schur and Amy Poehler series adapted from Kate Myers's 2023 novel Excavations, in which Hugh Laurie plays an archaeologist. All ten episodes of season one dropped in late November. No filming or premiere date has been announced.",
+     "why": "A renewal for a smaller comic novel is good news for anyone who likes their book club picks funny. It also tends to send viewers back to the source, which here is a quick, sharp read.",
+     "source": "ScreenRant via Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/hugh-laurie-10-part-bestselling-182231032.html"
+    },
+    {
+     "genre": "mystery",
+     "cat": "Awards & lists",
+     "headline": "CrimeReads names 2026's best psychological thrillers, led by Wolves of Summer",
+     "summary": "CrimeReads managing editor Molly Odintz picked 12 psychological thrillers as the standouts of 2026. The list opens with Donna Freitas's Wolves of Summer, Canwen Xu's Boring Asian Female and Will Dean's Adrift, and also includes Caroline Kepnes's You First, Thrity Umrigar's Missing Sam and Alma Katsu's Incarnate.",
+     "why": "Year-end lists from genre specialists are where midlist thrillers get a second life. Boring Asian Female also made the site's best debuts list, so that one is worth a closer look.",
+     "source": "CrimeReads",
+     "url": "https://crimereads.com/the-best-books-of-2026-psychological-thrillers/"
+    },
+    {
+     "genre": "historical",
+     "cat": "Coming to screen",
+     "headline": "SAS: Rogue Heroes, from Ben Macintyre's book, arrives on Netflix US",
+     "summary": "Steven Knight's BBC drama about the founding of the SAS, based on Ben Macintyre's history of the unit, landed on Netflix in the US with both seasons. It entered What's on Netflix's weekly US series chart at No. 15. A third season is due in 2027 on the BBC and MGM+.",
+     "why": "Two seasons arriving at once on a big platform gives a British show a new audience over the holidays. Readers who like their war stories fast and a little irreverent are the target here.",
+     "source": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-26-2026/"
+    }
+   ],
+   "releases": [
+    {
+     "genre": "mystery",
+     "title": "Ravenous",
+     "author": "Mark D. Freeman",
+     "date": "2026-12-29",
+     "note": "A paperback original: late ice traps migrating polar bears near a Manitoba town, and the town with them. For readers who like their thrillers with teeth.",
+     "url": "https://www.bookreporter.com/features/new-in-paperback/week-of-december-28-2026"
+    },
+    {
+     "genre": "mystery",
+     "title": "What the House Remembers",
+     "author": "Stephanie DeCarolis",
+     "date": "2027-01-01",
+     "note": "Three sisters go back to the house where their parents were killed 15 years earlier. A domestic thriller for fans of family secrets.",
+     "url": "https://www.bookreporter.com/features/new-in-paperback/week-of-december-28-2026"
+    },
+    {
+     "genre": "bookclub",
+     "title": "Felicia's Favorites",
+     "author": "Danielle Steel",
+     "date": "2026-12-29",
+     "note": "Five adult daughters gather at a Connecticut farmhouse for the reading of their late mother's will. Comfort reading for family-drama fans.",
+     "url": "https://www.bookreporter.com/features/new-in-paperback/week-of-december-28-2026"
+    },
+    {
+     "genre": "historical",
+     "title": "Telegraph Road",
+     "author": "Baron Birtcher",
+     "date": "2026-12-29",
+     "note": "Oregon sheriff Ty Dawson faces trouble in 1970s Meriwether County. A historical mystery for readers who like small-town lawmen.",
+     "url": "https://drusbookmusing.com/december-27-2026/"
+    }
+   ],
+   "readNext": [
+    {
+     "genre": "fantasy",
+     "because": "Harry Potter",
+     "title": "The Magicians",
+     "author": "Lev Grossman",
+     "why": "A grown-up, sharper take on the magic-school story, for readers who want Hogwarts with consequences."
+    },
+    {
+     "genre": "bookclub",
+     "because": "Excavations",
+     "title": "The Dig",
+     "author": "John Preston",
+     "why": "A quiet novel about the 1939 Sutton Hoo excavation, if Dig has you curious about archaeology on the page."
+    },
+    {
+     "genre": "mystery",
+     "because": "Boring Asian Female",
+     "title": "Yellowface",
+     "author": "R. F. Kuang",
+     "why": "Another dark satire of ambition and rivalry, told by a narrator you can't quite trust."
+    },
+    {
+     "genre": "historical",
+     "because": "SAS: Rogue Heroes",
+     "title": "Code Name Hélène",
+     "author": "Ariel Lawhon",
+     "why": "A novel of Nancy Wake's real wartime work with the Resistance, for readers who like true special-operations history in fiction."
+    }
+   ],
+   "buzz": [],
+   "writers": {
+    "craft": {
+     "title": "Make the thrill about meaning, not tricks",
+     "author": "Marc Bookman",
+     "source": "CrimeReads",
+     "url": "https://crimereads.com/marc-bookman-on-legal-thrillers-justice-and-exploring-the-human-cost-of-judgment/",
+     "date": "2026-12-17",
+     "points": [
+      "A thriller makes a promise: if readers accept an unlikely premise, the twists have to pay off with answers.",
+      "Real trials are designed to avoid surprises, so a courtroom story shouldn't hinge on who is trickiest.",
+      "An outcome alone isn't enough. Show why it happened, and what it reveals about both the judged and the judges.",
+      "Read thrill as intensity of feeling, not only plot turns. Understanding can be the lasting payoff."
+     ]
+    },
+    "prompt": "It's New Year's Eve and your character is the only person at the party who knows what happens at midnight. Write the ten minutes before, without saying what it is.",
+    "deals": []
+   },
+   "podcasts": []
+  },
+  {
    "date": "2026-12-28",
    "type": "daily",
    "gist": "Netflix set May 13 for Bridgerton season 5, adapted from Julia Quinn's When He Was Wicked, HBO's Harry Potter drew an 82% Rotten Tomatoes audience score, and Apple TV ended Blake Crouch's Dark Matter after two seasons.",
