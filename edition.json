@@ -193,6 +193,22 @@
     "url": "https://www.newpages.com/guide-submission-opportunities/2027-small-bites-short-story-contest/"
    },
    {
+    "name": "Kenyon Review Short Fiction Contest",
+    "type": "Contest",
+    "deadline": "2027-01-31",
+    "prize": "Publication in The Kenyon Review plus a scholarship to the Kenyon Review Writers Workshop",
+    "who": "Writers without a published fiction book; stories up to 5,000 words; $24 fee",
+    "url": "https://thekenyonreview.submittable.com/submit/8fb395d9-e22a-4ab2-a41f-232971077924/the-kenyon-review-short-fiction-contest"
+   },
+   {
+    "name": "Chautauqua Janus Prize",
+    "type": "Contest",
+    "deadline": "2027-01-31",
+    "prize": "$5,000, travel expenses and a week-long residency at Chautauqua",
+    "who": "Emerging writers of short fiction or nonfiction with no published prose book; entry fee",
+    "url": "https://chq.org/things-to-do/education/literary-arts/chautauqua-janus-prize"
+   },
+   {
     "name": "Philip Roth Residencies (Bucknell University)",
     "type": "Residency",
     "deadline": "2027-02-01",
@@ -239,10 +255,208 @@
     "link": "https://kylealexandrestruan.com/Readers.html",
     "platform": "Author's site",
     "note": "One bloodline from the fall of Granada to the fall of Tenochtitlan. 20 places, first come, first served."
+   },
+   {
+    "genre": "romance",
+    "title": "The Commander's Wolf",
+    "author": "Randy M Schilling",
+    "release": "2027-01-13",
+    "link": "https://randyschillingauthor.com/arc-team/",
+    "platform": "Author's site",
+    "ig": "rschilling74",
+    "note": "Warborn Pack book 3, an MM shifter romance; the same ARC team also covers his March and May releases. Limited spots, honest reviews welcome but not required."
    }
   ]
  },
  "editions": [
+  {
+   "date": "2026-12-31",
+   "type": "daily",
+   "gist": "Netflix dated The Lincoln Lawyer's final season and new adaptations of The Age of Innocence and The Dark Forest, HBO's Harry Potter set a Canadian streaming record on Crave, and TIME's most anticipated books of 2027 put Sarah J. Maas and Kazuo Ishiguro up front.",
+   "stories": [
+    {
+     "genre": "romance",
+     "cat": "Awards & lists",
+     "headline": "Sarah J. Maas and Emily Henry make TIME's most anticipated books of 2027",
+     "summary": "TIME's list of the 36 most anticipated books of 2027, published December 29, includes Sarah J. Maas's A Court of Forgotten Melody, the seventh A Court of Thorns and Roses book, due January 12 from Bloomsbury. Emily Henry's next romance, Modern Classic, is also on the list for April.",
+     "why": "Maas's book is the first big release of the year and arrives less than three months after A Court of Splintered Harmony, so preorder and reread season starts now.",
+     "source": "TIME (via DNyuz)",
+     "url": "https://dnyuz.com/2026/12/29/the-36-most-anticipated-books-of-2027/"
+    },
+    {
+     "genre": "mystery",
+     "cat": "Coming to screen",
+     "headline": "The Lincoln Lawyer's fifth season, from Connelly's Resurrection Walk, lands February 11",
+     "summary": "Newsweek's guide to Netflix's 2027 book adaptations dates The Lincoln Lawyer season 5 for February 11 and calls it the final season. It draws on Resurrection Walk, Michael Connelly's seventh Mickey Haller novel, with Manuel Garcia-Rulfo back as Haller and Cobie Smulders as Emi, a half-sister he never knew he had, who wants help overturning a wrongful murder conviction.",
+     "why": "A wrongful-conviction case makes a natural last chapter, and six weeks is enough time to read Resurrection Walk first.",
+     "source": "Newsweek (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/24-book-screen-titles-coming-153000782.html"
+    },
+    {
+     "genre": "historical",
+     "cat": "Coming to screen",
+     "headline": "Netflix's The Age of Innocence series premieres February 18",
+     "summary": "Netflix will release its series version of Edith Wharton's Pulitzer Prize-winning Gilded Age novel on February 18, according to Newsweek. Ben Radcliffe plays Newland Archer, Kristine Froseth plays May Welland and Camila Morrone plays Countess Ellen Olenska.",
+     "why": "Wharton's story of a man torn between duty and desire has not had a major screen version since Martin Scorsese's 1993 film, so expect the paperback to find a new crowd.",
+     "source": "Newsweek (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/24-book-screen-titles-coming-153000782.html"
+    },
+    {
+     "genre": "historical",
+     "cat": "Blowing up",
+     "headline": "SAS: Rogue Heroes, from Ben Macintyre's book, enters Netflix's US top 10",
+     "summary": "Days after arriving on Netflix in the US, Rogue Heroes sat at No. 10 on the platform's US top 10 shows as of December 29, according to Tom's Guide. The BBC drama is adapted from Ben Macintyre's history of the founding of the SAS in World War II.",
+     "why": "A holiday-week slot next to Emily in Paris is a good sign that the series has an audience beyond the UK, and Macintyre's nonfiction reads like a thriller.",
+     "source": "Tom's Guide",
+     "url": "https://www.tomsguide.com/entertainment/netflix/netflix-top-10-shows-the-3-to-watch-this-week-including-the-globe-trotting-final-season-emily-in-paris-dec-29-jan-4"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Blowing up",
+     "headline": "HBO's Harry Potter sets a Canadian streaming record on Crave",
+     "summary": "Bell Media says the two-episode Christmas Day premiere of Harry Potter is Crave's biggest series debut ever, beating The Last of Us by more than 66% and House of the Dragon by more than 79% over the first three days. Viewing of the eight original films on HBO Max also rose 110% week over week. New episodes return January 3.",
+     "why": "The record shows the global numbers are not just a US story, and the jump in film viewing suggests many families are watching both versions side by side.",
+     "source": "Collider",
+     "url": "https://collider.com/hbo-harry-potter-streaming-success-crave-canada-december-2026"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Coming to screen",
+     "headline": "3 Body Problem season 2, adapting Liu Cixin's The Dark Forest, arrives January 14",
+     "summary": "Netflix's 3 Body Problem returns January 14 with a season based mainly on The Dark Forest, the second book in Liu Cixin's Remembrance of Earth's Past trilogy, per Newsweek. Humanity has about 400 years to prepare for an alien invasion, and Jovan Adepo's Saul Durand is one of three people charged with a survival plan built on the aliens' inability to read human minds.",
+     "why": "The Dark Forest is where many readers say the trilogy really takes off, so two weeks is just enough time to catch up.",
+     "source": "Newsweek (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/24-book-screen-titles-coming-153000782.html"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Awards & lists",
+     "headline": "Project Hail Mary and romantasy led 2026's audiobook listening, NPR reports",
+     "summary": "NPR's look at the year in audio found that Andy Weir's Project Hail Mary was Audible's most listened-to title, while Sarah J. Maas's A Court of Thorns and Roses and Rebecca Yarros's Fourth Wing series landed in top 10s at Spotify and Audible. Romantasy, fantasy and sci-fi led the genres, and Spotify said listening hours rose more than 30% year over year.",
+     "why": "Film tie-ins and long series are driving audio, which is why a movie year for Project Hail Mary and a new ACOTAR book both showed up in the charts.",
+     "source": "NPR (via WSKG)",
+     "url": "https://www.wskg.org/npr-culture/2026-12-29/listen-up-here-are-the-audiobooks-that-people-spent-the-most-hours-with-in-2026"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Awards & lists",
+     "headline": "Ishiguro and Percival Everett headline TIME's most anticipated books of 2027",
+     "summary": "TIME's 36 most anticipated books of 2027 include Kazuo Ishiguro's espionage mystery Miss Lambert Steps Aboard Danger, due March 9, and Percival Everett's Jazz Age novel Serious Music, due March 2. Also on the list are Ottessa Moshfegh's Only Children (July 13) and Richard Powers's Late Light (May 4).",
+     "why": "Early spring is stacked with literary heavyweights, which means book clubs planning their 2027 picks have their March choices made for them.",
+     "source": "TIME (via DNyuz)",
+     "url": "https://dnyuz.com/2026/12/29/the-36-most-anticipated-books-of-2027/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Coming to screen",
+     "headline": "Marian Keyes's Grown Ups comes to Netflix January 14",
+     "summary": "Netflix's series of Grown Ups, Marian Keyes's 2020 novel about the close but dysfunctional Casey family of Dublin, premieres January 14, according to Newsweek. Sarah Greene, Barry Ward, Aisling Bea and Robert Sheehan star.",
+     "why": "Keyes writes family chaos with real warmth, and an Irish cast this strong could send a new wave of readers to her backlist.",
+     "source": "Newsweek (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/24-book-screen-titles-coming-153000782.html"
+    }
+   ],
+   "releases": [],
+   "readNext": [
+    {
+     "genre": "romance",
+     "because": "A Court of Forgotten Melody",
+     "title": "From Blood and Ash",
+     "author": "Jennifer L. Armentrout",
+     "why": "A long, swoony romantasy series with a sworn-to-the-gods heroine to fill the wait between Maas books."
+    },
+    {
+     "genre": "mystery",
+     "because": "Resurrection Walk",
+     "title": "Presumed Innocent",
+     "author": "Scott Turow",
+     "why": "The courtroom thriller that set the bar, with a prosecutor suddenly on trial for murder."
+    },
+    {
+     "genre": "historical",
+     "because": "The Age of Innocence",
+     "title": "The Magnificent Ambersons",
+     "author": "Booth Tarkington",
+     "why": "Another Pulitzer winner about a proud Gilded Age family and the price of keeping up appearances."
+    },
+    {
+     "genre": "fantasy",
+     "because": "The Dark Forest",
+     "title": "Children of Time",
+     "author": "Adrian Tchaikovsky",
+     "why": "Big-idea first contact told across centuries, for readers who like their sci-fi vast and patient."
+    },
+    {
+     "genre": "bookclub",
+     "because": "Grown Ups",
+     "title": "The Most Fun We Ever Had",
+     "author": "Claire Lombardo",
+     "why": "A sprawling, funny, messy family novel about four sisters and the parents they can't live up to."
+    }
+   ],
+   "buzz": [
+    {
+     "genre": "bookclub",
+     "title": "Yesteryear",
+     "author": "Caro Claire Burke",
+     "where": "online",
+     "summary": "Burke's satire was 2026's most listened-to audiobook on Spotify and topped Libro.fm's list too, NPR reports, capping a year of steady word of mouth.",
+     "source": "NPR (via WSKG)",
+     "url": "https://www.wskg.org/npr-culture/2026-12-29/listen-up-here-are-the-audiobooks-that-people-spent-the-most-hours-with-in-2026"
+    }
+   ],
+   "writers": {
+    "craft": {
+     "title": "Make every joke earn its place",
+     "author": "Karim Shamsi-Basha",
+     "source": "Writer's Digest",
+     "url": "https://www.writersdigest.com/layer-up-12-months-of-humor-advice-one-sweater-at-a-time-on-humor",
+     "date": "2026-12-22",
+     "points": [
+      "Read the draft out loud; the spots where you stumble are where the funny lines are hiding.",
+      "Give every joke a job. If it adds nothing to the scene or the character, cut it.",
+      "Pick the specific, slightly odd detail over the general one.",
+      "Stack lines like a ladder, each one raising the laugh, with the strongest at the top.",
+      "Keep a file of jokes and reread it once a year, and set goals rather than resolutions."
+     ]
+    },
+    "prompt": "It is 11:58 p.m. on New Year's Eve and your character is stuck somewhere they never meant to be when the countdown starts. Write the two minutes before midnight, and let one small, oddly specific detail carry the whole scene.",
+    "deals": [
+     {
+      "genre": "fantasy",
+      "text": "Kids Can Press bought Robin Stevenson's Caterpillar Island, a grounded sci-fi middle grade novel about kids on a Pacific Northwest island after possibly alien caterpillars arrive and the adults vanish, for fall 2029.",
+      "source": "Transatlantic Agency",
+      "url": "https://transatlanticagency.com/2026/12/21/deal-news-robin-stevensons-caterpillar-island/"
+     },
+     {
+      "genre": "bookclub",
+      "text": "Tundra Books bought Harrison Mooney's debut picture book I Just Have to Race All These Ghosts, about a child and his dad hunting for a lost Halloween pumpkin, for summer 2027.",
+      "source": "Transatlantic Agency",
+      "url": "https://transatlanticagency.com/2026/12/21/deal-news-harrison-mooneys-i-just-have-to-race-all-these-ghosts/"
+     }
+    ]
+   },
+   "podcasts": [
+    {
+     "show": "Writing Excuses",
+     "host": "Mary Robinette Kowal, DongWon Song, Erin Roberts, Howard Tayler",
+     "episode": "21.52: Year-End Wrap-Up",
+     "date": "2026-12-27",
+     "url": "https://writingexcuses.com/",
+     "basis": "notes",
+     "summary": "The hosts look back at the goals they set for 2026, from trying new tools to redefining success when life doesn't follow the plan, and each names a rose and a thorn from the year."
+    },
+    {
+     "show": "Between the Covers",
+     "host": "David Naimon",
+     "episode": "From the Archives: Karthika Naïr, Until the Lions",
+     "date": "2026-12-26",
+     "url": "https://milkweed.org/between-the-covers/from-the-archives-karthika-nair-until-the-lions",
+     "basis": "notes",
+     "summary": "An archive conversation from 2020 with poet Karthika Naïr about retelling the Mahabharata through the voices at its edges, and how dance and poetry shape each other."
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "type": "daily",
