@@ -49,14 +49,6 @@
   ],
   "deadlines": [
    {
-    "name": "Plentitudes Prizes in Fiction, Nonfiction, Poetry and Flash",
-    "type": "Contest",
-    "deadline": "2026-12-31",
-    "prize": "Four prizes of $1,000 plus publication",
-    "who": "Stories or essays 1,000-5,000 words, flash up to 1,000, or poems; $20 fee",
-    "url": "https://www.pw.org/writing_contests/plentitudes_prizes_in_fiction_nonfiction_poetry_and_flash"
-   },
-   {
     "name": "Mississippi Review Prize",
     "type": "Contest",
     "deadline": "2027-01-01",
@@ -236,17 +228,6 @@
   "contactEmail": "shelf.life.digest@gmail.com",
   "arcs": [
    {
-    "genre": "bookclub",
-    "title": "Not on the Itinerary",
-    "author": "Julia Miles",
-    "release": "2027-02-23",
-    "closes": "2026-12-31",
-    "link": "https://juliamileswrites-noti-arc.subscribepage.io/",
-    "platform": "Author's newsletter page",
-    "ig": "juliamileswrites",
-    "note": "A debut about a marriage and three weeks in Italy, after the carefully planned itinerary falls apart. Readers chosen by Jan 8, with an honest review expected around launch."
-   },
-   {
     "genre": "historical",
     "title": "Nahui Ollin, the Fifth Sun",
     "author": "Kyle Alexandre Struan",
@@ -269,6 +250,291 @@
   ]
  },
  "editions": [
+  {
+   "date": "2027-01-01",
+   "type": "weekly",
+   "gist": "HBO's Harry Potter set viewing records in its first week, Netflix dated Bridgerton season 5 for May 13 and skipped its New Year's Day Harlan Coben premiere, and Min Jin Lee's American Hagwon topped Southern California's indie hardcover list.",
+   "stories": [
+    {
+     "genre": "romance",
+     "cat": "Top 5 of the week",
+     "headline": "Bridgerton season 5, adapting When He Was Wicked, lands May 13",
+     "summary": "Netflix will drop all eight episodes of Bridgerton's fifth season at once on May 13, 2027, it announced on Christmas Day with a teaser and first-look photos. The season adapts Julia Quinn's When He Was Wicked and centers on Francesca (Hannah Dodd) and Michaela (Masali Baduza), with Victor Alli as John, Francesca's late husband.",
+     "why": "It is a return to a single release day after two seasons split in halves. Readers who want to get ahead have four and a half months to read Francesca's book, a second-chance story about grief and new love.",
+     "source": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/bridgerton-season-5-release-date-announcement-teaser-photos"
+    },
+    {
+     "genre": "romance",
+     "cat": "Top 5 of the week",
+     "headline": "Sarah J. Maas and Emily Henry make TIME's most anticipated 2027 books",
+     "summary": "TIME's list of the 36 most anticipated books of 2027, published December 29, includes Sarah J. Maas's A Court of Forgotten Melody, the seventh A Court of Thorns and Roses book, due January 12 from Bloomsbury. Emily Henry's next romance, Modern Classic, is also on the list for April.",
+     "why": "Maas's book is the first big release of the year and arrives less than three months after A Court of Splintered Harmony, so preorder and reread season starts now.",
+     "source": "TIME (via DNyuz)",
+     "url": "https://dnyuz.com/2026/12/29/the-36-most-anticipated-books-of-2027/"
+    },
+    {
+     "genre": "romance",
+     "cat": "Top 5 of the week",
+     "headline": "Heated Rivalry season 2 wraps, six episodes due spring 2027",
+     "summary": "Showrunner Jacob Tierney and executive producer Brendan Brady previewed the second season of the Crave and HBO Max hockey romance, which has finished filming and will run six episodes in spring 2027. New storylines come from Rachel Reid's The Long Game and Role Model, with Charlie Gillespie and Justice Smith joining returning stars Connor Storrie and Hudson Williams.",
+     "why": "The team says the season won't adapt either novel in full, so readers who catch up on The Long Game before spring will be the ones spotting what changed.",
+     "source": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647096/what-can-fans-expect-from-shane-and-ilya-in-heated-rivalry-season-2"
+    },
+    {
+     "genre": "mystery",
+     "cat": "Top 5 of the week",
+     "headline": "Netflix breaks its New Year's Day Harlan Coben streak with The Twin",
+     "summary": "For the first time in three years, Netflix has no new Harlan Coben series for January 1, after Fool Me Once, Missing You and Run Away opened each of the last three years. The slot goes to The Twin, a remake of a Norwegian drama starring Jamie Dornan and Mackenzie Davis. Coben's The Woods, an eight-part British series with Tom Bateman and Michelle Keegan, is now due in spring 2027, and a Myron Bolitar series is filming in New York.",
+     "why": "Netflix hasn't said why, but the Coben pipeline is still full, so this looks like a shuffle rather than a breakup. His 2007 novel The Woods is the one to read before spring.",
+     "source": "MovieWeb",
+     "url": "https://movieweb.com/harlan-coben-release-change-2027/"
+    },
+    {
+     "genre": "mystery",
+     "cat": "Top 5 of the week",
+     "headline": "The Lincoln Lawyer's fifth season, from Connelly's Resurrection Walk, lands February 11",
+     "summary": "Newsweek's guide to Netflix's 2027 book adaptations dates The Lincoln Lawyer season 5 for February 11 and calls it the final season. It draws on Resurrection Walk, Michael Connelly's seventh Mickey Haller novel, with Manuel Garcia-Rulfo back as Haller and Cobie Smulders as Emi, a half-sister he never knew he had, who wants help overturning a wrongful murder conviction.",
+     "why": "A wrongful-conviction case makes a natural last chapter, and six weeks is enough time to read Resurrection Walk first.",
+     "source": "Newsweek (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/24-book-screen-titles-coming-153000782.html"
+    },
+    {
+     "genre": "mystery",
+     "cat": "Top 5 of the week",
+     "headline": "The Åre Murders season 2 adapts two more Viveca Sten novels",
+     "summary": "Netflix released all six episodes of The Åre Murders season 2 worldwide on December 27. The first three episodes adapt Viveca Sten's Hidden in Memories and the last three Hidden in Lies, with Carla Sehn and Kardo Razzazi back as detectives Hanna Ahlander and Daniel Lindskog. A day after launch it sat at No. 2 on Netflix's German series chart, behind only Emily in Paris.",
+     "why": "Season 1 pulled more than 38 million views, so a fast start was likely; the two-cases-per-season format is a handy way into Sten's long Åre series for readers who like their crime cold and Scandinavian.",
+     "source": "kino.de",
+     "url": "https://www.kino.de/news/einer-der-besten-krimis-meldet-sich-auf-netflix-zurueck-und-stuermt-direkt-die-charts-emily-in-paris-muss-sich-warm-anziehen--01MAXZYDX9P5G8JXE3N4676P1H"
+    },
+    {
+     "genre": "mystery",
+     "cat": "Top 5 of the week",
+     "headline": "CrimeReads names 2026's best psychological thrillers, led by Wolves of Summer",
+     "summary": "CrimeReads managing editor Molly Odintz picked 12 psychological thrillers as the standouts of 2026. The list opens with Donna Freitas's Wolves of Summer, Canwen Xu's Boring Asian Female and Will Dean's Adrift, and also includes Caroline Kepnes's You First, Thrity Umrigar's Missing Sam and Alma Katsu's Incarnate.",
+     "why": "Year-end lists from genre specialists are where midlist thrillers get a second life. Boring Asian Female also made the site's best debuts list, so that one is worth a closer look.",
+     "source": "CrimeReads",
+     "url": "https://crimereads.com/the-best-books-of-2026-psychological-thrillers/"
+    },
+    {
+     "genre": "historical",
+     "cat": "Top 5 of the week",
+     "headline": "Netflix's The Age of Innocence series premieres February 18",
+     "summary": "Netflix will release its series version of Edith Wharton's Pulitzer Prize-winning Gilded Age novel on February 18, according to Newsweek. Ben Radcliffe plays Newland Archer, Kristine Froseth plays May Welland and Camila Morrone plays Countess Ellen Olenska.",
+     "why": "Wharton's story of a man torn between duty and desire has not had a major screen version since Martin Scorsese's 1993 film, so expect the paperback to find a new crowd.",
+     "source": "Newsweek (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/24-book-screen-titles-coming-153000782.html"
+    },
+    {
+     "genre": "historical",
+     "cat": "Top 5 of the week",
+     "headline": "SAS: Rogue Heroes, from Ben Macintyre's book, enters Netflix's US top 10",
+     "summary": "Steven Knight's BBC drama about the founding of the SAS, adapted from Ben Macintyre's history of the unit, arrived on Netflix in the US with both seasons and climbed to No. 10 on the platform's US top 10 shows by December 29, according to Tom's Guide. A third season is due in 2027.",
+     "why": "A holiday-week slot next to Emily in Paris is a good sign that the series has an audience beyond the UK, and Macintyre's nonfiction reads like a thriller.",
+     "source": "Tom's Guide",
+     "url": "https://www.tomsguide.com/entertainment/netflix/netflix-top-10-shows-the-3-to-watch-this-week-including-the-globe-trotting-final-season-emily-in-paris-dec-29-jan-4"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Top 5 of the week",
+     "headline": "HBO's Harry Potter sets viewing records in its first week",
+     "summary": "Warner Bros. Discovery says the Christmas Day premiere reached 46.8 million viewers worldwide in three days, 18 million more than House of the Dragon, TheWrap reports. It also drew HBO's biggest UK audience since the Game of Thrones finale and became Crave's biggest series debut in Canada. Episode 3 arrives Sunday, January 3, with weekly episodes through a February 7 finale.",
+     "why": "These are franchise-level numbers for a show planned to run for years, and the weekly rollout should keep Philosopher's Stone near the top of the charts through February.",
+     "source": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Top 5 of the week",
+     "headline": "Dune: Part Three nears $250 million worldwide over Christmas",
+     "summary": "Dune: Part Three has taken roughly $250 million worldwide, about $99 million in the US and $142 million abroad, following its $78 million North American opening. Business Today reports its Christmas Day takings in India jumped about 75 percent on the day before.",
+     "why": "The film adapts Dune Messiah, Frank Herbert's short and deliberately bleak follow-up, so viewers who leave the cinema unsettled have a quick read that explains why the story turns the way it does.",
+     "source": "Business Today",
+     "url": "https://www.businesstoday.in/trending/box-office/story/box-office-clash-avengers-doomsday-to-cross-rs550-crore-soon-worldwide-dune-part-three-gets-a-christmas-boost-575714-2026-12-26"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Top 5 of the week",
+     "headline": "3 Body Problem season 2, from The Dark Forest, lands January 14",
+     "summary": "Netflix's 3 Body Problem returns January 14 with a season based mainly on The Dark Forest, the second book in Liu Cixin's Remembrance of Earth's Past trilogy, per Newsweek. Humanity has about 400 years to prepare for an alien invasion, and Jovan Adepo's Saul Durand is one of three people charged with a survival plan built on the aliens' inability to read human minds.",
+     "why": "The Dark Forest is where many readers say the trilogy really takes off, so two weeks is just enough time to catch up.",
+     "source": "Newsweek (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/24-book-screen-titles-coming-153000782.html"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Top 5 of the week",
+     "headline": "Project Hail Mary and romantasy led 2026's audiobook listening, NPR reports",
+     "summary": "NPR's look at the year in audio found that Andy Weir's Project Hail Mary was Audible's most listened-to title, while Sarah J. Maas's A Court of Thorns and Roses and Rebecca Yarros's Fourth Wing series landed in top 10s at Spotify and Audible. Romantasy, fantasy and sci-fi led the genres, and Spotify said listening hours rose more than 30% year over year.",
+     "why": "Film tie-ins and long series are driving audio, which is why a movie year for Project Hail Mary and a new ACOTAR book both showed up in the charts.",
+     "source": "NPR (via WSKG)",
+     "url": "https://www.wskg.org/npr-culture/2026-12-29/listen-up-here-are-the-audiobooks-that-people-spent-the-most-hours-with-in-2026"
+    },
+    {
+     "genre": "fantasy",
+     "cat": "Top 5 of the week",
+     "headline": "Anne Rice's Mayfair Witches season 3 premieres on AMC",
+     "summary": "Anne Rice's Mayfair Witches: Salem Coven, the third season of AMC's series based on Rice's Lives of the Mayfair Witches trilogy, premiered December 30. New episodes run Wednesdays at 9 p.m. ET/PT.",
+     "why": "Rice's witch novels are less read than her vampire books, so each season of the show tends to send new readers back to The Witching Hour, a doorstop that rewards a long winter.",
+     "source": "Bookreporter",
+     "url": "https://www.bookreporter.com/features/books-on-screen/december-2026"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Top 5 of the week",
+     "headline": "Min Jin Lee's American Hagwon tops Southern California indie bestsellers",
+     "summary": "American Hagwon, Min Jin Lee's novel from Cardinal, is No. 1 in hardcover fiction on the Southern California independent bookstore list for the week of January 3, published by the Los Angeles Times. Ann Patchett's Whistler and Barbara Kingsolver's Partita follow, with Kathryn Stockett's The Calamity Club at No. 6 and Caro Claire Burke's Yesteryear at No. 9.",
+     "why": "A top three made entirely of big literary names says indie holiday shoppers went for the safe, serious gift, and Lee's first novel since Pachinko is the one leading that pack.",
+     "source": "Los Angeles Times (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/articles/weeks-bestselling-books-january-3-140000296.html"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Top 5 of the week",
+     "headline": "Kathryn Stockett's The Calamity Club tops Libby's most borrowed books of 2026",
+     "summary": "Libby, the library app used by more than 22,000 public libraries, named The Calamity Club its most popular book of 2026. Virginia Evans's The Correspondent came second and Caro Claire Burke's Yesteryear third, with Project Hail Mary and Theo of Golden rounding out the top five of a 25-book list.",
+     "why": "Library borrowing tracks word of mouth more than launch-week hype, which is why a 2021 novel like Project Hail Mary, helped by this year's film, still sits in the top five.",
+     "source": "Book Riot",
+     "url": "https://bookriot.com/libbys-most-popular-books-of-2026/"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Top 5 of the week",
+     "headline": "Virginia Evans's The Correspondent tops New York Public Library checkouts for 2026",
+     "summary": "The Correspondent was the most borrowed title across the New York Public Library system this year, ahead of Rachel Reid's Heated Rivalry and Caro Claire Burke's Yesteryear, according to amNY's roundup of the city's three library systems. Heated Rivalry led in Brooklyn and topped the combined citywide list, with Percival Everett's James and Liz Moore's The God of the Woods also in NYPL's top 10.",
+     "why": "A quiet novel told in letters beating a hit hockey romance and a buzzy debut at the country's biggest public library is a good sign for word of mouth, and it makes an easy January book-club pick.",
+     "source": "amNY",
+     "url": "https://amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Top 5 of the week",
+     "headline": "Marian Keyes's Grown Ups comes to Netflix January 14",
+     "summary": "Netflix's series of Grown Ups, Marian Keyes's 2020 novel about the close but dysfunctional Casey family of Dublin, premieres January 14, according to Newsweek. Sarah Greene, Barry Ward, Aisling Bea and Robert Sheehan star.",
+     "why": "Keyes writes family chaos with real warmth, and an Irish cast this strong could send a new wave of readers to her backlist.",
+     "source": "Newsweek (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/24-book-screen-titles-coming-153000782.html"
+    },
+    {
+     "genre": "bookclub",
+     "cat": "Top 5 of the week",
+     "headline": "Ishiguro and Percival Everett headline TIME's most anticipated books of 2027",
+     "summary": "TIME's 36 most anticipated books of 2027 include Kazuo Ishiguro's espionage mystery Miss Lambert Steps Aboard Danger, due March 9, and Percival Everett's Jazz Age novel Serious Music, due March 2. Also on the list are Ottessa Moshfegh's Only Children (July 13) and Richard Powers's Late Light (May 4).",
+     "why": "Early spring is stacked with literary heavyweights, which means book clubs planning their 2027 picks have their March choices made for them.",
+     "source": "TIME (via DNyuz)",
+     "url": "https://dnyuz.com/2026/12/29/the-36-most-anticipated-books-of-2027/"
+    }
+   ],
+   "releases": [
+    {
+     "genre": "romance",
+     "title": "Dead Lift",
+     "author": "Clio Evans",
+     "date": "2026-12-29",
+     "note": "Book one of the Love At First Stab romance series, for readers who like their romance with a dark streak.",
+     "url": "https://www.booknotification.com/news/new-book-releases-today-december-29th-2026/"
+    },
+    {
+     "genre": "mystery",
+     "title": "Ravenous",
+     "author": "Mark D. Freeman",
+     "date": "2026-12-29",
+     "note": "A paperback original: late ice traps migrating polar bears near a Manitoba town, and the town with them. For readers who like their thrillers with teeth.",
+     "url": "https://www.bookreporter.com/features/new-in-paperback/week-of-december-28-2026"
+    },
+    {
+     "genre": "mystery",
+     "title": "What the House Remembers",
+     "author": "Stephanie DeCarolis",
+     "date": "2027-01-01",
+     "note": "Three sisters go back to the house where their parents were killed 15 years earlier. A domestic thriller for fans of family secrets.",
+     "url": "https://www.bookreporter.com/features/new-in-paperback/week-of-december-28-2026"
+    },
+    {
+     "genre": "historical",
+     "title": "Telegraph Road",
+     "author": "Baron Birtcher",
+     "date": "2026-12-29",
+     "note": "Oregon sheriff Ty Dawson faces trouble in 1970s Meriwether County. A historical mystery for readers who like small-town lawmen.",
+     "url": "https://drusbookmusing.com/december-27-2026/"
+    },
+    {
+     "genre": "historical",
+     "title": "Meet the Newmans",
+     "author": "Jennifer Niven",
+     "date": "2026-12-29",
+     "note": "New in paperback: in 1964 a beloved TV family hits a crisis, and a young writer is hired to script the final episode. For readers who like old Hollywood behind the curtain.",
+     "url": "https://www.bookreporter.com/features/new-in-paperback/week-of-december-28-2026"
+    },
+    {
+     "genre": "bookclub",
+     "title": "Felicia's Favorites",
+     "author": "Danielle Steel",
+     "date": "2026-12-29",
+     "note": "Five adult daughters gather at a Connecticut farmhouse for the reading of their late mother's will. Comfort reading for family-drama fans.",
+     "url": "https://www.bookreporter.com/features/new-in-paperback/week-of-december-28-2026"
+    }
+   ],
+   "readNext": [
+    {
+     "genre": "romance",
+     "because": "When He Was Wicked",
+     "title": "Bringing Down the Duke",
+     "author": "Evie Dunmore",
+     "why": "A Victorian suffragist and a duke with every reason to keep his distance, for readers who like their period romance with a spine."
+    },
+    {
+     "genre": "mystery",
+     "because": "The Woods",
+     "title": "The Chain",
+     "author": "Adrian McKinty",
+     "why": "A kidnapping scheme that forces each victim's family to kidnap the next child, written with the same ordinary-people-in-deep-trouble pull as Coben."
+    },
+    {
+     "genre": "historical",
+     "because": "The Age of Innocence",
+     "title": "The Portrait of a Lady",
+     "author": "Henry James",
+     "why": "Wharton's friend and mentor on an American woman, money and a marriage that traps her, for readers who want more Gilded Age manners."
+    },
+    {
+     "genre": "fantasy",
+     "because": "Harry Potter and the Philosopher's Stone",
+     "title": "Howl's Moving Castle",
+     "author": "Diana Wynne Jones",
+     "why": "A cursed hatmaker, a vain wizard and a walking castle, the British children's fantasy many readers loved before Hogwarts."
+    },
+    {
+     "genre": "bookclub",
+     "because": "American Hagwon",
+     "title": "Everything I Never Told You",
+     "author": "Celeste Ng",
+     "why": "A family novel about the weight of parents' hopes on their children, and a reliable book-club discussion starter."
+    }
+   ],
+   "buzz": [],
+   "writers": {
+    "craft": {
+     "title": "Stay grounded in the in-between",
+     "author": "Andrea Pippins",
+     "source": "Literary Hub (excerpt from The Creative Call, Ten Speed Press)",
+     "url": "https://lithub.com/how-and-why-to-stay-grounded-when-making-art/",
+     "date": "2026-12-18",
+     "points": [
+      "Expect an awkward middle stage in any change and keep taking small steps rather than waiting to feel ready.",
+      "Protect a daily creative habit in hard stretches, even if it is only a few minutes of work.",
+      "When deciding whether to try something big, ask how much it would hurt never to attempt it.",
+      "Build a calming routine while things are quiet, such as a few slow, deep breaths, so it is there when things get rough.",
+      "Turn down tempting offers that pull against your values or your vision, even good-looking ones."
+     ]
+    },
+    "prompt": "It is New Year's Day. Write a scene in which a character keeps a resolution for exactly one hour, and show the moment it breaks without ever naming the resolution.",
+    "deals": []
+   },
+   "podcasts": []
+  },
   {
    "date": "2026-12-31",
    "type": "daily",
